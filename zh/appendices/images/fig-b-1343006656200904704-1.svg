@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="520" viewBox="0 0 640 520" role="img" aria-labelledby="title desc">
+<title id="title">服务端组件如何取数 ／ How server components fetch data</title>
+<desc id="desc">一个文章页示例。服务端组件通过 Relay 查询统一的 GraphQL API，在一次查询里请求来自不同服务的文章标题和作者名。 In this article-page example, a server component uses Relay to query a unified GraphQL API for an article title and author name from separate backend services.</desc>
+<defs>
+  <marker id="arrow" viewBox="0 0 10 10" markerWidth="9" markerHeight="9" refX="10" refY="5" markerUnits="userSpaceOnUse" orient="auto">
+    <path d="M0 0L10 5 0 10Z" fill="#171717"/>
+  </marker>
+</defs>
+<style>
+  text { fill:#171717; font-family:"Helvetica Neue", Arial, "PingFang SC", "Noto Sans CJK SC", "Microsoft YaHei", sans-serif; }
+  .zh-title { font-size:38px; font-weight:700; }
+  .en-title { font-size:30px; font-weight:500; }
+  .zh { font-size:28px; font-weight:600; }
+  .en { font-size:24px; }
+  .zh-small { font-size:25px; font-weight:600; }
+  .en-small { font-size:22px; }
+  .mono { font-family:"SFMono-Regular", Menlo, Consolas, monospace; font-size:24px; }
+</style>
+<rect width="640" height="520" fill="#fff"/>
+<text x="24" y="46" class="zh-title" text-anchor="start" xml:lang="zh-Hans">服务端组件如何取数</text>
+<text x="24" y="79" class="en-title" text-anchor="start" xml:lang="en">How server components fetch data</text>
+<path d="M24 99H616" fill="none" stroke="#171717" stroke-width="1.35"/>
+<path d="M320 301V325" fill="none" stroke="#171717" stroke-width="2.2" marker-end="url(#arrow)"/>
+<path d="M320 197V221" fill="none" stroke="#171717" stroke-width="2.2" marker-end="url(#arrow)"/>
+<path d="M320 393V414H159V429" fill="none" stroke="#171717" stroke-width="2.2" marker-end="url(#arrow)"/>
+<path d="M320 414H481V429" fill="none" stroke="#171717" stroke-width="2.2" marker-end="url(#arrow)"/>
+<rect x="147" y="119" width="346" height="78" fill="#fff" stroke="#171717" stroke-width="2"/>
+<text x="320.0" y="153.0" class="zh" text-anchor="middle" xml:lang="zh-Hans">文章页服务端组件</text>
+<text x="320.0" y="180.0" class="en" text-anchor="middle" xml:lang="en">Article page (RSC)</text>
+<rect x="147" y="222" width="346" height="79" fill="#f2f2f2" stroke="#171717" stroke-width="2"/>
+<text x="320.0" y="256.5" class="zh" text-anchor="middle" xml:lang="zh-Hans">Relay 查询</text>
+<text x="320.0" y="283.5" class="en" text-anchor="middle" xml:lang="en">Relay query</text>
+<rect x="112" y="326" width="416" height="67" fill="#171717" stroke="#171717" stroke-width="2"/>
+<text x="320.0" y="354.5" class="zh" text-anchor="middle" xml:lang="zh-Hans" style="fill:#fff">统一 GraphQL 接口</text>
+<text x="320.0" y="381.5" class="en" text-anchor="middle" xml:lang="en" style="fill:#fff">Unified GraphQL API</text>
+<rect x="24" y="430" width="270" height="70" fill="#fff" stroke="#171717" stroke-width="2"/>
+<text x="159.0" y="460.0" class="zh-small" text-anchor="middle" xml:lang="zh-Hans">文章服务</text>
+<text x="159.0" y="487.0" class="en-small" text-anchor="middle" xml:lang="en">Article service</text>
+<rect x="346" y="430" width="270" height="70" fill="#fff" stroke="#171717" stroke-width="2"/>
+<text x="481.0" y="460.0" class="zh-small" text-anchor="middle" xml:lang="zh-Hans">作者服务</text>
+<text x="481.0" y="487.0" class="en-small" text-anchor="middle" xml:lang="en">Author service</text>
+</svg>

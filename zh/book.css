@@ -8,3 +8,8 @@
 .bound .bodybox h3 {font-size:27px;line-height:1.28;margin:0 0 14px}
 .bound .bodybox figure img {width:100%;height:auto;max-height:570px;object-fit:contain}
 .bound .running span:last-child {max-width:70%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+
+.bound.plate figure { margin: 12px 0; }
+.bound.plate figure img { max-height: 470px; width: 100%; height: auto; object-fit: contain; }
+.bound.plate figcaption { margin: 16px 0; font-size: 14px; line-height: 1.5; }
+.bound.plate figcaption a { display: inline-block; margin: 6px 12px 0 0; }

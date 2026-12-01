@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="475" viewBox="0 0 640 475" role="img" aria-labelledby="title desc">
+<title id="title">状态迁移如何变成图 ／ Turning a state transition into a diagram</title>
+<desc id="desc">以开门为例，/statechart 的编译器先解析迁移，再将起点、事件和终点存入中间表示，最后生成 Mermaid 状态图语法。 Using a door transition as an example, the /statechart compiler parses the transition, stores its source, event, and destination in an intermediate representation, and emits Mermaid state-diagram syntax.</desc>
+<defs>
+  <marker id="arrow" viewBox="0 0 10 10" markerWidth="9" markerHeight="9" refX="10" refY="5" markerUnits="userSpaceOnUse" orient="auto">
+    <path d="M0 0L10 5 0 10Z" fill="#171717"/>
+  </marker>
+</defs>
+<style>
+  text { fill:#171717; font-family:"Helvetica Neue", Arial, "PingFang SC", "Noto Sans CJK SC", "Microsoft YaHei", sans-serif; }
+  .zh-title { font-size:38px; font-weight:700; }
+  .en-title { font-size:30px; font-weight:500; }
+  .zh { font-size:28px; font-weight:600; }
+  .en { font-size:24px; }
+  .zh-small { font-size:25px; font-weight:600; }
+  .en-small { font-size:22px; }
+  .mono { font-family:"SFMono-Regular", Menlo, Consolas, monospace; font-size:24px; }
+</style>
+<rect width="640" height="475" fill="#fff"/>
+<text x="24" y="46" class="zh-title" text-anchor="start" xml:lang="zh-Hans">状态迁移如何变成图</text>
+<text x="24" y="79" class="en-title" text-anchor="start" xml:lang="en">Turning a state transition into a diagram</text>
+<path d="M24 99H616" fill="none" stroke="#171717" stroke-width="1.35"/>
+<path d="M107 325V350" fill="none" stroke="#171717" stroke-width="2.2" marker-end="url(#arrow)"/>
+<path d="M107 209V234" fill="none" stroke="#171717" stroke-width="2.2" marker-end="url(#arrow)"/>
+<rect x="24" y="119" width="166" height="90" fill="#fff" stroke="#171717" stroke-width="2"/>
+<text x="107.0" y="159.0" class="zh-small" text-anchor="middle" xml:lang="zh-Hans">解析迁移</text>
+<text x="107.0" y="186.0" class="en-small" text-anchor="middle" xml:lang="en">Parse</text>
+<rect x="211" y="119" width="405" height="90" fill="#f2f2f2" stroke="#171717" stroke-width="2"/>
+<text x="230" y="170" class="mono" text-anchor="start" xml:lang="en">Closed + open → Open</text>
+<rect x="24" y="235" width="166" height="90" fill="#fff" stroke="#171717" stroke-width="2"/>
+<text x="107.0" y="275.0" class="zh-small" text-anchor="middle" xml:lang="zh-Hans">转换为 IR</text>
+<text x="107.0" y="302.0" class="en-small" text-anchor="middle" xml:lang="en">Lower to IR</text>
+<rect x="211" y="235" width="405" height="90" fill="#f2f2f2" stroke="#171717" stroke-width="2"/>
+<text x="230" y="271" class="mono" text-anchor="start" xml:lang="en">from: Closed, event: open</text>
+<text x="230" y="300" class="mono" text-anchor="start" xml:lang="en">to: Open</text>
+<rect x="24" y="351" width="166" height="90" fill="#fff" stroke="#171717" stroke-width="2"/>
+<text x="107.0" y="391.0" class="zh-small" text-anchor="middle" xml:lang="zh-Hans">输出语法</text>
+<text x="107.0" y="418.0" class="en-small" text-anchor="middle" xml:lang="en">Emit Mermaid</text>
+<rect x="211" y="351" width="405" height="90" fill="#f2f2f2" stroke="#171717" stroke-width="2"/>
+<text x="230" y="387" class="mono" text-anchor="start" xml:lang="en">stateDiagram-v2</text>
+<text x="230" y="416" class="mono" text-anchor="start" xml:lang="en">Closed --&gt; Open: open</text>
+</svg>

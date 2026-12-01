@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="469" viewBox="0 0 640 469" role="img" aria-labelledby="title desc">
+<title id="title">单个对话验证，多项工作并行 ／ Verification within parallel projects</title>
+<desc id="desc">每个项目的对话都安排了验证时间。人工介入集中在少数时点，因此即使单个对话耗时更长，多项工作也能重叠进行。时间轴仅为示意。 Each project chat includes time for verification. Human check-ins are occasional, so projects can overlap even when verification extends an individual chat. The timeline is schematic.</desc>
+<defs>
+  <marker id="arrow" viewBox="0 0 10 10" markerWidth="9" markerHeight="9" refX="10" refY="5" markerUnits="userSpaceOnUse" orient="auto">
+    <path d="M0 0L10 5 0 10Z" fill="#171717"/>
+  </marker>
+  <pattern id="verification" width="8" height="8" patternUnits="userSpaceOnUse">
+    <rect width="8" height="8" fill="#fff"/>
+    <path d="M-2 2L2 -2M0 8L8 0M6 10L10 6" fill="none" stroke="#171717" stroke-width="1.4"/>
+  </pattern>
+</defs>
+<style>
+  text { fill:#171717; font-family:"Helvetica Neue", Arial, "PingFang SC", "Noto Sans CJK SC", "Microsoft YaHei", sans-serif; }
+  .zh-title { font-size:38px; font-weight:700; }
+  .en-title { font-size:30px; font-weight:500; }
+  .zh { font-size:28px; font-weight:600; }
+  .en { font-size:24px; }
+  .zh-small { font-size:25px; font-weight:600; }
+  .en-small { font-size:22px; }
+  .mono { font-family:"SFMono-Regular", Menlo, Consolas, monospace; font-size:24px; }
+</style>
+<rect width="640" height="469" fill="#fff"/>
+<text x="24" y="46" class="zh-title" text-anchor="start" xml:lang="zh-Hans">单个对话验证，多项工作并行</text>
+<text x="24" y="79" class="en-title" text-anchor="start" xml:lang="en">Verification within parallel projects</text>
+<path d="M24 99H616" fill="none" stroke="#171717" stroke-width="1.35"/>
+<rect x="24" y="120" width="28" height="15" fill="url(#verification)" stroke="#171717" stroke-width="2"/>
+<text x="64" y="132" class="zh-small" text-anchor="start" xml:lang="zh-Hans">验证</text>
+<text x="64" y="159" class="en-small" text-anchor="start" xml:lang="en">Verification</text>
+<circle cx="294" cy="127" r="6" fill="#fff" stroke="#171717" stroke-width="2"/>
+<text x="312" y="132" class="zh-small" text-anchor="start" xml:lang="zh-Hans">人工介入</text>
+<text x="312" y="159" class="en-small" text-anchor="start" xml:lang="en">Human check-in</text>
+<path d="M24 178H616" fill="none" stroke="#171717" stroke-width="1.35"/>
+<text x="24" y="218" class="zh-small" text-anchor="start" xml:lang="zh-Hans">项目 A</text>
+<text x="24" y="245" class="en-small" text-anchor="start" xml:lang="en">Project A</text>
+<rect x="166" y="218" width="157" height="16" fill="#171717" stroke="#171717" stroke-width="2"/>
+<rect x="325" y="218" width="78" height="16" fill="url(#verification)" stroke="#171717" stroke-width="2"/>
+<circle cx="184" cy="226" r="6" fill="#fff" stroke="#171717" stroke-width="2"/>
+<text x="24" y="282" class="zh-small" text-anchor="start" xml:lang="zh-Hans">项目 B</text>
+<text x="24" y="309" class="en-small" text-anchor="start" xml:lang="en">Project B</text>
+<rect x="229" y="282" width="211" height="16" fill="#171717" stroke="#171717" stroke-width="2"/>
+<rect x="442" y="282" width="78" height="16" fill="url(#verification)" stroke="#171717" stroke-width="2"/>
+<circle cx="249" cy="290" r="6" fill="#fff" stroke="#171717" stroke-width="2"/>
+<text x="24" y="346" class="zh-small" text-anchor="start" xml:lang="zh-Hans">项目 C</text>
+<text x="24" y="373" class="en-small" text-anchor="start" xml:lang="en">Project C</text>
+<rect x="310" y="346" width="213" height="16" fill="#171717" stroke="#171717" stroke-width="2"/>
+<rect x="525" y="346" width="81" height="16" fill="url(#verification)" stroke="#171717" stroke-width="2"/>
+<circle cx="460" cy="354" r="6" fill="#fff" stroke="#171717" stroke-width="2"/>
+<path d="M166 390H606" fill="none" stroke="#171717" stroke-width="1.35" marker-end="url(#arrow)"/>
+<text x="386" y="423" class="zh-small" text-anchor="middle" xml:lang="zh-Hans">时间</text>
+<text x="386" y="450" class="en-small" text-anchor="middle" xml:lang="en">Time</text>
+</svg>

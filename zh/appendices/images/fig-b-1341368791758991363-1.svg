@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="463" viewBox="0 0 640 463" role="img" aria-labelledby="title desc">
+<title id="title">从叶节点迁移 ／ Migrating from the leaves</title>
+<desc id="desc">以文章页为例，先把摘要叶节点改为服务端组件，再评估它的父组件。客户端工具栏是独立分支，可以保留在客户端。 In this article-page example, migrate the summary leaf first, then evaluate its parent. The editor toolbar can stay on the client in a separate branch.</desc>
+<defs>
+  <marker id="arrow" viewBox="0 0 10 10" markerWidth="9" markerHeight="9" refX="10" refY="5" markerUnits="userSpaceOnUse" orient="auto">
+    <path d="M0 0L10 5 0 10Z" fill="#171717"/>
+  </marker>
+</defs>
+<style>
+  text { fill:#171717; font-family:"Helvetica Neue", Arial, "PingFang SC", "Noto Sans CJK SC", "Microsoft YaHei", sans-serif; }
+  .zh-title { font-size:38px; font-weight:700; }
+  .en-title { font-size:30px; font-weight:500; }
+  .zh { font-size:28px; font-weight:600; }
+  .en { font-size:24px; }
+  .zh-small { font-size:25px; font-weight:600; }
+  .en-small { font-size:22px; }
+  .mono { font-family:"SFMono-Regular", Menlo, Consolas, monospace; font-size:24px; }
+</style>
+<rect width="640" height="463" fill="#fff"/>
+<text x="24" y="46" class="zh-title" text-anchor="start" xml:lang="zh-Hans">从叶节点迁移</text>
+<text x="24" y="79" class="en-title" text-anchor="start" xml:lang="en">Migrating from the leaves</text>
+<path d="M24 99H616" fill="none" stroke="#171717" stroke-width="1.35"/>
+<path d="M320 200V221H154V244M320 221H486V244M486 330V356" fill="none" stroke="#171717" stroke-width="2.2"/>
+<rect x="192" y="118" width="256" height="82" fill="#fff" stroke="#171717" stroke-width="2"/>
+<text x="320.0" y="154.0" class="zh" text-anchor="middle" xml:lang="zh-Hans">文章页</text>
+<text x="320.0" y="181.0" class="en" text-anchor="middle" xml:lang="en">Article page</text>
+<rect x="24" y="244" width="260" height="86" fill="#fff" stroke="#171717" stroke-width="2"/>
+<text x="154.0" y="282.0" class="zh" text-anchor="middle" xml:lang="zh-Hans">客户端工具栏</text>
+<text x="154.0" y="309.0" class="en" text-anchor="middle" xml:lang="en">Client toolbar</text>
+<rect x="356" y="244" width="260" height="86" fill="#fff" stroke="#171717" stroke-width="2" stroke-dasharray="7 5"/>
+<text x="486.0" y="282.0" class="zh" text-anchor="middle" xml:lang="zh-Hans">再评估正文</text>
+<text x="486.0" y="309.0" class="en" text-anchor="middle" xml:lang="en">Then evaluate body</text>
+<rect x="356" y="356" width="260" height="86" fill="#171717" stroke="#171717" stroke-width="2"/>
+<text x="486.0" y="394.0" class="zh" text-anchor="middle" xml:lang="zh-Hans" style="fill:#fff">摘要</text>
+<text x="486.0" y="421.0" class="en" text-anchor="middle" xml:lang="en" style="fill:#fff">Summary</text>
+<text x="24" y="395" class="zh" text-anchor="start" xml:lang="zh-Hans">先转为服务端组件</text>
+<text x="24" y="422" class="en" text-anchor="start" xml:lang="en">Convert to RSC first</text>
+<path d="M279 399H349" fill="none" stroke="#171717" stroke-width="2.2" marker-end="url(#arrow)"/>
+</svg>

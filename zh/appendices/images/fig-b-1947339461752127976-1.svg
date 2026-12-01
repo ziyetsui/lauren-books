@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="412" viewBox="0 0 640 412" role="img" aria-labelledby="title desc">
+<title id="title">库在发布前完成优化 / A library ships pre-optimized code</title>
+<desc id="desc">库作者可以在发布前运行 React Compiler。应用安装库时就能拿到已优化的代码，即使应用自己的构建没有运行编译器。 A library author can run React Compiler before publishing. The app receives the optimized library code at install time, even if its own build runs without the compiler.</desc>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#171717"/></marker></defs>
+<style>.zh{font-family:"PingFang SC","Noto Sans CJK SC","Microsoft YaHei",sans-serif}.en{font-family:Georgia,"Times New Roman",serif}.code{font-family:Menlo,Consolas,monospace}.strong{font-weight:600}</style>
+<rect width="100%" height="100%" fill="#fff"/>
+<text x="24" y="42" class="zh strong" font-size="33" text-anchor="start" fill="#171717" xml:lang="zh-Hans">库在发布前完成优化</text>
+<text x="24" y="76" class="en" font-size="27" text-anchor="start" fill="#171717" xml:lang="en">A library ships pre-optimized code</text>
+<path d="M24 96H616" fill="none" stroke="#777777" stroke-width="1.7"/>
+<rect x="24" y="122" width="332" height="262" fill="#f4f4f4" stroke="#777777" stroke-width="1.6"/>
+<rect x="368" y="122" width="248" height="262" fill="#fff" stroke="#777777" stroke-width="1.6"/>
+<text x="42" y="157" class="zh strong" font-size="23" text-anchor="start" fill="#171717" xml:lang="zh-Hans">库作者</text>
+<text x="42" y="183" class="en strong" font-size="21" text-anchor="start" fill="#464646" xml:lang="en">Library author</text>
+<text x="386" y="157" class="zh strong" font-size="23" text-anchor="start" fill="#171717" xml:lang="zh-Hans">库使用者</text>
+<text x="386" y="183" class="en strong" font-size="21" text-anchor="start" fill="#464646" xml:lang="en">Library consumer</text>
+<path d="M42 199H338M386 199H598" fill="none" stroke="#777777" stroke-width="1.7"/>
+<text x="42" y="237" class="zh" font-size="23" text-anchor="start" fill="#171717" xml:lang="zh-Hans">运行 React Compiler</text>
+<text x="42" y="263" class="en" font-size="21" text-anchor="start" fill="#464646" xml:lang="en">Run React Compiler</text>
+<path d="M57 275V290" fill="none" stroke="#171717" stroke-width="1.7" marker-end="url(#arrow)"/>
+<text x="42" y="323" class="zh" font-size="23" text-anchor="start" fill="#171717" xml:lang="zh-Hans">发布软件包</text>
+<text x="42" y="349" class="en" font-size="21" text-anchor="start" fill="#464646" xml:lang="en">Publish package</text>
+<path d="M299 320H375" fill="none" stroke="#171717" stroke-width="1.7" marker-end="url(#arrow)"/>
+<text x="391" y="323" class="zh" font-size="23" text-anchor="start" fill="#171717" xml:lang="zh-Hans">安装已优化的库</text>
+<text x="391" y="349" class="en" font-size="21" text-anchor="start" fill="#464646" xml:lang="en">Install optimized code</text>
+</svg>

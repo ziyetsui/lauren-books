@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="528" viewBox="0 0 640 528" role="img" aria-labelledby="title desc">
+<title id="title">四路并行构建 ／ Four concurrent CI jobs</title>
+<desc id="desc">图中的测试套件分成四组并行运行。最后一组结束后，流水线才汇总四组结果。条带长度仅用于说明各组可在不同时间完成。 An example test suite runs in four parallel shards. The pipeline collects the results after the last shard finishes. Bar lengths illustrate different finish times.</desc>
+<defs>
+  <marker id="arrow" viewBox="0 0 10 10" markerWidth="9" markerHeight="9" refX="10" refY="5" markerUnits="userSpaceOnUse" orient="auto">
+    <path d="M0 0L10 5 0 10Z" fill="#171717"/>
+  </marker>
+</defs>
+<style>
+  text { fill:#171717; font-family:"Helvetica Neue", Arial, "PingFang SC", "Noto Sans CJK SC", "Microsoft YaHei", sans-serif; }
+  .zh-title { font-size:38px; font-weight:700; }
+  .en-title { font-size:30px; font-weight:500; }
+  .zh { font-size:28px; font-weight:600; }
+  .en { font-size:24px; }
+  .zh-small { font-size:25px; font-weight:600; }
+  .en-small { font-size:22px; }
+  .mono { font-family:"SFMono-Regular", Menlo, Consolas, monospace; font-size:24px; }
+</style>
+<rect width="640" height="528" fill="#fff"/>
+<text x="24" y="46" class="zh-title" text-anchor="start" xml:lang="zh-Hans">四路并行构建</text>
+<text x="24" y="79" class="en-title" text-anchor="start" xml:lang="en">Four concurrent CI jobs</text>
+<path d="M24 99H616" fill="none" stroke="#171717" stroke-width="1.35"/>
+<text x="208" y="139" class="zh-small" text-anchor="middle" xml:lang="zh-Hans">同时开始</text>
+<text x="208" y="166" class="en-small" text-anchor="middle" xml:lang="en">Start together</text>
+<text x="536" y="139" class="zh-small" text-anchor="middle" xml:lang="zh-Hans">汇总结果</text>
+<text x="536" y="166" class="en-small" text-anchor="middle" xml:lang="en">Collect results</text>
+<path d="M208 184V426M536 184V426" fill="none" stroke="#171717" stroke-width="1.35"/>
+<text x="24" y="211" class="zh-small" text-anchor="start" xml:lang="zh-Hans">测试组 1</text>
+<text x="24" y="238" class="en-small" text-anchor="start" xml:lang="en">Shard 1</text>
+<rect x="208" y="209" width="234" height="18" fill="#171717" stroke="#171717" stroke-width="2"/>
+<path d="M442 218H531" fill="none" stroke="#171717" stroke-width="1.35" stroke-dasharray="7 5"/>
+<circle cx="536" cy="218" r="4" fill="#fff" stroke="#171717" stroke-width="2"/>
+<text x="24" y="270" class="zh-small" text-anchor="start" xml:lang="zh-Hans">测试组 2</text>
+<text x="24" y="297" class="en-small" text-anchor="start" xml:lang="en">Shard 2</text>
+<rect x="208" y="268" width="288" height="18" fill="#171717" stroke="#171717" stroke-width="2"/>
+<path d="M496 277H531" fill="none" stroke="#171717" stroke-width="1.35" stroke-dasharray="7 5"/>
+<circle cx="536" cy="277" r="4" fill="#fff" stroke="#171717" stroke-width="2"/>
+<text x="24" y="329" class="zh-small" text-anchor="start" xml:lang="zh-Hans">测试组 3</text>
+<text x="24" y="356" class="en-small" text-anchor="start" xml:lang="en">Shard 3</text>
+<rect x="208" y="327" width="201" height="18" fill="#171717" stroke="#171717" stroke-width="2"/>
+<path d="M409 336H531" fill="none" stroke="#171717" stroke-width="1.35" stroke-dasharray="7 5"/>
+<circle cx="536" cy="336" r="4" fill="#fff" stroke="#171717" stroke-width="2"/>
+<text x="24" y="388" class="zh-small" text-anchor="start" xml:lang="zh-Hans">测试组 4</text>
+<text x="24" y="415" class="en-small" text-anchor="start" xml:lang="en">Shard 4</text>
+<rect x="208" y="386" width="328" height="18" fill="#171717" stroke="#171717" stroke-width="2"/>
+<circle cx="536" cy="395" r="4" fill="#171717" stroke="#171717" stroke-width="2"/>
+<path d="M208 451H536" fill="none" stroke="#171717" stroke-width="1.35" marker-end="url(#arrow)"/>
+<text x="372" y="484" class="zh-small" text-anchor="middle" xml:lang="zh-Hans">时间</text>
+<text x="372" y="511" class="en-small" text-anchor="middle" xml:lang="en">Time</text>
+</svg>

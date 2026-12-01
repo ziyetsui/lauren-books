@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="498" viewBox="0 0 640 498" role="img" aria-labelledby="title desc">
+<title id="title">先筛选，再触发例行任务 ／ Filtering events before a routine runs</title>
+<desc id="desc">在帖子所举的订阅例子中，先判断来信是否来自客户 X。仅在匹配时才生成摘要并将客户反馈写入 Notion。 In the post’s subscription example, the routine checks whether an email came from Client X. A match triggers a summary that records the client’s feedback in Notion.</desc>
+<defs>
+  <marker id="arrow" viewBox="0 0 10 10" markerWidth="9" markerHeight="9" refX="10" refY="5" markerUnits="userSpaceOnUse" orient="auto">
+    <path d="M0 0L10 5 0 10Z" fill="#171717"/>
+  </marker>
+</defs>
+<style>
+  text { fill:#171717; font-family:"Helvetica Neue", Arial, "PingFang SC", "Noto Sans CJK SC", "Microsoft YaHei", sans-serif; }
+  .zh-title { font-size:38px; font-weight:700; }
+  .en-title { font-size:30px; font-weight:500; }
+  .zh { font-size:28px; font-weight:600; }
+  .en { font-size:24px; }
+  .zh-small { font-size:25px; font-weight:600; }
+  .en-small { font-size:22px; }
+  .mono { font-family:"SFMono-Regular", Menlo, Consolas, monospace; font-size:24px; }
+</style>
+<rect width="640" height="498" fill="#fff"/>
+<text x="24" y="46" class="zh-title" text-anchor="start" xml:lang="zh-Hans">先筛选，再触发例行任务</text>
+<text x="24" y="79" class="en-title" text-anchor="start" xml:lang="en">Filtering events before a routine runs</text>
+<path d="M24 99H616" fill="none" stroke="#171717" stroke-width="1.35"/>
+<rect x="179" y="117" width="282" height="74" fill="#fff" stroke="#171717" stroke-width="2"/>
+<text x="320.0" y="149.0" class="zh" text-anchor="middle" xml:lang="zh-Hans">收到邮件</text>
+<text x="320.0" y="176.0" class="en" text-anchor="middle" xml:lang="en">Incoming email</text>
+<path d="M320 191V215" fill="none" stroke="#171717" stroke-width="2.2" marker-end="url(#arrow)"/>
+<path d="M320 214L501 285L320 356L139 285Z" fill="#f2f2f2" stroke="#171717" stroke-width="2"/>
+<text x="320" y="279" class="zh-small" text-anchor="middle" xml:lang="zh-Hans">来自客户 X？</text>
+<text x="320" y="306" class="en-small" text-anchor="middle" xml:lang="en">From Client X?</text>
+<path d="M151 290V386" fill="none" stroke="#171717" stroke-width="2.2" marker-end="url(#arrow)"/>
+<path d="M489 290V386" fill="none" stroke="#171717" stroke-width="2.2" marker-end="url(#arrow)"/>
+<text x="126" y="339" class="zh-small" text-anchor="end" xml:lang="zh-Hans">是</text>
+<text x="126" y="366" class="en-small" text-anchor="end" xml:lang="en">Yes</text>
+<text x="514" y="339" class="zh-small" text-anchor="start" xml:lang="zh-Hans">否</text>
+<text x="514" y="366" class="en-small" text-anchor="start" xml:lang="en">No</text>
+<rect x="24" y="387" width="254" height="85" fill="#171717" stroke="#171717" stroke-width="2"/>
+<text x="151.0" y="424.5" class="zh-small" text-anchor="middle" xml:lang="zh-Hans" style="fill:#fff">摘要写入 Notion</text>
+<text x="151.0" y="451.5" class="en-small" text-anchor="middle" xml:lang="en" style="fill:#fff">Summary → Notion</text>
+<rect x="362" y="387" width="254" height="85" fill="#fff" stroke="#171717" stroke-width="2" stroke-dasharray="7 5"/>
+<text x="489.0" y="424.5" class="zh-small" text-anchor="middle" xml:lang="zh-Hans">跳过</text>
+<text x="489.0" y="451.5" class="en-small" text-anchor="middle" xml:lang="en">Skip</text>
+</svg>

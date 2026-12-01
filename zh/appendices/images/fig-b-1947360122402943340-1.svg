@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="465" viewBox="0 0 640 465" role="img" aria-labelledby="title desc">
+<title id="title">缓存与重算应得到同一结果 / Caching and recomputing should agree</title>
+<desc id="desc">用总价计算检验 useMemo 是否只是性能优化。输入相同时，读取缓存和重新计算都应得出同一总价。 A total-price calculation tests whether useMemo serves only as a performance optimization. With the same inputs, reading the cache and recalculating should yield the same total.</desc>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#171717"/></marker></defs>
+<style>.zh{font-family:"PingFang SC","Noto Sans CJK SC","Microsoft YaHei",sans-serif}.en{font-family:Georgia,"Times New Roman",serif}.code{font-family:Menlo,Consolas,monospace}.strong{font-weight:600}</style>
+<rect width="100%" height="100%" fill="#fff"/>
+<text x="24" y="42" class="zh strong" font-size="33" text-anchor="start" fill="#171717" xml:lang="zh-Hans">缓存与重算应得到同一结果</text>
+<text x="24" y="76" class="en" font-size="27" text-anchor="start" fill="#171717" xml:lang="en">Caching and recomputing should agree</text>
+<path d="M24 96H616" fill="none" stroke="#777777" stroke-width="1.7"/>
+<rect x="136" y="120" width="368" height="100" fill="#f4f4f4" stroke="#777777" stroke-width="1.6"/>
+<text x="320.0" y="150" class="zh" font-size="23" text-anchor="middle" fill="#171717" xml:lang="zh-Hans">同一组输入</text>
+<text x="320.0" y="176" class="en" font-size="21" text-anchor="middle" fill="#464646" xml:lang="en">Same inputs</text>
+<text x="320.0" y="203" class="code" font-size="21" text-anchor="middle" fill="#171717">price = 7, qty = 3</text>
+<path d="M320 220V241H166V257" fill="none" stroke="#171717" stroke-width="1.7" marker-end="url(#arrow)"/>
+<path d="M320 241H474V257" fill="none" stroke="#171717" stroke-width="1.7" marker-end="url(#arrow)"/>
+<rect x="24" y="268" width="284" height="78" fill="#fff" stroke="#777777" stroke-width="1.6"/>
+<text x="166.0" y="302.0" class="zh" font-size="23" text-anchor="middle" fill="#171717" xml:lang="zh-Hans">缓存命中</text>
+<text x="166.0" y="328.0" class="en" font-size="21" text-anchor="middle" fill="#464646" xml:lang="en">Read cached total</text>
+<rect x="332" y="268" width="284" height="78" fill="#fff" stroke="#777777" stroke-width="1.6"/>
+<text x="474.0" y="302.0" class="zh" font-size="23" text-anchor="middle" fill="#171717" xml:lang="zh-Hans">重新计算</text>
+<text x="474.0" y="328.0" class="en" font-size="21" text-anchor="middle" fill="#464646" xml:lang="en">Recalculate total</text>
+<path d="M166 346V372H320" fill="none" stroke="#171717" stroke-width="1.7"/>
+<path d="M474 346V372H320V390" fill="none" stroke="#171717" stroke-width="1.7" marker-end="url(#arrow)"/>
+<text x="216" y="427" class="zh" font-size="23" text-anchor="middle" fill="#171717" xml:lang="zh-Hans">相同结果</text>
+<text x="216" y="453" class="en" font-size="21" text-anchor="middle" fill="#464646" xml:lang="en">Same result</text>
+<text x="424" y="442" class="code" font-size="27" text-anchor="middle" fill="#171717">21</text>
+</svg>

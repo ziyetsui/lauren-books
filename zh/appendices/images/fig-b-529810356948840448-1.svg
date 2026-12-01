@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="443" viewBox="0 0 640 443" role="img" aria-labelledby="title desc">
+<title id="title">观察模型的 isDirty / Watching a model’s isDirty</title>
+<desc id="desc">以当时的 Ember Data API 为例。监听 DS.Model 的 isDirty，可以看到标题被编辑后模型变为有未保存改动，撤销改动后恢复干净。 An example using the Ember Data API of the time. Observing isDirty on a DS.Model shows when a title edit makes the model dirty and when rolling back clears it.</desc>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#171717"/></marker></defs>
+<style>.zh{font-family:"PingFang SC","Noto Sans CJK SC","Microsoft YaHei",sans-serif}.en{font-family:Georgia,"Times New Roman",serif}.code{font-family:Menlo,Consolas,monospace}.strong{font-weight:600}</style>
+<rect width="100%" height="100%" fill="#fff"/>
+<text x="24" y="42" class="zh strong" font-size="33" text-anchor="start" fill="#171717" xml:lang="zh-Hans">观察模型的 isDirty</text>
+<text x="24" y="76" class="en" font-size="27" text-anchor="start" fill="#171717" xml:lang="en">Watching a model’s isDirty</text>
+<path d="M24 96H616" fill="none" stroke="#777777" stroke-width="1.7"/>
+<text x="24" y="140" class="zh" font-size="23" text-anchor="start" fill="#171717" xml:lang="zh-Hans">模型字段</text>
+<text x="24" y="166" class="en" font-size="21" text-anchor="start" fill="#464646" xml:lang="en">Model field</text>
+<text x="251" y="157" class="code" font-size="21" text-anchor="start" fill="#171717">title: &quot;Draft&quot; → &quot;Final&quot;</text>
+<path d="M24 184H616" fill="none" stroke="#777777" stroke-width="1.7"/>
+<text x="40" y="223" class="zh" font-size="23" text-anchor="start" fill="#171717" xml:lang="zh-Hans">有改动</text>
+<text x="40" y="249" class="en" font-size="21" text-anchor="start" fill="#464646" xml:lang="en">Dirty</text>
+<text x="40" y="307" class="zh" font-size="23" text-anchor="start" fill="#171717" xml:lang="zh-Hans">干净</text>
+<text x="40" y="333" class="en" font-size="21" text-anchor="start" fill="#464646" xml:lang="en">Clean</text>
+<path d="M144 210V337H604" fill="none" stroke="#777777" stroke-width="1.7"/>
+<path d="M145 317H604" fill="none" stroke="#777777" stroke-width="1.7" stroke-dasharray="6 5"/>
+<path d="M157 317H276V233H472V317H603" fill="none" stroke="#171717" stroke-width="1.7"/>
+<circle cx="276" cy="233" r="4" fill="#171717"/>
+<circle cx="472" cy="317" r="4" fill="#171717"/>
+<text x="181" y="301" class="code" font-size="21" text-anchor="start" fill="#171717">false</text>
+<text x="334" y="220" class="code" font-size="21" text-anchor="start" fill="#171717">true</text>
+<text x="523" y="301" class="code" font-size="21" text-anchor="start" fill="#171717">false</text>
+<path d="M276 343V358" fill="none" stroke="#777777" stroke-width="1.7"/>
+<path d="M472 343V358" fill="none" stroke="#777777" stroke-width="1.7"/>
+<text x="276" y="389" class="zh" font-size="23" text-anchor="middle" fill="#171717" xml:lang="zh-Hans">编辑标题</text>
+<text x="276" y="415" class="en" font-size="21" text-anchor="middle" fill="#464646" xml:lang="en">Edit title</text>
+<text x="472" y="389" class="zh" font-size="23" text-anchor="middle" fill="#171717" xml:lang="zh-Hans">撤销改动</text>
+<text x="472" y="415" class="en" font-size="21" text-anchor="middle" fill="#464646" xml:lang="en">Roll back</text>
+</svg>

@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="412" viewBox="0 0 640 412" role="img" aria-labelledby="title desc">
+<title id="title">例行任务体检 ／ A health check for routines</title>
+<desc id="desc">将 Dr Eggbot 的体检设为例行任务时，默认每周运行。示意报告用两条虚构任务展示它会标记的两类问题：任务闲置或运行开销大。 When scheduled, Dr Eggbot’s health check runs weekly by default. This sample report uses two fictional routines to show the two conditions it flags: unused routines and costly ones.</desc>
+<defs>
+  <marker id="arrow" viewBox="0 0 10 10" markerWidth="9" markerHeight="9" refX="10" refY="5" markerUnits="userSpaceOnUse" orient="auto">
+    <path d="M0 0L10 5 0 10Z" fill="#171717"/>
+  </marker>
+</defs>
+<style>
+  text { fill:#171717; font-family:"Helvetica Neue", Arial, "PingFang SC", "Noto Sans CJK SC", "Microsoft YaHei", sans-serif; }
+  .zh-title { font-size:38px; font-weight:700; }
+  .en-title { font-size:30px; font-weight:500; }
+  .zh { font-size:28px; font-weight:600; }
+  .en { font-size:24px; }
+  .zh-small { font-size:25px; font-weight:600; }
+  .en-small { font-size:22px; }
+  .mono { font-family:"SFMono-Regular", Menlo, Consolas, monospace; font-size:24px; }
+</style>
+<rect width="640" height="412" fill="#fff"/>
+<text x="24" y="46" class="zh-title" text-anchor="start" xml:lang="zh-Hans">例行任务体检</text>
+<text x="24" y="79" class="en-title" text-anchor="start" xml:lang="en">A health check for routines</text>
+<path d="M24 99H616" fill="none" stroke="#171717" stroke-width="1.35"/>
+<text x="24" y="141" class="zh" text-anchor="start" xml:lang="zh-Hans">每周体检（默认）</text>
+<text x="24" y="168" class="en" text-anchor="start" xml:lang="en">Weekly check by default</text>
+<rect x="24" y="186" width="592" height="205" fill="#fff" stroke="#171717" stroke-width="2"/>
+<rect x="24" y="186" width="592" height="71" fill="#f2f2f2" stroke="#171717" stroke-width="2"/>
+<path d="M375 186V391M24 324H616" fill="none" stroke="#171717" stroke-width="1.35"/>
+<text x="42" y="215" class="zh-small" text-anchor="start" xml:lang="zh-Hans">例行任务</text>
+<text x="42" y="242" class="en-small" text-anchor="start" xml:lang="en">Routine</text>
+<text x="397" y="215" class="zh-small" text-anchor="start" xml:lang="zh-Hans">体检标记</text>
+<text x="397" y="242" class="en-small" text-anchor="start" xml:lang="en">Flag</text>
+<text x="42" y="284" class="zh-small" text-anchor="start" xml:lang="zh-Hans">周报草稿</text>
+<text x="42" y="311" class="en-small" text-anchor="start" xml:lang="en">Weekly draft</text>
+<text x="397" y="284" class="zh-small" text-anchor="start" xml:lang="zh-Hans">闲置</text>
+<text x="397" y="311" class="en-small" text-anchor="start" xml:lang="en">Unused</text>
+<text x="42" y="351" class="zh-small" text-anchor="start" xml:lang="zh-Hans">聊天摘要</text>
+<text x="42" y="378" class="en-small" text-anchor="start" xml:lang="en">Chat digest</text>
+<text x="397" y="351" class="zh-small" text-anchor="start" xml:lang="zh-Hans">开销大</text>
+<text x="397" y="378" class="en-small" text-anchor="start" xml:lang="en">Costly</text>
+</svg>

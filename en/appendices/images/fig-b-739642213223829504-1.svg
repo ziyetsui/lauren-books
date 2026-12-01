@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="419" viewBox="0 0 640 419" role="img" aria-labelledby="title desc">
+<title id="title">适配器里的复数类型名 / Plural types at the adapter boundary</title>
+<desc id="desc">用文章记录举例。Lauren 遇到的 Ember Data JSON API 适配器要求载荷里的 type 写成 posts，客户端的模型名仍可用 Post。 A post record illustrates the adapter convention Lauren encountered. The JSON API payload uses the resource type posts, while the client model can still be named Post.</desc>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#171717"/></marker></defs>
+<style>.zh{font-family:"PingFang SC","Noto Sans CJK SC","Microsoft YaHei",sans-serif}.en{font-family:Georgia,"Times New Roman",serif}.code{font-family:Menlo,Consolas,monospace}.strong{font-weight:600}</style>
+<rect width="100%" height="100%" fill="#fff"/>
+<text x="24" y="42" class="zh strong" font-size="33" text-anchor="start" fill="#171717" xml:lang="zh-Hans">适配器里的复数类型名</text>
+<text x="24" y="76" class="en" font-size="27" text-anchor="start" fill="#171717" xml:lang="en">Plural types at the adapter boundary</text>
+<path d="M24 96H616" fill="none" stroke="#777777" stroke-width="1.7"/>
+<text x="24" y="140" class="zh strong" font-size="23" text-anchor="start" fill="#171717" xml:lang="zh-Hans">接口载荷</text>
+<text x="24" y="166" class="en strong" font-size="21" text-anchor="start" fill="#464646" xml:lang="en">API payload</text>
+<text x="423" y="140" class="zh strong" font-size="23" text-anchor="start" fill="#171717" xml:lang="zh-Hans">客户端模型</text>
+<text x="423" y="166" class="en strong" font-size="21" text-anchor="start" fill="#464646" xml:lang="en">Client model</text>
+<rect x="24" y="184" width="304" height="114" fill="#f4f4f4" stroke="#777777" stroke-width="1.6"/>
+<text x="46" y="218" class="code" font-size="21" text-anchor="start" fill="#171717">&quot;type&quot;: &quot;posts&quot;</text>
+<text x="46" y="251" class="code" font-size="21" text-anchor="start" fill="#171717">&quot;id&quot;: &quot;42&quot;</text>
+<path d="M47 228H238" fill="none" stroke="#777777" stroke-width="1.7"/>
+<path d="M328 241H412" fill="none" stroke="#171717" stroke-width="1.7" marker-end="url(#arrow)"/>
+<rect x="423" y="184" width="193" height="114" fill="#fff" stroke="#777777" stroke-width="1.6"/>
+<text x="519.5" y="214" class="zh" font-size="23" text-anchor="middle" fill="#171717" xml:lang="zh-Hans">文章记录</text>
+<text x="519.5" y="240" class="en" font-size="21" text-anchor="middle" fill="#464646" xml:lang="en">Post record</text>
+<text x="519.5" y="267" class="code" font-size="21" text-anchor="middle" fill="#171717">Post #42</text>
+<path d="M218 229V320H45" fill="none" stroke="#777777" stroke-width="1.7"/>
+<text x="24" y="354" class="zh" font-size="23" text-anchor="start" fill="#171717" xml:lang="zh-Hans">载荷里的 type 用复数形式</text>
+<text x="24" y="380" class="en" font-size="21" text-anchor="start" fill="#464646" xml:lang="en">Use a plural type in the payload</text>
+</svg>

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="411" viewBox="0 0 640 411" role="img" aria-labelledby="title desc">
+<title id="title">两种对象，同一种读法 / Two objects, one way to read</title>
+<desc id="desc">同一个表单可以用熟悉的 get 调用从 DS.Model 或 changeset 读取 title。这个示例用两个不同的返回值说明，调用方式相同，读取的对象不同。 A form can read title from either a DS.Model or a changeset with the familiar get call. The two sample values show that the same call can read from different objects.</desc>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#171717"/></marker></defs>
+<style>.zh{font-family:"PingFang SC","Noto Sans CJK SC","Microsoft YaHei",sans-serif}.en{font-family:Georgia,"Times New Roman",serif}.code{font-family:Menlo,Consolas,monospace}.strong{font-weight:600}</style>
+<rect width="100%" height="100%" fill="#fff"/>
+<text x="24" y="42" class="zh strong" font-size="33" text-anchor="start" fill="#171717" xml:lang="zh-Hans">两种对象，同一种读法</text>
+<text x="24" y="76" class="en" font-size="27" text-anchor="start" fill="#171717" xml:lang="en">Two objects, one way to read</text>
+<path d="M24 96H616" fill="none" stroke="#777777" stroke-width="1.7"/>
+<rect x="156" y="120" width="328" height="99" fill="#f4f4f4" stroke="#777777" stroke-width="1.6"/>
+<text x="320.0" y="150" class="zh" font-size="23" text-anchor="middle" fill="#171717" xml:lang="zh-Hans">表单读取标题</text>
+<text x="320.0" y="176" class="en" font-size="21" text-anchor="middle" fill="#464646" xml:lang="en">Form reads the title</text>
+<text x="320.0" y="203" class="code" font-size="21" text-anchor="middle" fill="#171717">record.get(&quot;title&quot;)</text>
+<path d="M320 219V247H166V273" fill="none" stroke="#171717" stroke-width="1.7" marker-end="url(#arrow)"/>
+<path d="M320 247H474V273" fill="none" stroke="#171717" stroke-width="1.7" marker-end="url(#arrow)"/>
+<rect x="24" y="284" width="284" height="101" fill="#fff" stroke="#777777" stroke-width="1.6"/>
+<text x="166.0" y="314" class="zh" font-size="23" text-anchor="middle" fill="#171717" xml:lang="zh-Hans">模型实例</text>
+<text x="166.0" y="340" class="en" font-size="21" text-anchor="middle" fill="#464646" xml:lang="en">DS.Model</text>
+<text x="166.0" y="367" class="code" font-size="21" text-anchor="middle" fill="#171717">&quot;Draft&quot;</text>
+<rect x="332" y="284" width="284" height="101" fill="#fff" stroke="#777777" stroke-width="1.6"/>
+<text x="474.0" y="314" class="zh" font-size="23" text-anchor="middle" fill="#171717" xml:lang="zh-Hans">编辑对象</text>
+<text x="474.0" y="340" class="en" font-size="21" text-anchor="middle" fill="#464646" xml:lang="en">Changeset</text>
+<text x="474.0" y="367" class="code" font-size="21" text-anchor="middle" fill="#171717">&quot;Final&quot;</text>
+</svg>
