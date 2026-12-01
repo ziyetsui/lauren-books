@@ -1,0 +1,179 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>12. How to understand a compiler or runtime by studying a small working system | Appendix A</title>
+  <link rel="stylesheet" href="appendices.css">
+</head>
+<body>
+<main>
+  <header>
+    <p class="eyebrow">Appendix A</p>
+    <h1>12. How to understand a compiler or runtime by studying a small working system</h1>
+    <h2 lang="zh-CN">12　从一个能运行的小系统读懂编译器或运行时</h2>
+    <p class="meta">Lauren Tan · @poteto · 26 posts · Dates in UTC</p>
+    <nav class="appendix-navigation" aria-label="Appendix navigation">
+      <a href="../index.html#book-appendices">Book appendices</a>
+      <a href="a.html">Appendix A themes</a>
+      <a href="b.html">Appendix B</a>
+      <a href="../../zh/appendices/a-12.html" lang="zh-CN" hreflang="zh-CN">中文</a>
+    </nav>
+  </header>
+  <article class="post" id="post-598487036249649153">
+    <p lang="en">Going through the source for Ember Inspector by @teddyzeenny is such a great way to learn about Ember internals. https://t.co/UnGeXiT906</p>
+    <p class="translation" lang="zh-CN">读一读 @teddyzeenny 写的 Ember Inspector 源码，是学习 Ember 内部原理的好办法。https://t.co/UnGeXiT906</p>
+    <p class="meta">12.01 · <time datetime="2015-05-13">2015-05-13</time> · Post · <a href="https://x.com/i/status/598487036249649153">Original on X</a></p>
+  </article>
+  <article class="post" id="post-855519010670104576">
+    <p lang="en">@MiguelCamba @trentmwillis @elixirlang Personally I would recommend learning the lang first and OTP. It's the killer feature of Elixir. See @sasajuric's https://t.co/IjyIz3JFve</p>
+    <p class="translation" lang="zh-CN">@MiguelCamba @trentmwillis @elixirlang 我个人建议先学这门语言和 OTP。OTP 是 Elixir 的杀手锏。可以看 @sasajuric 写的这本：https://t.co/IjyIz3JFve</p>
+    <p class="meta">12.02 · <time datetime="2017-04-21">2017-04-21</time> · Reply · <a href="https://x.com/i/status/855519010670104576">Original on X</a></p>
+  </article>
+  <article class="post" id="post-869045067503198209">
+    <p lang="en">I read the OTP sections again on my flight back from 🇵🇱 Can't recommend this book enough! https://t.co/IjyIz3JFve https://t.co/GhnQ3v9ggL</p>
+    <p class="translation" lang="zh-CN">从 🇵🇱 飞回来的路上，我又把讲 OTP 的章节读了一遍。这本书怎么推荐都不为过！https://t.co/IjyIz3JFve https://t.co/GhnQ3v9ggL</p>
+    <p class="meta">12.03 · <time datetime="2017-05-29">2017-05-29</time> · Quote post · <a href="https://x.com/i/status/869045067503198209">Original on X</a></p>
+  </article>
+  <article class="post" id="post-960780431699267584">
+    <p lang="en">@damncabbage The learning curve can be quite steep for people coming from an OO language. Learning OTP is also not as easy as it could be</p>
+    <p class="translation" lang="zh-CN">@damncabbage 对原来用面向对象语言的人来说，学起来可能相当吃力。OTP 学起来也比本来可以做到的要难。</p>
+    <p class="meta">12.04 · <time datetime="2018-02-06">2018-02-06</time> · Reply · <a href="https://x.com/i/status/960780431699267584">Original on X</a></p>
+  </article>
+  <article class="post" id="post-1211431060791185409">
+    <p lang="en">going to start streaming again today! working on more evaluation: conditionals, return statements, error handling, maybe let statements as well</p>
+    <p class="translation" lang="zh-CN">今天要重新开始直播了！继续实现求值：条件分支、return 语句、错误处理，也许还有 let 语句。</p>
+    <p class="meta">12.05 · <time datetime="2019-12-29">2019-12-29</time> · Quote post · <a href="https://x.com/i/status/1211431060791185409">Original on X</a></p>
+  </article>
+  <article class="post" id="post-1240437542345781248">
+    <p lang="en">My new go-to project for learning a new prog language is @thorstenball's excellent writing on interpreters (https://t.co/GYdmc3cZMw) and compilers (https://t.co/GfVQa8XJcx). Now implementing it in #rustlang, @jsjoeio got me excited about it again :D</p>
+    <p class="translation" lang="zh-CN">我现在学新编程语言时最爱做的项目，就是跟着 @thorstenball 写得特别棒的两本书，动手实现解释器（https://t.co/GYdmc3cZMw）和编译器（https://t.co/GfVQa8XJcx）。现在正用 #rustlang 来实现，@jsjoeio 又把我的兴致勾起来了 :D</p>
+    <p class="meta">12.06 · <time datetime="2020-03-19">2020-03-19</time> · Post · <a href="https://x.com/i/status/1240437542345781248">Original on X</a></p>
+  </article>
+  <article class="post" id="post-1240492167488892929">
+    <p lang="en">Another great resource on the topic is https://t.co/Sjl5WqngKU by @munificentbob. Bob takes a few different approaches with Lox compared to Monkey (the two languages implemented in their books) so it’s interesting to compare</p>
+    <p class="translation" lang="zh-CN">关于这个主题，还有一份很棒的资料：https://t.co/Sjl5WqngKU ，作者是 @munificentbob。Lox 和 Monkey 分别是两位作者在书中实现的语言，Bob 在 Lox 上有几处采用了和 Monkey 不同的做法，对照起来很有意思。</p>
+    <p class="meta">12.07 · <time datetime="2020-03-19">2020-03-19</time> · Reply · <a href="https://x.com/i/status/1240492167488892929">Original on X</a></p>
+  </article>
+  <article class="post" id="post-1256254418116206597">
+    <p lang="en">Building your own toy framework, compiler, language, component library, etc is also a great way to learn new mental models. In doing so, you’ll spend a lot of time reading code that others wrote. “How did they do that?” is your call to acquiring new ways of thinking.</p>
+    <p class="translation" lang="zh-CN">自己动手写个玩具框架、编译器、编程语言或组件库之类的，也是学习新思维模型的好办法。在这个过程中，你会花很多时间读别人写的代码。“他们是怎么做到的？”当你问出这个问题，就有机会学到一种新的思考方式。</p>
+    <p class="meta">12.08 · <time datetime="2020-05-01">2020-05-01</time> · Reply · <a href="https://x.com/i/status/1256254418116206597">Original on X</a></p>
+  </article>
+  <article class="post" id="post-1428061207492169738">
+    <p lang="en">I've always been interested in programming languages and compilers but never had much exposure to it in my old day job(s) as a UIE, outside of writing Babel/ESLint plugins. Didn't study CS either. @thorstenball's pragmatic books have been a huge boon and I highly recommend them!</p>
+    <p class="translation" lang="zh-CN">我一直对编程语言和编译器很感兴趣，但以前做 UI 工程师的几份本职工作里，除了写 Babel/ESLint 插件，实在没多少接触这些东西的机会。我也不是计算机科班出身。@thorstenball 那几本注重实践的书帮了我大忙，强烈推荐！</p>
+    <p class="meta">12.09 · <time datetime="2021-08-18">2021-08-18</time> · Reply · <a href="https://x.com/i/status/1428061207492169738">Original on X</a></p>
+  </article>
+  <article class="post" id="post-1428061210960879625">
+    <p lang="en">I found that the videos where Jon implemented and explained core abstractions like RefCell from scratch were the resources that made Rust start "clicking" for me. I'm also really looking forward to the book he's writing: https://t.co/83l7li8CmA</p>
+    <p class="translation" lang="zh-CN">真正让我开始对 Rust 有种“通了！”的感觉的，是 Jon 从零实现并讲解 RefCell 等核心抽象的那些视频。我也很期待他正在写的书：https://t.co/83l7li8CmA</p>
+    <p class="meta">12.10 · <time datetime="2021-08-18">2021-08-18</time> · Reply · <a href="https://x.com/i/status/1428061210960879625">Original on X</a></p>
+  </article>
+  <article class="post" id="post-1428071760046460943">
+    <p lang="en">@richardiii @thorstenball Yeah! In the TS version I only ended up writing the interpreter (https://t.co/aDvjGweiDe) which is the first book. The second compiler book builds upon the lexer/parser from the first one, but I knew I wanted to write the compiler w Rust. so I just ended up redoing it all in Rust</p>
+    <p class="translation" lang="zh-CN">@richardiii @thorstenball 对！我用 TS 最后只写了解释器（https://t.co/aDvjGweiDe），也就是第一本书的内容。第二本讲编译器，是在第一本的词法分析器和语法分析器之上接着写的，但我早就想好要用 Rust 写编译器，所以最后干脆用 Rust 把整套都重写了一遍。</p>
+    <p class="meta">12.11 · <time datetime="2021-08-18">2021-08-18</time> · Post · <a href="https://x.com/i/status/1428071760046460943">Original on X</a></p>
+  </article>
+  <article class="post" id="post-1428076120834985988">
+    <p lang="en">@thorstenball I called it monkers as a play on “monkey + rs”, and also because at the time I thought you’d have to be bonkers if you wanted to use my implementation for anything real 😂</p>
+    <p class="translation" lang="zh-CN">@thorstenball 我给它起名叫 monkers，一是玩了个“monkey + rs”的文字游戏，二是当时我觉得，谁要是真想拿我写的这个实现干正事，那肯定是疯了（bonkers）😂</p>
+    <p class="meta">12.12 · <time datetime="2021-08-18">2021-08-18</time> · Reply · <a href="https://x.com/i/status/1428076120834985988">Original on X</a></p>
+  </article>
+  <article class="post" id="post-1428382265625743368">
+    <p lang="en">@itsmeSTYJ Ooh yeah that's gnarly lol. I'd probably start looking at unit tests to get build some practical intuition: https://t.co/qHUFTQDzw1. As for understanding the signature itself, maybe these might help: 
+
+- https://t.co/a6u3edNBxs
+- https://t.co/LUDjcubhDl
+- https://t.co/RFt06IetqS</p>
+    <p class="translation" lang="zh-CN">@itsmeSTYJ 哎呀，这个确实够绕的，哈哈。换作我，大概会先看看单元测试，从实际例子里找找感觉：https://t.co/qHUFTQDzw1。至于怎么读懂这个签名本身，这几个链接也许有帮助：
+
+- https://t.co/a6u3edNBxs
+- https://t.co/LUDjcubhDl
+- https://t.co/RFt06IetqS</p>
+    <p class="meta">12.13 · <time datetime="2021-08-19">2021-08-19</time> · Post · <a href="https://x.com/i/status/1428382265625743368">Original on X</a></p>
+  </article>
+  <article class="post" id="post-1451212416742739973">
+    <p lang="en">@maxlynch never did CS, but I wish I did! thankfully we have people like @thorstenball and @munificentbob demystifying it for the rest of us</p>
+    <p class="translation" lang="zh-CN">@maxlynch 我没学过计算机科学，倒是一直希望自己学过！好在有 @thorstenball 和 @munificentbob 这样的人，能把这些东西给我们这些外行讲明白。</p>
+    <p class="meta">12.14 · <time datetime="2021-10-21">2021-10-21</time> · Post · <a href="https://x.com/i/status/1451212416742739973">Original on X</a></p>
+  </article>
+  <article class="post" id="post-1563216842893959168">
+    <p lang="en">typescript might be another one, i liked this talk from @orta walking through it’s architecture: https://t.co/hGAJDSrBG4 plus i think it’s kinda neat that the type checker is literally a single file</p>
+    <p class="translation" lang="zh-CN">TypeScript 也算一个。我很喜欢 @orta 梳理它的架构的这场演讲：https://t.co/hGAJDSrBG4。而且整个类型检查器居然就写在一个文件里，我觉得还挺酷的。</p>
+    <p class="meta">12.15 · <time datetime="2022-08-26">2022-08-26</time> · Reply · <a href="https://x.com/i/status/1563216842893959168">Original on X</a></p>
+  </article>
+  <article class="post" id="post-1563220135493910530">
+    <p lang="en">id be trolling if I didn’t mention @thorstenball’s excellent books on interpreters and compilers:
+
+https://t.co/GYdmc3v90E
+https://t.co/GfVQa9fSqF
+
+the language you implement isn’t one used in production, but it’s still an incredible resource to get started!</p>
+    <p class="translation" lang="zh-CN">要是连 @thorstenball 那两本讲解释器和编译器的好书都不提，我就真是在逗大家玩了：
+
+https://t.co/GYdmc3v90E
+https://t.co/GfVQa9fSqF
+
+你跟着书实现的语言虽然不用于生产环境，但这两本书用来入门实在太棒了！</p>
+    <p class="meta">12.16 · <time datetime="2022-08-26">2022-08-26</time> · Reply · <a href="https://x.com/i/status/1563220135493910530">Original on X</a></p>
+  </article>
+  <article class="post" id="post-1563234153503801344">
+    <p lang="en">brief interlude: i'm interested in this topic because a) building a compiler is a lot of fun, b) you'll become a better programmer, c) compilery things are everywhere. BUT getting into it is hard, esp. if you don't have formal CS education. more ppl should have this opportunity!</p>
+    <p class="translation" lang="zh-CN">插一句，我对这个话题感兴趣有三个原因：一，写编译器很好玩；二，它能让你成为更好的程序员；三，跟编译器有关的东西到处都是。可要入门真的很难，尤其是没系统学过计算机科学的话。应该让更多人有机会学这个！</p>
+    <p class="meta">12.17 · <time datetime="2022-08-26">2022-08-26</time> · Reply · <a href="https://x.com/i/status/1563234153503801344">Original on X</a></p>
+  </article>
+  <article class="post" id="post-1563237500524843008">
+    <p lang="en">@buildsghost ooh yes i absolutely loved this! I remember watching you live delivering this talk at emberconf in 2016. I think it was one of the first times I had come across anything that piqued my interest in compilers, i used to think they were esoteric and boring</p>
+    <p class="translation" lang="zh-CN">@buildsghost 噢对，我太喜欢这场了！我还记得 2016 年在 EmberConf 现场听你讲。这应该是我头几次被勾起对编译器的兴趣，以前我总觉得这东西又晦涩又无聊。</p>
+    <p class="meta">12.18 · <time datetime="2022-08-26">2022-08-26</time> · Reply · <a href="https://x.com/i/status/1563237500524843008">Original on X</a></p>
+  </article>
+  <article class="post" id="post-1563559942400839684">
+    <p lang="en">This is a great introduction (and has amazing ascii art!) if you have little to no background:</p>
+    <p class="translation" lang="zh-CN">如果你基本是从零开始，这份入门材料特别好（里面的 ASCII 字符画也超棒！）：</p>
+    <p class="meta">12.19 · <time datetime="2022-08-27">2022-08-27</time> · Reply · <a href="https://x.com/i/status/1563559942400839684">Original on X</a></p>
+  </article>
+  <article class="post" id="post-1563611018508619776">
+    <p lang="en">linters and other types of static analysis tools are also great ways to learn about compilers. they might not give you exposure to the entire pipeline, but you’ll still learn a lot about front and middle ends</p>
+    <p class="translation" lang="zh-CN">通过 linter 之类的静态分析工具来学编译器也很不错。虽然未必能接触到整个编译流程，但光是编译器前端和中端就够你学到不少东西了。</p>
+    <p class="meta">12.20 · <time datetime="2022-08-27">2022-08-27</time> · Reply · <a href="https://x.com/i/status/1563611018508619776">Original on X</a></p>
+  </article>
+  <article class="post" id="post-1589775349889765376">
+    <p lang="en">on a more fun note, I've been having fun learning about and working with SSA form this past week or so. for the longest time i roughly got the gist of what it was by reading wikipedia, but i had no idea what a concrete implementation looked like. now it's starting to make sense!</p>
+    <p class="translation" lang="zh-CN">说点好玩的，过去一周左右，我一直在学、也在实际用 SSA（静态单赋值）形式，挺开心的。很长一段时间里，我看过维基百科，大概知道它是怎么回事，却完全想象不出真正实现起来是什么样。现在终于开始弄明白了！</p>
+    <p class="meta">12.21 · <time datetime="2022-11-08">2022-11-08</time> · Post · <a href="https://x.com/i/status/1589775349889765376">Original on X</a></p>
+  </article>
+  <article class="post" id="post-1798729515377795566">
+    <p lang="en">it's probably a good time to say that you should check out @elixirlang! it's an amazing functional language that gives you superpowers, and learning it was one of the best things i've ever done. it helped me understand distributed systems a little better coming from the JS world</p>
+    <p class="translation" lang="zh-CN">说到这儿，正好推荐大家去看看 @elixirlang！这门函数式语言特别棒，用起来像有了超能力。学它是我做过的最值的事之一。我原本写 JS，是它让我对分布式系统多懂了一点。</p>
+    <p class="meta">12.22 · <time datetime="2024-06-06">2024-06-06</time> · Post · <a href="https://x.com/i/status/1798729515377795566">Original on X</a></p>
+  </article>
+  <article class="post" id="post-1798729517122695511">
+    <p lang="en">one thing that's interesting in Elixir is that your code runs on the Erlang VM, which was designed for extremely high availability and fault tolerance. this means you can write apps that can run almost forever while recovering from crashes and be distributed across many machines</p>
+    <p class="translation" lang="zh-CN">Elixir 有意思的一点是，你的代码跑在 Erlang 虚拟机上，而它在设计时追求的就是极高的可用性和容错能力。这意味着你写的应用可以分布在很多台机器上，遇到崩溃也能恢复，几乎可以一直运行下去。</p>
+    <p class="meta">12.23 · <time datetime="2024-06-06">2024-06-06</time> · Reply · <a href="https://x.com/i/status/1798729517122695511">Original on X</a></p>
+  </article>
+  <article class="post" id="post-1798729520897507445">
+    <p lang="en">i always recommend @sasajuric's talk on some of the superpowers you get from writing apps that run on the Erlang VM. it's been a while since i did Elixir though so please let me know if you have other recommendations for newcomers! https://t.co/TElUfqyBx7</p>
+    <p class="translation" lang="zh-CN">我总会推荐 @sasajuric 的这场演讲，讲的是把应用跑在 Erlang 虚拟机上能获得哪些超能力。不过我也有一阵子没写 Elixir 了，如果你们还有适合新手的推荐，请告诉我！https://t.co/TElUfqyBx7</p>
+    <p class="meta">12.24 · <time datetime="2024-06-06">2024-06-06</time> · Reply · <a href="https://x.com/i/status/1798729520897507445">Original on X</a></p>
+  </article>
+  <article class="post" id="post-1798734948930851304">
+    <p lang="en">@adam_chal iirc the official docs has a tutorial on building a distributed K/V store https://t.co/KHBHec8dBB</p>
+    <p class="translation" lang="zh-CN">@adam_chal 如果我没记错的话，官方文档有篇教程教你搭建分布式键值存储：https://t.co/KHBHec8dBB</p>
+    <p class="meta">12.25 · <time datetime="2024-06-06">2024-06-06</time> · Reply · <a href="https://x.com/i/status/1798734948930851304">Original on X</a></p>
+  </article>
+  <article class="post" id="post-1798819304747749744">
+    <p lang="en">@abby_fsd @jamonholmgren @sasajuric i never studied compilers formally or CS in college, so almost every thing I know about it has come from learning from @_gsathya and @en_JS! as well as some dabbling on the side as a hobby</p>
+    <p class="translation" lang="zh-CN">@abby_fsd @jamonholmgren @sasajuric 我没系统学过编译器，大学也没读计算机科学，所以我对编译器的了解几乎都是跟 @_gsathya 和 @en_JS 学的！另外自己也当爱好捣鼓过一点。</p>
+    <p class="meta">12.26 · <time datetime="2024-06-06">2024-06-06</time> · Reply · <a href="https://x.com/i/status/1798819304747749744">Original on X</a></p>
+  </article>
+  <footer>
+    <nav class="appendix-navigation" aria-label="Theme navigation">
+      <a href="a-11.html" rel="prev">Previous theme</a>
+      <a href="a-13.html" rel="next">Next theme</a>
+    </nav>
+  </footer>
+</main>
+</body>
+</html>

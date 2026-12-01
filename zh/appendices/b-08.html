@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>8. 多个编程智能体怎样分工和计费？ · 附录 B</title>
+    <link rel="stylesheet" href="appendices.css">
+  </head>
+  <body>
+    <main>
+      <header>
+        <nav aria-label="附录导航">
+          <a href="../index.html#book-appendices">返回本书延伸阅读</a>
+          <a href="a.html">附录 A · 推文选集</a>
+          <a href="b.html">附录 B 目录</a>
+          <a href="../../en/appendices/b-08.html" lang="en" hreflang="en">English</a>
+        </nav>
+        <p class="eyebrow">附录 B · 技术专题图解</p>
+        <h1>8. 多个编程智能体怎样分工和计费？</h1>
+        <p lang="en" class="translation">How is work divided and metered across coding agents?</p>
+        <p lang="zh-CN">主智能体在哪里协调，工作进程在哪里运行，例行任务多久触发一次，是三个独立的配置决定。把它们分开看，就能解释为什么多一步验证会拖慢单个对话，同时并行的多个项目仍可能推进得更快。</p>
+        <p lang="en" class="translation">Where the coordinator runs, where workers execute and how often routines fire are separate configuration choices. Reading them together explains how an extra verification step can slow one thread while parallel projects still move faster overall.</p>
+      </header>
+      <figure>
+        <img src="images/tech-08.svg" alt="Cursor 的云端协调智能体可选启动本地工作进程。另一个 Grok 定时任务示例对比每 15 分钟运行的每天 96 次与每小时运行的每天 24 次。">
+        <figcaption><span lang="zh-CN">编者图解</span> · <span lang="en">Editorial illustration</span></figcaption>
+      </figure>
+      <article class="post" id="post-2098482521222836383">
+        <h2>8.01</h2>
+        <p lang="zh-CN">@cfh1972 主智能体在云端运行，不过如果你愿意，它也可以在你的电脑上启动本地工作进程。</p>
+        <p lang="en" class="translation">@cfh1972 the main agent runs in the cloud, but it can spawn local workers on your computer if you like</p>
+        <p class="meta"><time datetime="2026-09-11">2026-09-11</time> UTC · 回复 · <a href="https://x.com/i/status/2098482521222836383">原帖</a> · <a href="a-09.html#post-2098482521222836383">在附录 A 中阅读</a></p>
+      </article>
+      <article class="post" id="post-2098186080839475568">
+        <h2>8.02</h2>
+        <p lang="zh-CN">给侧边栏收拾一下！<br> 我有个小窍门：可以把 Cursor 里的 Projects 想成一种专门放聊天的文件夹！每个项目都有一个协调智能体，负责照看里面所有的智能体。侧边栏里已有的聊天也能直接拖进去。<br> <br>如果相关的聊天散落各处，可以考虑把它们放进同一个项目。连已经干完活的智能体也能拖进去，给项目里的其他工作补充上下文特别好用。</p>
+        <p lang="en" class="translation">clean up your sidebar!<br>one tip I have is that you can think of Projects in cursor like a special folder for your chats! a coordinator agent supervises all the agents inside of the project, and you can drag in existing chats from your sidebar into the project<br><br>if you have many related chats scattered everywhere, consider moving them into a project! even completed agents can be dragged in - it&#x27;s a great source of context for the rest of your project</p>
+        <p class="meta"><time datetime="2026-09-10">2026-09-10</time> UTC · 发帖 · <a href="https://x.com/i/status/2098186080839475568">原帖</a> · <a href="a-09.html#post-2098186080839475568">在附录 A 中阅读</a></p>
+      </article>
+      <article class="post" id="post-2091368467060662497">
+        <h2>8.03</h2>
+        <p lang="zh-CN">要控制 Grok @bot 的用量，我的头号建议是别把定时任务设得太频繁。比如每 15 分钟一次，一天下来就接近 100 次，每次都要花 token。通常每小时一次，或者一天几次就够了。<br> <br>你和机器人的对话越长，跑例行任务也可能贵得多。反复执行的任务可以试着交给一个新机器人，你则继续和几个主力机器人（比如你的幕僚长）聊天。<br> <br>把这条帖子发给你的机器人，请它帮忙！</p>
+        <p lang="en" class="translation">my number 1 tip for controlling your grok @bot usage is to avoid scheduled routines that run too frequently. for example, a 15 min routine runs almost 100 times a day, and every run consumes tokens. hourly or a few times a day is usually good enough.<br><br>the length of the chat with your bot can also make routines much more expensive. for recurring ones, try giving that to a fresh bot, while you continue your chat with your main bots (like a chief of staff).<br><br>give this post to your bot and ask them to help!</p>
+        <p class="meta"><time datetime="2026-08-23">2026-08-23</time> UTC · 发帖 · <a href="https://x.com/i/status/2091368467060662497">原帖</a> · <a href="a-09.html#post-2091368467060662497">在附录 A 中阅读</a></p>
+      </article>
+      <article class="post" id="post-2094967827019243547">
+        <h2>8.04</h2>
+        <p lang="zh-CN">Dr Eggbot（v0.2.0）的新功能：<br> <br>• Eggbot 可以给你所有的例行任务做个体检，找出闲置或开销大的任务。第一次添加 Dr Eggbot 时，它会问你要不要查一次。你也可以让它把体检设成例行任务！默认每周一次。<br> • Eggbot 现在还自带一个每日任务（可自定义），会快速浏览你和各个机器人最近的聊天，找出沟通不顺的地方（比如纠正、误解、“我不是这个意思”），然后建议你用哪些技能、机器人或例行任务，持续改进你的 Grok @bot 配置！<br> <br>更新需要重新安装 Dr Eggbot。如果有东西想保留，可以让新机器人把相关内容复制过来，然后就可以删掉旧的了。<br> <br><a href="https://t.co/Blp4oWLDV8">https://t.co/Blp4oWLDV8</a></p>
+        <p lang="en" class="translation">new in Dr Eggbot (v0.2.0):<br><br>• eggbot can do a health check on all your routines for unused or expensive ones. it will ask if you want to do one when you first add dr eggbot, and you can also ask it to do it regularly as a routine! defaults to weekly<br>• eggbot also now comes with a daily (customizable) routine to skim recent chats across your bots for friction (corrections, misunderstandings, “not what i meant”), then suggests skills, bots, or routines to continuously improve your grok @bot setup!<br><br>to update you will need to reinstall dr eggbot. if you have anything you want to carry over, ask the new bot to copy over anything relevant, and then you can delete the old one<br><br><a href="https://t.co/Blp4oWLDV8">https://t.co/Blp4oWLDV8</a></p>
+        <p class="meta"><time datetime="2026-09-02">2026-09-02</time> UTC · 发帖 · <a href="https://x.com/i/status/2094967827019243547">原帖</a> · <a href="a-09.html#post-2094967827019243547">在附录 A 中阅读</a></p>
+      </article>
+      <article class="post" id="post-2116580481236115933">
+        <h2>8.05</h2>
+        <p lang="zh-CN">再分享几个小窍门：<br> <br>• 例行任务能让机器人更主动。你可以设置定时任务，比如“每天早上去我们的问题追踪系统里看看有没有新 bug”，也可以订阅事件，让任务在事情发生时触发，比如“每次收到客户 X 的邮件，都自动总结对方的反馈和建议，添加到我的 Notion 文档里”。<br> • 触发太频繁，例行任务的开销就会很大。定时任务我建议最频繁也就每小时一次，订阅任务则要先筛选事件。<br> • 让机器人写代码帮你把任务自动化！代码比机器人亲自做任务高效得多，因为用不了那么多 token。直接问它，你的工作流程里哪些部分可以改成脚本和技能，再让它把脚本存到私有 GitHub 仓库里。<br> • 如果你用的是团队套餐，把你的机器人分享到 Slack！这样既能和同事分享工作流程，也能复用团队已经在维护的优质机器人。<br> • 像经理那样想一想：怎么才能让机器人把你的工作做到和你一样好，甚至更好？如果你能这样安排机器人，就能腾出手去做更有野心的事。</p>
+        <p lang="en" class="translation">more tips:<br><br>• routines help your bot be more proactive. you can setup a scheduled one, like “check our issue tracker every morning for new bugs”, or a subscription routine that responds to something happening, like “whenever i get an email from client X, automatically summarize and add their feedback and suggestions to my notion doc”<br>• routines can be expensive if they fire too often. hourly is the most frequent interval i would recommend for scheduled ones, and for a subscription you should filter the events first<br>• ask your bot to write code for you to automate tasks! code is much more efficient as it doesn’t require as many tokens as the bot doing the task itself. just ask your bot which parts of your workflows could be turned into scripts and skills instead. and tell it to store the scripts in a private github repo<br>• if you work on a team plan, share your bot in slack! it’s a great way to share workflows with your colleagues, and to reuse high quality bots your team already maintains<br>• think like a manager: how do you get bots to do your tasks with the same or even better quality than you can? if you can setup your bots this way, this frees you up to do much more ambitious things</p>
+        <p class="meta"><time datetime="2026-10-31">2026-10-31</time> UTC · 回复 · <a href="https://x.com/i/status/2116580481236115933">原帖</a> · <a href="a-09.html#post-2116580481236115933">在附录 A 中阅读</a></p>
+      </article>
+      <article class="post" id="post-2120375285724123578">
+        <h2>8.06</h2>
+        <p lang="zh-CN">@robinebers 让大家自己选择要不要启用是有原因的！对我来说，提速靠的是并行。单个对话可能因为多了验证环节而慢一些，但我不用那么盯着它了，也就能同时跑好几个大项目。</p>
+        <p lang="en" class="translation">@robinebers it’s opt in for a reason! for me the speed gains come from parallelizing. while a single chat may take longer because of verification, I have to handhold it less, and so I can run multiple large projects simultaneously</p>
+        <p class="meta"><time datetime="2026-11-11">2026-11-11</time> UTC · 回复 · <a href="https://x.com/i/status/2120375285724123578">原帖</a> · <a href="a-09.html#post-2120375285724123578">在附录 A 中阅读</a></p>
+      </article>
+      <footer>
+        <nav aria-label="章节导航">
+          <a href="b-07.html" rel="prev">上一章 · 7. 通知系统怎样验证并发行为？</a>
+          <a href="b.html">附录 B 目录</a>
+        </nav>
+      </footer>
+    </main>
+  </body>
+</html>

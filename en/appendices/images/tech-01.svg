@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="875" viewBox="0 0 640 875" role="img" aria-labelledby="title desc">
+  <title id="title">Ember 的状态与编辑提交 ／ Ember state and edit commits</title>
+  <desc id="desc">上半图展示 Lauren 团队的状态分工，下半图展示暂存编辑与提交。Based on chapter 1, posts 1.02, 1.03, 1.05 and 1.06. The edit and commit flow is illustrative.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" markerWidth="11" markerHeight="11" refX="9" refY="5" markerUnits="userSpaceOnUse" orient="auto">
+      <path d="M0 0 10 5 0 10z" fill="#171717"/>
+    </marker>
+  </defs>
+  <style>
+    text { fill: #171717; font-family: 'Helvetica Neue', Arial, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', sans-serif; }
+    .zh { font-size: 30px; font-weight: 600; }
+    .en { font-size: 26px; }
+    .title-zh { font-size: 38px; font-weight: 700; }
+    .title-en { font-size: 28px; font-weight: 500; }
+    .mono { font-family: 'SFMono-Regular', Menlo, Consolas, monospace; font-size: 26px; }
+    .large { font-size: 42px; font-weight: 700; font-variant-numeric: tabular-nums; }
+    .reverse { fill: #fff; }
+  </style>
+  <rect width="640" height="875" fill="#fff"/>
+  <text x="24" y="45" class="title-zh" xml:lang="zh-Hans">Ember 的状态与编辑提交</text>
+  <text x="24" y="78" class="title-en" xml:lang="en">Ember state and edit commits</text>
+  <path d="M24 96H616" fill="none" stroke="#171717" stroke-width="1.5"/>
+  <text x="24" y="133" class="zh" xml:lang="zh-Hans">团队的状态分工</text>
+  <text x="24" y="162" class="en" xml:lang="en">The team’s state conventions</text>
+  <rect x="24" y="173" width="266" height="78" fill="#fff" stroke="#171717" stroke-width="2"/>
+  <text x="157.0" y="206" class="zh" text-anchor="middle" xml:lang="zh-Hans">查询参数</text>
+  <text x="157.0" y="235" class="en" text-anchor="middle" xml:lang="en">Query params</text>
+  <path d="M290 212 L349 212" fill="none" stroke="#171717" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <rect x="350" y="173" width="266" height="78" fill="#f2f2f2" stroke="#171717" stroke-width="2"/>
+  <text x="483.0" y="206" class="zh" text-anchor="middle" xml:lang="zh-Hans">路由控制器</text>
+  <text x="483.0" y="235" class="en" text-anchor="middle" xml:lang="en">Route controller</text>
+  <rect x="24" y="263" width="266" height="78" fill="#fff" stroke="#171717" stroke-width="2"/>
+  <text x="157.0" y="296" class="zh" text-anchor="middle" xml:lang="zh-Hans">局部界面状态</text>
+  <text x="157.0" y="325" class="en" text-anchor="middle" xml:lang="en">Local UI state</text>
+  <path d="M290 302 L349 302" fill="none" stroke="#171717" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <rect x="350" y="263" width="266" height="78" fill="#f2f2f2" stroke="#171717" stroke-width="2"/>
+  <text x="483.0" y="296" class="zh" text-anchor="middle" xml:lang="zh-Hans">所属组件</text>
+  <text x="483.0" y="325" class="en" text-anchor="middle" xml:lang="en">Owning component</text>
+  <rect x="24" y="353" width="266" height="78" fill="#fff" stroke="#171717" stroke-width="2"/>
+  <text x="157.0" y="386" class="zh" text-anchor="middle" xml:lang="zh-Hans">跨组件共享状态</text>
+  <text x="157.0" y="415" class="en" text-anchor="middle" xml:lang="en">Shared state</text>
+  <path d="M290 392 L349 392" fill="none" stroke="#171717" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <rect x="350" y="353" width="266" height="78" fill="#f2f2f2" stroke="#171717" stroke-width="2"/>
+  <text x="483.0" y="386" class="zh" text-anchor="middle" xml:lang="zh-Hans">按需使用服务</text>
+  <text x="483.0" y="415" class="en" text-anchor="middle" xml:lang="en">Service if needed</text>
+  <path d="M24 438H616" fill="none" stroke="#171717" stroke-width="1.5"/>
+  <text x="24" y="473" class="zh" xml:lang="zh-Hans">一次编辑</text>
+  <text x="24" y="502" class="en" xml:lang="en">One edit</text>
+  <rect x="24" y="522" width="370" height="78" fill="#fff" stroke="#171717" stroke-width="2"/>
+  <text x="209.0" y="555" class="zh" text-anchor="middle" xml:lang="zh-Hans">表单编辑</text>
+  <text x="209.0" y="584" class="en" text-anchor="middle" xml:lang="en">Form edit</text>
+  <path d="M209 600 L209 625" fill="none" stroke="#171717" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <rect x="24" y="626" width="370" height="78" fill="#f2f2f2" stroke="#171717" stroke-width="2"/>
+  <text x="209.0" y="659" class="zh" text-anchor="middle" xml:lang="zh-Hans">待提交改动</text>
+  <text x="209.0" y="688" class="en" text-anchor="middle" xml:lang="en">Changeset draft</text>
+  <path d="M428 656 L395 656" fill="none" stroke="#171717" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <rect x="428" y="626" width="188" height="78" fill="#fff" stroke="#171717" stroke-width="2"/>
+  <text x="522.0" y="659" class="zh" text-anchor="middle" xml:lang="zh-Hans">撤销／重做</text>
+  <text x="522.0" y="688" class="en" text-anchor="middle" xml:lang="en">Undo / redo</text>
+  <path d="M209 704 L209 775" fill="none" stroke="#171717" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <text x="230" y="731" class="zh" xml:lang="zh-Hans">提交</text>
+  <text x="230" y="760" class="en" xml:lang="en">Commit</text>
+  <rect x="24" y="776" width="370" height="78" fill="#171717" stroke="#171717" stroke-width="2"/>
+  <text x="209.0" y="809" class="zh reverse" text-anchor="middle" xml:lang="zh-Hans">更新模型</text>
+  <text x="209.0" y="838" class="en reverse" text-anchor="middle" xml:lang="en">Update the model</text>
+</svg>

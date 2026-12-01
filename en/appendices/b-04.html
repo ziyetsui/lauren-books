@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>How does React Compiler fit into an existing app? · Appendix B</title>
+    <link rel="stylesheet" href="appendices.css">
+  </head>
+  <body>
+    <main>
+      <header>
+        <nav aria-label="Appendix navigation">
+          <a href="../index.html#book-appendices">Back to further reading</a>
+          <a href="a.html">Appendix A · Selected Posts</a>
+          <a href="b.html">Appendix B contents</a>
+          <a href="../../zh/appendices/b-04.html" lang="zh-CN" hreflang="zh-CN">中文</a>
+        </nav>
+        <p class="eyebrow">Appendix B · Illustrated Technical Notes</p>
+        <h1>How does React Compiler fit into an existing app?</h1>
+        <p lang="zh-CN" class="translation">4. React Compiler 怎样接入已有应用？</p>
+        <p lang="en">Adoption raises two questions. Can the build pipeline run the compiler, and does the app follow the React rules the compiler relies on? Lauren explains the division of labor between SWC and Babel, then discusses code whose behavior changes when manual memoization is removed.</p>
+        <p lang="zh-CN" class="translation">接入有两层问题。构建工具要能运行编译器，应用代码也要符合编译器依赖的 React 规则。Lauren 用 SWC 与 Babel 的分工解释第一层，又用删除手动记忆化后行为改变的例子说明第二层。</p>
+      </header>
+      <figure>
+        <img src="images/tech-04.svg" alt="The Next.js SWC integration invokes React Compiler as a Babel plugin. A separate lint pass reports diagnostics.">
+        <figcaption><span lang="en">Editorial illustration</span> · <span lang="zh-CN">编者图解</span></figcaption>
+      </figure>
+      <article class="post" id="post-1841926639380582676">
+        <h2>4.01</h2>
+        <p lang="en">@mihar_22 note that this is only the userspace approximation of the runtime api the compiler uses for apps on React &lt;19. it&#x27;s not used otherwise.</p>
+        <p lang="zh-CN" class="translation">@mihar_22 注意，这只是在用户空间里近似实现了编译器用的运行时 API，专供 React 版本低于 19 的应用使用。其他情况下不会用到它。</p>
+        <p class="meta"><time datetime="2024-10-03">2024-10-03</time> UTC · Reply · <a href="https://x.com/i/status/1841926639380582676">Source post</a> · <a href="a-16.html#post-1841926639380582676">Read in Appendix A</a></p>
+      </article>
+      <article class="post" id="post-1947339461752127976">
+        <h2>4.02</h2>
+        <p lang="en">And we now also have a dedicated section for Library authors on how to use React Compiler to ship pre-optimized code to your users.<br><br><a href="https://t.co/PpRKDz6MtG">https://t.co/PpRKDz6MtG</a></p>
+        <p lang="zh-CN" class="translation">现在文档里也有专门写给库作者的一节，介绍怎么用 React Compiler 把预先优化好的代码交付给用户。<br><br><a href="https://t.co/PpRKDz6MtG">https://t.co/PpRKDz6MtG</a></p>
+        <p class="meta"><time datetime="2025-07-21">2025-07-21</time> UTC · Reply · <a href="https://x.com/i/status/1947339461752127976">Source post</a> · <a href="a-16.html#post-1947339461752127976">Read in Appendix A</a></p>
+      </article>
+      <article class="post" id="post-1947681090262688046">
+        <h2>4.03</h2>
+        <p lang="en">@ItamarGronich if you&#x27;re using Next.js, it now has a swc plugin to run the compiler (still as a babel plugin, but it doesn&#x27;t deopt your entire build into babel).<br><br><a href="https://t.co/gAWf58ZBiK">https://t.co/gAWf58ZBiK</a></p>
+        <p lang="zh-CN" class="translation">@ItamarGronich 如果你用 Next.js，它现在有个 SWC 插件可以运行编译器（编译器本身还是 Babel 插件，但不用让整个构建流程都退回到 Babel）。<br><br><a href="https://t.co/gAWf58ZBiK">https://t.co/gAWf58ZBiK</a></p>
+        <p class="meta"><time datetime="2025-07-22">2025-07-22</time> UTC · Reply · <a href="https://x.com/i/status/1947681090262688046">Source post</a> · <a href="a-16.html#post-1947681090262688046">Read in Appendix A</a></p>
+      </article>
+      <article class="post" id="post-1947360122402943340">
+        <h2>4.04</h2>
+        <p lang="en">@DorShinar manual memo should be just a performance optimization. if your code doesn&#x27;t work without memo, then it&#x27;s unsafe and should ideally be rewritten. if you share a code example on <a href="https://t.co/HYKZrdgVYC">https://t.co/HYKZrdgVYC</a> i can help explain it</p>
+        <p lang="zh-CN" class="translation">@DorShinar 手动做记忆化应该只用来优化性能。如果去掉记忆化，代码就不能正常工作，那这种写法就不安全，最好重写。你可以把代码示例发到 <a href="https://t.co/HYKZrdgVYC">https://t.co/HYKZrdgVYC</a> 上，我可以帮你具体解释。</p>
+        <p class="meta"><time datetime="2025-07-21">2025-07-21</time> UTC · Reply · <a href="https://x.com/i/status/1947360122402943340">Source post</a> · <a href="a-16.html#post-1947360122402943340">Read in Appendix A</a></p>
+      </article>
+      <article class="post" id="post-1983557150254535130">
+        <h2>4.05</h2>
+        <p lang="en">just to add some nuance, the compiler doesn’t create new infinite loops but can exacerbate rules of react violations it can’t statically detect (because JS). <br><br>for example, if your useEffect depends on some load-bearing manual memo, you can easily infinite loop yourself if someone accidentally removes that memo. <br><br>the compiler is very stable and safe to use in production. we have been running the compiler in production on massive Meta apps like FB, IG, etc and the number of these infinite loop SEVs have been exceedingly rare.</p>
+        <p lang="zh-CN" class="translation">再说细一点，编译器不会凭空制造死循环，但如果代码违反了 React 规则，而编译器又没法静态检测出来（毕竟是 JS），它就可能让问题变严重。<br><br>比如，如果你的 useEffect 得靠一处手动记忆化才能正常工作，别人一不小心删了它，你的代码就很容易陷入死循环。<br><br>编译器已经很稳定，可以放心用在生产环境。我们一直在 Facebook、Instagram 等 Meta 的超大规模应用中线上使用它，这类死循环引发的严重事故极为罕见。</p>
+        <p class="meta"><time datetime="2025-10-29">2025-10-29</time> UTC · Reply · <a href="https://x.com/i/status/1983557150254535130">Source post</a> · <a href="a-16.html#post-1983557150254535130">Read in Appendix A</a></p>
+      </article>
+      <article class="post" id="post-1983700200456908893">
+        <h2>4.06</h2>
+        <p lang="en">yeah pre-existing useMemo/useCallbacks can usually be removed, but we have seen some rare cases where people rely on memoization for &quot;correctness&quot;. eg a useEffect might depend on something being memo&#x27;d so it doesn&#x27;t overfire. in those cases we now recommend in our docs to just leave those memos as a hint to the compiler that it needs to preserve that</p>
+        <p lang="zh-CN" class="translation">对，原有的 useMemo 和 useCallback 通常都可以删掉，不过我们确实见过极少数代码指望记忆化来保证“正确性”。比如，有个值必须经过记忆化，useEffect 才不会触发得太频繁。遇到这种情况，我们现在在文档里建议保留这些手动记忆化，让编译器知道这种行为需要保留。</p>
+        <p class="meta"><time datetime="2025-10-30">2025-10-30</time> UTC · Reply · <a href="https://x.com/i/status/1983700200456908893">Source post</a> · <a href="a-16.html#post-1983700200456908893">Read in Appendix A</a></p>
+      </article>
+      <footer>
+        <nav aria-label="Chapter navigation">
+          <a href="b-03.html" rel="prev">Previous chapter · Learning compilers by building small programs</a>
+          <a href="b-05.html" rel="next">Next chapter · Where React Server Components run</a>
+        </nav>
+      </footer>
+    </main>
+  </body>
+</html>

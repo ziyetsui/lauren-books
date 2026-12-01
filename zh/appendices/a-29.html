@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>29. 代码在哪里运行，用户要为哪段等待买单 | 附录 A</title>
+  <link rel="stylesheet" href="appendices.css">
+</head>
+<body>
+<main>
+  <header>
+    <p class="eyebrow">附录 A</p>
+    <h1>29　代码在哪里运行，用户要为哪段等待买单</h1>
+    <h2 lang="en">29. Where code runs and which delays users have to bear</h2>
+    <p class="meta">Lauren Tan · @poteto · 10 条 · 日期采用 UTC</p>
+    <nav class="appendix-navigation" aria-label="附录导航">
+      <a href="../index.html#book-appendices">返回书中附录</a>
+      <a href="a.html">附录 A 主题目录</a>
+      <a href="b.html">附录 B</a>
+      <a href="../../en/appendices/a-29.html" lang="en" hreflang="en">English</a>
+    </nav>
+  </header>
+  <article class="post" id="post-1341141200808624128">
+    <p lang="zh-CN">水合完成后，就不能再用 SSR 了。它通常只用于首次加载。React 服务端组件则可以按需要反复请求。
+
+React 服务端组件和 SSR 是两回事，两者又能互补。因为渲染的结果是一种中间格式，我们可以把它合并到……</p>
+    <p class="translation" lang="en">After hydration, SSR can't be used again - it's typically only used for initial loads. We can refetch React Server Components as many times as we like.
+
+React Server Components are diff but complementary to SSR. Because we render into an intermediate format, we can merge that ...</p>
+    <p class="meta">29.01 · <time datetime="2020-12-21">2020-12-21</time> · 回复 · <a href="https://x.com/i/status/1341141200808624128">原帖</a></p>
+  </article>
+  <article class="post" id="post-1341368791758991363">
+    <p lang="zh-CN">对于那些早于 RSC 的现有 React 应用，从组件树的叶子节点入手可能更容易。可以慢慢往上走，把适合用 RSC 的组件逐个转换过去。其实我们当时在线上环境做测试，就是这么做的。</p>
+    <p class="translation" lang="en">In existing React apps that predate RSCs it might be easier to start with the leaves. You can gradually work your way up and convert more and more to use RSC where it makes sense. In fact, that’s how we went about our production test.</p>
+    <p class="meta">29.02 · <time datetime="2020-12-22">2020-12-22</time> · 回复 · <a href="https://x.com/i/status/1341368791758991363">原帖</a></p>
+  </article>
+  <article class="post" id="post-1341722103968632838">
+    <p lang="zh-CN">如果你为了试 React 服务端组件的演示，不得不生平第一次安装 Postgres，不好意思啦 😅
+
+不过数据库真的很酷。我们在线上测试时，我学到了一招：可以遍历依赖图，把它存进数据库，这样读起来就快了。</p>
+    <p class="translation" lang="en">If you had to install postgres for the first time (to try out the React Server Components demo), sorry 😅
+
+Databases are so cool though. One thing I learned in our production test is that you can traverse your dependency graph and write it to the DB for fast reads.</p>
+    <p class="meta">29.03 · <time datetime="2020-12-23">2020-12-23</time> · 发帖 · <a href="https://x.com/i/status/1341722103968632838">原帖</a></p>
+  </article>
+  <article class="post" id="post-1341722106644602887">
+    <p lang="zh-CN">这听着有点小题大做，但依赖图里有成千上万个 JS 文件时，差别就很大了。靠这一招，我们做出了第一版自动化工具，把组件转换成服务端组件或共享组件。希望以后有机会多讲讲，也能把工具开源。</p>
+    <p class="translation" lang="en">Seems like overkill, but it matters when your dep graph consists of many thousands of JS files. Helped us write a first version of an automated tool to convert components to server/shared. Hopefully I can share more about it + open source in the future.</p>
+    <p class="meta">29.04 · <time datetime="2020-12-23">2020-12-23</time> · 回复 · <a href="https://x.com/i/status/1341722106644602887">原帖</a></p>
+  </article>
+  <article class="post" id="post-1341892354807050240">
+    <p lang="zh-CN">我有时会想，那些看不上前端工程的人，知道要打造出色的类原生应用体验得花多少功夫吗？你从来听不到有人用同样轻蔑的口气谈论后端工程。为什么呢？</p>
+    <p class="translation" lang="en">I sometimes wonder if those who are dismissive of FE engineering understand what goes into building great app-like experiences. You never hear the same disregard for backend engineering. Why is that?</p>
+    <p class="meta">29.05 · <time datetime="2020-12-23">2020-12-23</time> · 回复 · <a href="https://x.com/i/status/1341892354807050240">原帖</a></p>
+  </article>
+  <article class="post" id="post-1341892360251305984">
+    <p lang="zh-CN">我有偏心，但我觉得 RSC 很有希望成功。倒不是因为它在技术上胜过其他一切，而是因为 RSC 能让那些孜孜不倦打磨用户体验的前端工程师也参与进来。有了 React 和 RSC，就能把用户体验放在首位，同时保住性能。</p>
+    <p class="translation" lang="en">I'm biased, but I think RSC has a good chance for success. Not because it's technically superior to everything else. But because with RSC, we bring along the FE engineers who work tirelessly to build great UX. With React + RSC, you can put UX first without sacrificing perf.</p>
+    <p class="meta">29.06 · <time datetime="2020-12-23">2020-12-23</time> · 回复 · <a href="https://x.com/i/status/1341892360251305984">原帖</a></p>
+  </article>
+  <article class="post" id="post-1342562270304460800">
+    <p lang="zh-CN">@DNeighly 我觉得这得看具体的应用和团队，还要看你面临哪些约束。RSC 在网络上传输的输出没什么特殊的，就是结构化数据。所以需要缓存的地方，应该可以沿用现有的服务端技术。</p>
+    <p class="translation" lang="en">@DNeighly I think it's going to be very app/team specific and depend on your constraints. There's nothing inherently special about the RSC output over the network, it's just structured data. So you should be able to use pre-existing server tech to do caching where it makes sense.</p>
+    <p class="meta">29.07 · <time datetime="2020-12-25">2020-12-25</time> · 发帖 · <a href="https://x.com/i/status/1342562270304460800">原帖</a></p>
+  </article>
+  <article class="post" id="post-1342956610793172999">
+    <p lang="zh-CN">关于 React 服务端组件，有几个问题问得很好，我把回答写在这里了：https://t.co/jN3xZUAxyy
+
+- 它怎么解决瀑布式请求？
+- 打包体积或许会变小，但传输的数据量不会变大吗？
+- 这样不是把服务端和客户端各自该管的事混在一起了吗？
+- 应用的运行成本不会更高吗？</p>
+    <p class="translation" lang="en">Wrote up an answer for some good questions re: React Server Components: https://t.co/jN3xZUAxyy
+
+- How does this solve waterfalls?
+- Bundle size might be reduced, but won't data used increase?
+- Isn't this mixing server and client concerns?
+- Isn't this more expensive for apps?</p>
+    <p class="meta">29.08 · <time datetime="2020-12-26">2020-12-26</time> · 发帖 · <a href="https://x.com/i/status/1342956610793172999">原帖</a></p>
+  </article>
+  <article class="post" id="post-1343006656200904704">
+    <p lang="zh-CN">@seya_obey @reactjs React 服务端组件仍然可以和 GraphQL 或其他协议搭配使用。要通过一套统一的 API 对外提供多个后端服务，GraphQL 就很合适。我们内部把 Relay 和 RSC 搭配使用，这样仍然可以安全地访问数据，同时保护隐私。</p>
+    <p class="translation" lang="en">@seya_obey @reactjs You can still use GraphQL or other protocol together with React Server Components. GQL is a great way to expose multiple backend services with one unified API. Internally we use Relay with RSCs, which allows us to continue accessing data in a secure and privacy safe way.</p>
+    <p class="meta">29.09 · <time datetime="2020-12-27">2020-12-27</time> · 回复 · <a href="https://x.com/i/status/1343006656200904704">原帖</a></p>
+  </article>
+  <article class="post" id="post-1446195445114589185">
+    <p lang="zh-CN">@___zth___ @sgrove @cometkim 这本质上是一种实验性的做法，用来告诉服务端：渲染服务端组件时，查询里的某些片段暂时用不上。主要是为了性能。这样就可以穿插进行两件事：渲染服务端组件，以及用较低优先级获取稍后客户端要用的数据。省去一次网络往返。</p>
+    <p class="translation" lang="en">@___zth___ @sgrove @cometkim It's essentially an experimental way to tell the server that certain fragments in your query aren't needed during server component rendering. It's mostly for perf, and allows us to interleave SC rendering with lower priority data fetching for the client to use later. No roundtrip</p>
+    <p class="meta">29.10 · <time datetime="2021-10-07">2021-10-07</time> · 回复 · <a href="https://x.com/i/status/1446195445114589185">原帖</a></p>
+  </article>
+  <footer>
+    <nav class="appendix-navigation" aria-label="主题翻页">
+      <a href="a-28.html" rel="prev">上一主题</a>
+      <a href="a-30.html" rel="next">下一主题</a>
+    </nav>
+  </footer>
+</main>
+</body>
+</html>

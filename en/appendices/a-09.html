@@ -1,0 +1,319 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>09. How to allocate tasks, machines, and budgets across multiple agents | Appendix A</title>
+  <link rel="stylesheet" href="appendices.css">
+</head>
+<body>
+<main>
+  <header>
+    <p class="eyebrow">Appendix A</p>
+    <h1>09. How to allocate tasks, machines, and budgets across multiple agents</h1>
+    <h2 lang="zh-CN">09　怎样给多个代理分配任务、机器和预算</h2>
+    <p class="meta">Lauren Tan · @poteto · 28 posts · Dates in UTC</p>
+    <nav class="appendix-navigation" aria-label="Appendix navigation">
+      <a href="../index.html#book-appendices">Book appendices</a>
+      <a href="a.html">Appendix A themes</a>
+      <a href="b.html">Appendix B</a>
+      <a href="../../zh/appendices/a-09.html" lang="zh-CN" hreflang="zh-CN">中文</a>
+    </nav>
+  </header>
+  <article class="post" id="post-2090589661127496022">
+    <p lang="en">RT @RayFernando1337: I Turned Grok Bot Into My CTO. I hand that bot the GitHub repo and tell it to run the show, so it spins up cloud agents off my machine, follows the PRs, and reaches for poteto-mode when a task actually needs the rigor. 
+
+Then comes the second prompt, where I tell it that it is overloaded and it should hire child bots that report to it. After that the bots talk to each other instead of talking to me. One lands the PRs, one works the Convex backend, one owns auth, and I read the threads view-only.  
+
+Two honest things before you copy this. It burns tokens. I went past two billion in a single day because I told my bot to use pstack for everything, and the fix was saving pstack for the hard tasks. And it does not replace engineers. It takes me out of the coordinating seat, which is a different claim.
+
+Timestamps
+00:00 The Grok Bot CTO Workflow
+01:23 Direct Responsible Agent Prompt
+04:20 pstack Plugin and poteto Mode
+08:46 Token Consumption Warning
+11:49 Spinning Up a Team of Bots
+17:20 Advanced GrokBot Use Cases</p>
+    <p class="translation" lang="zh-CN">转发 @RayFernando1337：我把 Grok Bot 变成了我的 CTO。我把 GitHub 仓库交给它，让它全权负责。它会在我电脑之外启动云代理，跟进 PR，遇到确实需要严格把关的任务才用 poteto-mode。
+
+接下来是第二条提示：我告诉它，它身上的活儿太多，应该招几个向它汇报的子机器人。此后机器人之间直接沟通，不用再事事来找我。一个负责合入 PR，一个管 Convex 后端，一个管身份验证。我只读它们的讨论串。
+
+如果你也打算照着做，我得先说两句实话。第一，这很烧 token。我让机器人凡事都用 pstack，一天就用掉二十多亿个 token。后来我改成只在困难任务上用 pstack。第二，它没有取代工程师。我可以从协调工作中抽身，这是两码事。
+
+时间轴
+00:00 让 Grok Bot 当 CTO 的工作流
+01:23 如何给直接负责的代理下指令
+04:20 pstack 插件和 poteto 模式
+08:46 关于 token 消耗的提醒
+11:49 组建机器人团队
+17:20 Grok Bot 的进阶用法</p>
+    <p class="meta">09.01 · <time datetime="2026-08-20">2026-08-20</time> · Repost · <a href="https://x.com/i/status/2090589661127496022">Original on X</a></p>
+  </article>
+  <article class="post" id="post-2091368467060662497">
+    <p lang="en">my number 1 tip for controlling your grok @bot usage is to avoid scheduled routines that run too frequently. for example, a 15 min routine runs almost 100 times a day, and every run consumes tokens. hourly or a few times a day is usually good enough.
+
+the length of the chat with your bot can also make routines much more expensive. for recurring ones, try giving that to a fresh bot, while you continue your chat with your main bots (like a chief of staff).
+
+give this post to your bot and ask them to help!</p>
+    <p class="translation" lang="zh-CN">要控制 Grok @bot 的用量，我的头号建议是别把定时任务设得太频繁。比如每 15 分钟一次，一天下来就接近 100 次，每次都要花 token。通常每小时一次，或者一天几次就够了。
+ 
+你和机器人的对话越长，跑例行任务也可能贵得多。反复执行的任务可以试着交给一个新机器人，你则继续和几个主力机器人（比如你的幕僚长）聊天。
+ 
+把这条帖子发给你的机器人，请它帮忙！</p>
+    <p class="meta">09.02 · <time datetime="2026-08-23">2026-08-23</time> · Post · <a href="https://x.com/i/status/2091368467060662497">Original on X</a></p>
+  </article>
+  <article class="post" id="post-2093625075119632399">
+    <p lang="en">did you know that you can run cursor cloud agents on your own machines? for example you can setup a mac mini (that you no longer need thanks to Grok @Bot) as a worker, meaning you can verify your iOS apps in a simulator</p>
+    <p class="translation" lang="zh-CN">你知道 Cursor 的云端智能体也能在自己的机器上跑吗？比如，你可以把一台 Mac mini（有了 Grok @Bot 后你已经用不上它了）设为工作节点，这样就能在模拟器里验证 iOS 应用了。</p>
+    <p class="meta">09.03 · <time datetime="2026-08-29">2026-08-29</time> · Quote post · <a href="https://x.com/i/status/2093625075119632399">Original on X</a></p>
+  </article>
+  <article class="post" id="post-2094967827019243547">
+    <p lang="en">new in Dr Eggbot (v0.2.0):
+
+• eggbot can do a health check on all your routines for unused or expensive ones. it will ask if you want to do one when you first add dr eggbot, and you can also ask it to do it regularly as a routine! defaults to weekly
+• eggbot also now comes with a daily (customizable) routine to skim recent chats across your bots for friction (corrections, misunderstandings, “not what i meant”), then suggests skills, bots, or routines to continuously improve your grok @bot setup!
+
+to update you will need to reinstall dr eggbot. if you have anything you want to carry over, ask the new bot to copy over anything relevant, and then you can delete the old one
+
+https://t.co/Blp4oWLDV8</p>
+    <p class="translation" lang="zh-CN">Dr Eggbot（v0.2.0）的新功能：
+ 
+• Eggbot 可以给你所有的例行任务做个体检，找出闲置或开销大的任务。第一次添加 Dr Eggbot 时，它会问你要不要查一次。你也可以让它把体检设成例行任务！默认每周一次。
+ • Eggbot 现在还自带一个每日任务（可自定义），会快速浏览你和各个机器人最近的聊天，找出沟通不顺的地方（比如纠正、误解、“我不是这个意思”），然后建议你用哪些技能、机器人或例行任务，持续改进你的 Grok @bot 配置！
+ 
+更新需要重新安装 Dr Eggbot。如果有东西想保留，可以让新机器人把相关内容复制过来，然后就可以删掉旧的了。
+ 
+https://t.co/Blp4oWLDV8</p>
+    <p class="meta">09.04 · <time datetime="2026-09-02">2026-09-02</time> · Post · <a href="https://x.com/i/status/2094967827019243547">Original on X</a></p>
+  </article>
+  <article class="post" id="post-2097912571206770751">
+    <p lang="en">@Jack_Dille @kunchenguid i think they work well together! @ssbrouhard wrote something up
+
+https://t.co/5VJfllgHTt</p>
+    <p class="translation" lang="zh-CN">@Jack_Dille @kunchenguid 我觉得两者搭配起来挺好！@ssbrouhard 写过一篇介绍
+
+https://t.co/5VJfllgHTt</p>
+    <p class="meta">09.05 · <time datetime="2026-09-10">2026-09-10</time> · Reply · <a href="https://x.com/i/status/2097912571206770751">Original on X</a></p>
+  </article>
+  <article class="post" id="post-2098165460714057863">
+    <p lang="en">it's here! i've been using Projects for a while and have shipped thousands of PRs with them. pstack works incredibly well with it, with your coordinator managing and orchestrating hundreds and even thousands of agents for you
+
+these all work in the cloud too, so you can parallelize at an incredible scale. with Projects you can create your own personal software factory (or Michelin kitchen as i like to call it) without all the plumbing. just prompt your agent!</p>
+    <p class="translation" lang="zh-CN">终于来了！我用 Projects 已经有一阵子了，靠它交付了几千个 PR。pstack 和它简直绝配，协调智能体可以帮你管理、调度几百甚至几千个智能体。
+ 
+这些也都能在云端运行，所以并行工作的规模可以大得惊人。有了 Projects，你就能搭起自己的软件工厂（我喜欢叫它“米其林后厨”），省去搭底层设施的麻烦。直接告诉智能体你想做什么就行！</p>
+    <p class="meta">09.06 · <time datetime="2026-09-10">2026-09-10</time> · Quote post · <a href="https://x.com/i/status/2098165460714057863">Original on X</a></p>
+  </article>
+  <article class="post" id="post-2098186080839475568">
+    <p lang="en">clean up your sidebar!
+one tip I have is that you can think of Projects in cursor like a special folder for your chats! a coordinator agent supervises all the agents inside of the project, and you can drag in existing chats from your sidebar into the project
+
+if you have many related chats scattered everywhere, consider moving them into a project! even completed agents can be dragged in - it's a great source of context for the rest of your project</p>
+    <p class="translation" lang="zh-CN">给侧边栏收拾一下！
+ 我有个小窍门：可以把 Cursor 里的 Projects 想成一种专门放聊天的文件夹！每个项目都有一个协调智能体，负责照看里面所有的智能体。侧边栏里已有的聊天也能直接拖进去。
+ 
+如果相关的聊天散落各处，可以考虑把它们放进同一个项目。连已经干完活的智能体也能拖进去，给项目里的其他工作补充上下文特别好用。</p>
+    <p class="meta">09.07 · <time datetime="2026-09-10">2026-09-10</time> · Post · <a href="https://x.com/i/status/2098186080839475568">Original on X</a></p>
+  </article>
+  <article class="post" id="post-2098482521222836383">
+    <p lang="en">@cfh1972 the main agent runs in the cloud, but it can spawn local workers on your computer if you like</p>
+    <p class="translation" lang="zh-CN">@cfh1972 主智能体在云端运行，不过如果你愿意，它也可以在你的电脑上启动本地工作进程。</p>
+    <p class="meta">09.08 · <time datetime="2026-09-11">2026-09-11</time> · Reply · <a href="https://x.com/i/status/2098482521222836383">Original on X</a></p>
+  </article>
+  <article class="post" id="post-2098637947021205856">
+    <p lang="en">@ewsbb yeah I actually recommend people to start with 0 skills and then observe for themselves where the failure modes are. you can also install pstack and only selectively use some of the skills too before you go all in on it</p>
+    <p class="translation" lang="zh-CN">@ewsbb 对，其实我建议大家一开始一个技能都别装，先亲自看看智能体容易在哪些地方出错。你也可以先装上 pstack，只挑几个技能来用，再决定要不要全面用起来。</p>
+    <p class="meta">09.09 · <time datetime="2026-09-12">2026-09-12</time> · Reply · <a href="https://x.com/i/status/2098637947021205856">Original on X</a></p>
+  </article>
+  <article class="post" id="post-2098639761758183899">
+    <p lang="en">@Rogemar_dev if you're using it in cursor you'll need to go to Settings &gt; Models and then choose which models are available. your agent can only spawn subagents from that list</p>
+    <p class="translation" lang="zh-CN">@Rogemar_dev 如果你用的是 Cursor，需要先去 Settings &gt; Models 选择可用的模型。你的智能体只能用列表里的模型启动子智能体。</p>
+    <p class="meta">09.10 · <time datetime="2026-09-12">2026-09-12</time> · Reply · <a href="https://x.com/i/status/2098639761758183899">Original on X</a></p>
+  </article>
+  <article class="post" id="post-2098641104480678281">
+    <p lang="en">@_richardberry 1. anything that needs rigor. for small tasks you can omit it
+2. composer probably for trivial/straightforward tasks, grok for everything else, and fable for hardest tasks is what i'd suggest
+3. i run evals! see poteto-mode eval playbook</p>
+    <p class="translation" lang="zh-CN">@_richardberry 1. 凡是需要严谨处理的事都可以用。小任务可以省略。
+ 2. 我的建议大概是，琐碎、简单的任务用 Composer，其他事情用 Grok，最难的用 Fable。
+ 3. 我会跑评测！可以看 poteto-mode 的评测手册。</p>
+    <p class="meta">09.11 · <time datetime="2026-09-12">2026-09-12</time> · Reply · <a href="https://x.com/i/status/2098641104480678281">Original on X</a></p>
+  </article>
+  <article class="post" id="post-2098645508122394643">
+    <p lang="en">@coah80 yes grok is a really capable and efficient model! i like to use fable as my project coordinator though, while it supervises my grok subagents</p>
+    <p class="translation" lang="zh-CN">@coah80 对，Grok 确实是个既能干又高效的模型！不过我喜欢让 Fable 当项目协调员，由它来监督我的 Grok 子智能体。</p>
+    <p class="meta">09.12 · <time datetime="2026-09-12">2026-09-12</time> · Reply · <a href="https://x.com/i/status/2098645508122394643">Original on X</a></p>
+  </article>
+  <article class="post" id="post-2098822005168763279">
+    <p lang="en">i don't think it's that simple. for example, pstack can actually save you from embarrassment and loss of revenue from shipping bugs to production. and it would also save you the tokens you'd need to spend to fix that bug later. 
+
+so it's hard to truly quantify. i think of pstack as a way for me to have more trust in my agents' work. the cost will go down over time as models get smarter and more efficient.</p>
+    <p class="translation" lang="zh-CN">我觉得没那么简单。比如，pstack 能帮你避免把 bug 发到生产环境，省去由此带来的尴尬和收入损失，也能省下日后修这个 bug 要花的 token。
+ 
+所以真要量化挺难的。对我来说，用 pstack 能让我更放心地相信智能体交付的工作。随着模型变得更聪明、更高效，成本也会逐渐降下来。</p>
+    <p class="meta">09.13 · <time datetime="2026-09-12">2026-09-12</time> · Reply · <a href="https://x.com/i/status/2098822005168763279">Original on X</a></p>
+  </article>
+  <article class="post" id="post-2099858742892487070">
+    <p lang="en">@steveklabnik I was trying to make pstack more token efficient by not making it loaded by default, but yeah I could maybe just do it for unslop
+
+will fix</p>
+    <p class="translation" lang="zh-CN">@steveklabnik 我原本是想取消默认加载，帮 pstack 省点 token。不过说得也是，也许只对 unslop 这么做就行。
+ 
+我会改。</p>
+    <p class="meta">09.14 · <time datetime="2026-09-15">2026-09-15</time> · Reply · <a href="https://x.com/i/status/2099858742892487070">Original on X</a></p>
+  </article>
+  <article class="post" id="post-2103252563999232092">
+    <p lang="en">cursor projects are just too good with pstack. i now routinely have at least 10 projects running in parallel, tackling everything from perf work, to tech debt clean up, experiments with Bend2 and rust, fixing user feedback, building new dashboards, building games
+
+i feel like a 1000x engineer
+
+https://t.co/qD2QNueBjh</p>
+    <p class="translation" lang="zh-CN">Cursor Projects 配上 pstack 实在太好用了。我现在经常至少有 10 个项目并行，从性能优化、清理技术债，到拿 Bend2 和 Rust 做实验、修用户反馈的问题、做新仪表盘、开发游戏，什么都有。
+ 
+感觉自己成了个千倍效率的工程师。
+ 
+https://t.co/qD2QNueBjh</p>
+    <p class="meta">09.15 · <time datetime="2026-09-24">2026-09-24</time> · Post · <a href="https://x.com/i/status/2103252563999232092">Original on X</a></p>
+  </article>
+  <article class="post" id="post-2103272103042773502">
+    <p lang="en">@_richardberry i use cursor for coding (grok bot can kick off cloud agents), and grok bot for everything else</p>
+    <p class="translation" lang="zh-CN">@_richardberry 我写代码用 Cursor（Grok Bot 可以启动云端智能体），其他事都用 Grok Bot。</p>
+    <p class="meta">09.16 · <time datetime="2026-09-24">2026-09-24</time> · Reply · <a href="https://x.com/i/status/2103272103042773502">Original on X</a></p>
+  </article>
+  <article class="post" id="post-2105377066942349794">
+    <p lang="en">grok @bot combined with cloud agents is a magical experience! here's my favorite use case:
+
+1. create a new team engineer bot and add it to slack 
+2. @ your bot whenever you want it to do some coding work 
+3. you can even tell it to create new Projects, which is a way to group together many related agents into one conversation
+
+you can use any model available on cursor with these cloud agents, and since they each have their own computer, it frees up your bot to be more of a manager rather than write the code itself!</p>
+    <p class="translation" lang="zh-CN">Grok @bot 配上云端智能体，体验真是神奇！我最喜欢这么用：
+ 
+1. 新建一个团队工程师机器人，加进 Slack。
+ 2. 想让它写代码的时候，就 @ 一下你的机器人。
+ 3. 你甚至可以让它新建 Projects，把一批相关的智能体归到同一个对话里。
+ 
+这些云端智能体可以用 Cursor 上的任何可用模型，而且每个都有自己的电脑。这样你的机器人就能腾出手来当经理，不必亲自写代码！</p>
+    <p class="meta">09.17 · <time datetime="2026-09-30">2026-09-30</time> · Quote post · <a href="https://x.com/i/status/2105377066942349794">Original on X</a></p>
+  </article>
+  <article class="post" id="post-2107244768917172618">
+    <p lang="en">love t3code! Projects in cursor are just too good though. you don't need to see threads cluttering up your sidebar if you have a smart coordinator managing them for you. it's entirely changed how i use agents. you'll find that threads and side chats just become busy work for you to manage - when an agent could do it for you</p>
+    <p class="translation" lang="zh-CN">我喜欢 t3code！不过 Cursor 的 Projects 实在太好用了。有个聪明的协调员替你管理对话线程，你就不必看着它们把侧边栏挤得乱七八糟。这彻底改变了我用智能体的方式。你会发现，管理那些主线程和旁支聊天很容易变成纯粹的杂活，明明智能体就可以替你做。</p>
+    <p class="meta">09.18 · <time datetime="2026-10-05">2026-10-05</time> · Reply · <a href="https://x.com/i/status/2107244768917172618">Original on X</a></p>
+  </article>
+  <article class="post" id="post-2108279582088671583">
+    <p lang="en">for me i work on many different projects in parallel, so it adds up pretty easily:
+
+• continuous perf improvements
+• bug fixes from user reports
+• continuous refactoring and improvements to grok bot's codebase to make it friendlier for agents (helps my team move faster)
+• continuously improving my skills
+• new feature work
+• ui polish
+• improvements to our harness
+• dev tools, release management, and o11y for grok bot perf
+• other side projects
+
+all using pstack of course! it is hard but definitely possible to become a "10x" engineer with agents because you can cover an incredible amount of breadth
+
+https://t.co/nqeRdY62ee</p>
+    <p class="translation" lang="zh-CN">我自己同时在做好多不同的项目，所以数量很容易就上去了：
+ 
+• 持续优化性能
+• 修复用户报告的 bug
+• 持续重构和改进 Grok Bot 的代码库，让智能体更容易上手（我们团队的进度也会更快）
+ • 持续改进我的技能
+• 开发新功能
+• 打磨界面细节
+• 改进智能体运行框架
+• 开发工具、版本发布管理，以及 Grok Bot 的性能可观测性
+• 其他业余项目
+
+当然，全部都用 pstack！借助智能体成为“十倍效率”的工程师并不容易，但绝对做得到，因为一个人能兼顾的事多得惊人。
+ 
+https://t.co/nqeRdY62ee</p>
+    <p class="meta">09.19 · <time datetime="2026-10-08">2026-10-08</time> · Reply · <a href="https://x.com/i/status/2108279582088671583">Original on X</a></p>
+  </article>
+  <article class="post" id="post-2108592835046101383">
+    <p lang="en">if you’re new to coding, download my bot and ask it:
+
+“make me an engineer bot that uses cloud agents and pstack for coding work. it should make a project to group together related tasks”
+
+https://t.co/AZIdKxbgFS</p>
+    <p class="translation" lang="zh-CN">如果你是编程新手，下载我的机器人，然后跟它说：
+ 
+“帮我做一个工程师机器人，用云端智能体和 pstack 来写代码。它应该建个项目，把相关任务归到一起。”
+ 
+https://t.co/AZIdKxbgFS</p>
+    <p class="meta">09.20 · <time datetime="2026-10-09">2026-10-09</time> · Reply · <a href="https://x.com/i/status/2108592835046101383">Original on X</a></p>
+  </article>
+  <article class="post" id="post-2108596143437557931">
+    <p lang="en">@wiiiimm you can use both! bot will spawn cloud agents that you can open in cursor if you want more detail</p>
+    <p class="translation" lang="zh-CN">@wiiiimm 两个可以一起用！机器人会启动云端智能体，想看更多细节的话，你可以在 Cursor 里打开它们。</p>
+    <p class="meta">09.21 · <time datetime="2026-10-09">2026-10-09</time> · Reply · <a href="https://x.com/i/status/2108596143437557931">Original on X</a></p>
+  </article>
+  <article class="post" id="post-2109024196760305861">
+    <p lang="en">i have so many cursor Projects running in parallel (16 right now) that my most used prompt has become
+
+"/bro catch me up on everything since my last message, and if there are any action items for me give me enough context (exec summary) to make a call"</p>
+    <p class="translation" lang="zh-CN">我在 Cursor 里同时跑的 Projects 实在太多（现在有 16 个），以至于我最常用的提示词变成了：
+ 
+“/bro 跟我说说从我上一条消息到现在都发生了什么。如果有什么事需要我处理，给我一份简报，把背景交代清楚，好让我拍板。”</p>
+    <p class="meta">09.22 · <time datetime="2026-10-10">2026-10-10</time> · Post · <a href="https://x.com/i/status/2109024196760305861">Original on X</a></p>
+  </article>
+  <article class="post" id="post-2109116030761230571">
+    <p lang="en">pstack is now 10% smaller with no loss in behavior! updates are automatic in grok bot and cursor
+
+https://t.co/lOpojdZtT2</p>
+    <p class="translation" lang="zh-CN">pstack 现在瘦身了 10%，原有行为全都保留！Grok Bot 和 Cursor 里都会自动更新。
+ 
+https://t.co/lOpojdZtT2</p>
+    <p class="meta">09.23 · <time datetime="2026-10-11">2026-10-11</time> · Post · <a href="https://x.com/i/status/2109116030761230571">Original on X</a></p>
+  </article>
+  <article class="post" id="post-2116580481236115933">
+    <p lang="en">more tips:
+
+• routines help your bot be more proactive. you can setup a scheduled one, like “check our issue tracker every morning for new bugs”, or a subscription routine that responds to something happening, like “whenever i get an email from client X, automatically summarize and add their feedback and suggestions to my notion doc”
+• routines can be expensive if they fire too often. hourly is the most frequent interval i would recommend for scheduled ones, and for a subscription you should filter the events first
+• ask your bot to write code for you to automate tasks! code is much more efficient as it doesn’t require as many tokens as the bot doing the task itself. just ask your bot which parts of your workflows could be turned into scripts and skills instead. and tell it to store the scripts in a private github repo
+• if you work on a team plan, share your bot in slack! it’s a great way to share workflows with your colleagues, and to reuse high quality bots your team already maintains
+• think like a manager: how do you get bots to do your tasks with the same or even better quality than you can? if you can setup your bots this way, this frees you up to do much more ambitious things</p>
+    <p class="translation" lang="zh-CN">再分享几个小窍门：
+ 
+• 例行任务能让机器人更主动。你可以设置定时任务，比如“每天早上去我们的问题追踪系统里看看有没有新 bug”，也可以订阅事件，让任务在事情发生时触发，比如“每次收到客户 X 的邮件，都自动总结对方的反馈和建议，添加到我的 Notion 文档里”。
+ • 触发太频繁，例行任务的开销就会很大。定时任务我建议最频繁也就每小时一次，订阅任务则要先筛选事件。
+ • 让机器人写代码帮你把任务自动化！代码比机器人亲自做任务高效得多，因为用不了那么多 token。直接问它，你的工作流程里哪些部分可以改成脚本和技能，再让它把脚本存到私有 GitHub 仓库里。
+ • 如果你用的是团队套餐，把你的机器人分享到 Slack！这样既能和同事分享工作流程，也能复用团队已经在维护的优质机器人。
+ • 像经理那样想一想：怎么才能让机器人把你的工作做到和你一样好，甚至更好？如果你能这样安排机器人，就能腾出手去做更有野心的事。</p>
+    <p class="meta">09.24 · <time datetime="2026-10-31">2026-10-31</time> · Reply · <a href="https://x.com/i/status/2116580481236115933">Original on X</a></p>
+  </article>
+  <article class="post" id="post-2118848201323368645">
+    <p lang="en">@inxanity06 @EnoReyes just grok bot and cursor projects. used to have more cursor automations but i replaced them with bots in slack that have routines</p>
+    <p class="translation" lang="zh-CN">@inxanity06 @EnoReyes 就用 Grok Bot 和 Cursor Projects。以前我用的 Cursor 自动化任务更多，后来换成了 Slack 里带例行任务的机器人。</p>
+    <p class="meta">09.25 · <time datetime="2026-11-06">2026-11-06</time> · Reply · <a href="https://x.com/i/status/2118848201323368645">Original on X</a></p>
+  </article>
+  <article class="post" id="post-2120064145227981302">
+    <p lang="en">@ndh4hy they're all helpful in various situations! all of these have disable-model-invocation: true in the frontmatter too so they're not loaded by default. you can pick and choose when to use them, /poteto-help has more info</p>
+    <p class="translation" lang="zh-CN">@ndh4hy 它们各有适用的场合！而且每个技能的 frontmatter 里都写了 disable-model-invocation: true，所以默认不会加载。你可以自己挑什么时候用，/poteto-help 里有更多说明。</p>
+    <p class="meta">09.26 · <time datetime="2026-11-10">2026-11-10</time> · Reply · <a href="https://x.com/i/status/2120064145227981302">Original on X</a></p>
+  </article>
+  <article class="post" id="post-2120375285724123578">
+    <p lang="en">@robinebers it’s opt in for a reason! for me the speed gains come from parallelizing. while a single chat may take longer because of verification, I have to handhold it less, and so I can run multiple large projects simultaneously</p>
+    <p class="translation" lang="zh-CN">@robinebers 让大家自己选择要不要启用是有原因的！对我来说，提速靠的是并行。单个对话可能因为多了验证环节而慢一些，但我不用那么盯着它了，也就能同时跑好几个大项目。</p>
+    <p class="meta">09.27 · <time datetime="2026-11-11">2026-11-11</time> · Reply · <a href="https://x.com/i/status/2120375285724123578">Original on X</a></p>
+  </article>
+  <article class="post" id="post-2121115992353091815">
+    <p lang="en">@tejashaveridev I basically just helicopter between projects (have around 30), usually through my bots and a lot of /bro and /ketchup</p>
+    <p class="translation" lang="zh-CN">@tejashaveridev 我基本就是在各个项目（大约 30 个）之间飞来飞去巡视，通常通过我的机器人，频繁地用 /bro 和 /ketchup。</p>
+    <p class="meta">09.28 · <time datetime="2026-11-13">2026-11-13</time> · Reply · <a href="https://x.com/i/status/2121115992353091815">Original on X</a></p>
+  </article>
+  <footer>
+    <nav class="appendix-navigation" aria-label="Theme navigation">
+      <a href="a-08.html" rel="prev">Previous theme</a>
+      <a href="a-10.html" rel="next">Next theme</a>
+    </nav>
+  </footer>
+</main>
+</body>
+</html>

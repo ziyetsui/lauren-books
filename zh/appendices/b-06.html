@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>6. 构建通过之后，用户怎样收到修复？ · 附录 B</title>
+    <link rel="stylesheet" href="appendices.css">
+  </head>
+  <body>
+    <main>
+      <header>
+        <nav aria-label="附录导航">
+          <a href="../index.html#book-appendices">返回本书延伸阅读</a>
+          <a href="a.html">附录 A · 推文选集</a>
+          <a href="b.html">附录 B 目录</a>
+          <a href="../../en/appendices/b-06.html" lang="en" hreflang="en">English</a>
+        </nav>
+        <p class="eyebrow">附录 B · 技术专题图解</p>
+        <h1>6. 构建通过之后，用户怎样收到修复？</h1>
+        <p lang="en" class="translation">How does a fix reach users after a build passes?</p>
+        <p lang="zh-CN">锁定依赖和合并前检查能约束交付到服务器的代码。旧客户端还有自己的状态：一个无限期缓存入口 HTML 的 service worker，足以让用户连修复代码也收不到。最后两条是同一次故障的起因和恢复过程。</p>
+        <p lang="en" class="translation">Locked dependencies and merge checks constrain what reaches the server. Existing clients carry their own state. A service worker that cached the entry HTML indefinitely kept users from receiving the repair itself. The final two posts trace the cause and recovery of that incident.</p>
+      </header>
+      <figure>
+        <img src="images/tech-06.svg" alt="服务器部署后，旧 service worker 仍返回引用旧脚本的 index.html。故障中，强刷加载新版代码并移除旧 worker。">
+        <figcaption><span lang="zh-CN">编者图解</span> · <span lang="en">Editorial illustration</span></figcaption>
+      </figure>
+      <article class="post" id="post-562764959609012224">
+        <h2>6.01</h2>
+        <p lang="zh-CN">用 @circleci 给开源项目做四路并行构建，真是太爽了。</p>
+        <p lang="en" class="translation">Really enjoying using @circleci&#x27;s 4x parallelism for open source projects</p>
+        <p class="meta"><time datetime="2015-02-04">2015-02-04</time> UTC · 发帖 · <a href="https://x.com/i/status/562764959609012224">原帖</a> · <a href="a-24.html#post-562764959609012224">在附录 A 中阅读</a></p>
+      </article>
+      <article class="post" id="post-1067202460593180673">
+        <h2>6.02</h2>
+        <p lang="zh-CN">✨ 最后，在服务器上安装依赖时，应该使用 `npm ci` 或 `yarn install --frozen-lockfile`：<br><br>npm：<a href="https://t.co/mXBK0KvAyB">https://t.co/mXBK0KvAyB</a><br>yarn：<a href="https://t.co/mBcrpm9m3M">https://t.co/mBcrpm9m3M</a></p>
+        <p lang="en" class="translation">✨ And finally you should be using `npm ci` OR `yarn install --frozen-lockfile` to install your deps on your servers: <br><br>npm: <a href="https://t.co/mXBK0KvAyB">https://t.co/mXBK0KvAyB</a><br>yarn: <a href="https://t.co/mBcrpm9m3M">https://t.co/mBcrpm9m3M</a></p>
+        <p class="meta"><time datetime="2018-11-26">2018-11-26</time> UTC · 回复 · <a href="https://x.com/i/status/1067202460593180673">原帖</a> · <a href="a-24.html#post-1067202460593180673">在附录 A 中阅读</a></p>
+      </article>
+      <article class="post" id="post-1250540163270238209">
+        <h2>6.03</h2>
+        <p lang="zh-CN">@michalmuskala @sebmck +1，bors 真好用！除了能敲个“bors r+”就不用再管，我也能放心一次合并一堆改动，不用担心弄坏 master 分支。</p>
+        <p lang="en" class="translation">@michalmuskala @sebmck +1, bors is great! Not just for the &quot;bors r+ and forget&quot; capability, but peace of mind knowing that I can merge a bunch of stuff at the same time without breaking master</p>
+        <p class="meta"><time datetime="2020-04-15">2020-04-15</time> UTC · 回复 · <a href="https://x.com/i/status/1250540163270238209">原帖</a> · <a href="a-24.html#post-1250540163270238209">在附录 A 中阅读</a></p>
+      </article>
+      <article class="post" id="post-1256066051244097536">
+        <h2>6.04</h2>
+        <p lang="zh-CN">有一次我给应用加了个 service worker，结果缓存逻辑写错了。它会无限期缓存 index.html，而这个文件里还有个 script 标签，引用的是文件名带哈希的 JS 文件（app.abc123.js）。</p>
+        <p lang="en" class="translation">I once added a service worker to my app with faulty caching logic. It cached index.html indefinitely, which also contained the script tag with our hashed JS file (app.abc123.js)</p>
+        <p class="meta"><time datetime="2020-05-01">2020-05-01</time> UTC · 引帖 · <a href="https://x.com/i/status/1256066051244097536">原帖</a> · <a href="a-24.html#post-1256066051244097536">在附录 A 中阅读</a></p>
+      </article>
+      <article class="post" id="post-1256066054784053248">
+        <h2>6.05</h2>
+        <p lang="zh-CN">结果基本上从那以后，谁都收不到应用更新了。除非他们强制刷新，加载一段能移除 service worker 的新代码。我只好给几百人发邮件，告诉他们怎么强制刷新，还跟其中一些人开了视频，一步步帮他们操作。</p>
+        <p lang="en" class="translation">Essentially, from that point on no one could get app updates. Unless they did a hard refresh with some new code that removed the service worker. I had to email hundreds of people to tell them how to hard refresh, and video called them to help some of them do it.</p>
+        <p class="meta"><time datetime="2020-05-01">2020-05-01</time> UTC · 回复 · <a href="https://x.com/i/status/1256066054784053248">原帖</a> · <a href="a-24.html#post-1256066054784053248">在附录 A 中阅读</a></p>
+      </article>
+      <footer>
+        <nav aria-label="章节导航">
+          <a href="b-05.html" rel="prev">上一章 · 5. React 服务端组件的执行边界</a>
+          <a href="b-07.html" rel="next">下一章 · 7. 通知系统怎样验证并发行为？</a>
+        </nav>
+      </footer>
+    </main>
+  </body>
+</html>

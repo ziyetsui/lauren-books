@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Learning compilers by building small programs · Appendix B</title>
+    <link rel="stylesheet" href="appendices.css">
+  </head>
+  <body>
+    <main>
+      <header>
+        <nav aria-label="Appendix navigation">
+          <a href="../index.html#book-appendices">Back to further reading</a>
+          <a href="a.html">Appendix A · Selected Posts</a>
+          <a href="b.html">Appendix B contents</a>
+          <a href="../../zh/appendices/b-03.html" lang="zh-CN" hreflang="zh-CN">中文</a>
+        </nav>
+        <p class="eyebrow">Appendix B · Illustrated Technical Notes</p>
+        <h1>Learning compilers by building small programs</h1>
+        <p lang="zh-CN" class="translation">3. 用小程序理解编译器</p>
+        <p lang="en">Implementing a conditional, exploring the front end through a linter and working with static single assignment (SSA) offer three sizes of compiler exercise. Each invites a concrete question. What changes in the representation or behavior of the input program at this step?</p>
+        <p lang="zh-CN" class="translation">从让解释器执行一个条件分支，到在静态分析工具中观察编译器前端，再到亲手使用静态单赋值形式（SSA），这几条帖给出了三种练习尺度。每种练习都可以围绕一个具体问题展开：输入程序经过这一步之后，表示或行为发生了什么变化？</p>
+      </header>
+      <figure>
+        <img src="images/tech-03.svg" alt="Three uses for one syntax tree. The interpreter runs the chosen branch, the linter reports diagnostics, and the compiler represents both branch assignments in SSA with a phi join.">
+        <figcaption><span lang="en">Editorial illustration</span> · <span lang="zh-CN">编者图解</span></figcaption>
+      </figure>
+      <article class="post" id="post-1211431060791185409">
+        <h2>3.01</h2>
+        <p lang="en">going to start streaming again today! working on more evaluation: conditionals, return statements, error handling, maybe let statements as well</p>
+        <p lang="zh-CN" class="translation">今天要重新开始直播了！继续实现求值：条件分支、return 语句、错误处理，也许还有 let 语句。</p>
+        <p class="meta"><time datetime="2019-12-29">2019-12-29</time> UTC · Quote post · <a href="https://x.com/i/status/1211431060791185409">Source post</a> · <a href="a-12.html#post-1211431060791185409">Read in Appendix A</a></p>
+      </article>
+      <article class="post" id="post-1240437542345781248">
+        <h2>3.02</h2>
+        <p lang="en">My new go-to project for learning a new prog language is @thorstenball&#x27;s excellent writing on interpreters (<a href="https://t.co/GYdmc3cZMw">https://t.co/GYdmc3cZMw</a>) and compilers (<a href="https://t.co/GfVQa8XJcx">https://t.co/GfVQa8XJcx</a>). Now implementing it in #rustlang, @jsjoeio got me excited about it again :D</p>
+        <p lang="zh-CN" class="translation">我现在学新编程语言时最爱做的项目，就是跟着 @thorstenball 写得特别棒的两本书，动手实现解释器（<a href="https://t.co/GYdmc3cZMw">https://t.co/GYdmc3cZMw</a>）和编译器（<a href="https://t.co/GfVQa8XJcx">https://t.co/GfVQa8XJcx</a>）。现在正用 #rustlang 来实现，@jsjoeio 又把我的兴致勾起来了 :D</p>
+        <p class="meta"><time datetime="2020-03-19">2020-03-19</time> UTC · Post · <a href="https://x.com/i/status/1240437542345781248">Source post</a> · <a href="a-12.html#post-1240437542345781248">Read in Appendix A</a></p>
+      </article>
+      <article class="post" id="post-1256254418116206597">
+        <h2>3.03</h2>
+        <p lang="en">Building your own toy framework, compiler, language, component library, etc is also a great way to learn new mental models. In doing so, you’ll spend a lot of time reading code that others wrote. “How did they do that?” is your call to acquiring new ways of thinking.</p>
+        <p lang="zh-CN" class="translation">自己动手写个玩具框架、编译器、编程语言或组件库之类的，也是学习新思维模型的好办法。在这个过程中，你会花很多时间读别人写的代码。“他们是怎么做到的？”当你问出这个问题，就有机会学到一种新的思考方式。</p>
+        <p class="meta"><time datetime="2020-05-01">2020-05-01</time> UTC · Reply · <a href="https://x.com/i/status/1256254418116206597">Source post</a> · <a href="a-12.html#post-1256254418116206597">Read in Appendix A</a></p>
+      </article>
+      <article class="post" id="post-1428071760046460943">
+        <h2>3.04</h2>
+        <p lang="en">@richardiii @thorstenball Yeah! In the TS version I only ended up writing the interpreter (<a href="https://t.co/aDvjGweiDe">https://t.co/aDvjGweiDe</a>) which is the first book. The second compiler book builds upon the lexer/parser from the first one, but I knew I wanted to write the compiler w Rust. so I just ended up redoing it all in Rust</p>
+        <p lang="zh-CN" class="translation">@richardiii @thorstenball 对！我用 TS 最后只写了解释器（<a href="https://t.co/aDvjGweiDe">https://t.co/aDvjGweiDe</a>），也就是第一本书的内容。第二本讲编译器，是在第一本的词法分析器和语法分析器之上接着写的，但我早就想好要用 Rust 写编译器，所以最后干脆用 Rust 把整套都重写了一遍。</p>
+        <p class="meta"><time datetime="2021-08-18">2021-08-18</time> UTC · Post · <a href="https://x.com/i/status/1428071760046460943">Source post</a> · <a href="a-12.html#post-1428071760046460943">Read in Appendix A</a></p>
+      </article>
+      <article class="post" id="post-1563611018508619776">
+        <h2>3.05</h2>
+        <p lang="en">linters and other types of static analysis tools are also great ways to learn about compilers. they might not give you exposure to the entire pipeline, but you’ll still learn a lot about front and middle ends</p>
+        <p lang="zh-CN" class="translation">通过 linter 之类的静态分析工具来学编译器也很不错。虽然未必能接触到整个编译流程，但光是编译器前端和中端就够你学到不少东西了。</p>
+        <p class="meta"><time datetime="2022-08-27">2022-08-27</time> UTC · Reply · <a href="https://x.com/i/status/1563611018508619776">Source post</a> · <a href="a-12.html#post-1563611018508619776">Read in Appendix A</a></p>
+      </article>
+      <article class="post" id="post-1589775349889765376">
+        <h2>3.06</h2>
+        <p lang="en">on a more fun note, I&#x27;ve been having fun learning about and working with SSA form this past week or so. for the longest time i roughly got the gist of what it was by reading wikipedia, but i had no idea what a concrete implementation looked like. now it&#x27;s starting to make sense!</p>
+        <p lang="zh-CN" class="translation">说点好玩的，过去一周左右，我一直在学、也在实际用 SSA（静态单赋值）形式，挺开心的。很长一段时间里，我看过维基百科，大概知道它是怎么回事，却完全想象不出真正实现起来是什么样。现在终于开始弄明白了！</p>
+        <p class="meta"><time datetime="2022-11-08">2022-11-08</time> UTC · Post · <a href="https://x.com/i/status/1589775349889765376">Source post</a> · <a href="a-12.html#post-1589775349889765376">Read in Appendix A</a></p>
+      </article>
+      <footer>
+        <nav aria-label="Chapter navigation">
+          <a href="b-02.html" rel="prev">Previous chapter · Which intuitions change when learning Rust?</a>
+          <a href="b-04.html" rel="next">Next chapter · How does React Compiler fit into an existing app?</a>
+        </nav>
+      </footer>
+    </main>
+  </body>
+</html>

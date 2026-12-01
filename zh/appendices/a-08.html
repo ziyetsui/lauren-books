@@ -1,0 +1,211 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>08. 怎样留下足够的线索，重现故障并纠正解释 | 附录 A</title>
+  <link rel="stylesheet" href="appendices.css">
+</head>
+<body>
+<main>
+  <header>
+    <p class="eyebrow">附录 A</p>
+    <h1>08　怎样留下足够的线索，重现故障并纠正解释</h1>
+    <h2 lang="en">08. How to leave enough clues to reproduce a failure and revise the explanation</h2>
+    <p class="meta">Lauren Tan · @poteto · 32 条 · 日期采用 UTC</p>
+    <nav class="appendix-navigation" aria-label="附录导航">
+      <a href="../index.html#book-appendices">返回书中附录</a>
+      <a href="a.html">附录 A 主题目录</a>
+      <a href="b.html">附录 B</a>
+      <a href="../../en/appendices/a-08.html" lang="en" hreflang="en">English</a>
+    </nav>
+  </header>
+  <article class="post" id="post-525060833886228480">
+    <p lang="zh-CN">最棒的那种报错信息：
+
+[生产环境] 新错误：未知错误。没有可显示的错误信息。</p>
+    <p class="translation" lang="en">The best kind of error message: 
+
+[production] New Error: Unknown error. There was no error message to display.</p>
+    <p class="meta">08.01 · <time datetime="2014-10-22">2014-10-22</time> · 发帖 · <a href="https://x.com/i/status/525060833886228480">原帖</a></p>
+  </article>
+  <article class="post" id="post-666358390268948480">
+    <p lang="zh-CN">@mattpodwysocki @tomdale @trxcllnt 你说得对！我会更新帖子。谢谢！</p>
+    <p class="translation" lang="en">@mattpodwysocki @tomdale @trxcllnt You're right! I'll update my post. Thanks!</p>
+    <p class="meta">08.02 · <time datetime="2015-11-16">2015-11-16</time> · 回复 · <a href="https://x.com/i/status/666358390268948480">原帖</a></p>
+  </article>
+  <article class="post" id="post-670019918004404224">
+    <p lang="zh-CN">小窍门：给 EmberConf 投演讲提案时，别用表情符号 😨 https://t.co/ksqm4Om4GQ</p>
+    <p class="translation" lang="en">Protip: Don't use emojis in your EmberConf CFP 😨 https://t.co/ksqm4Om4GQ</p>
+    <p class="meta">08.03 · <time datetime="2015-11-26">2015-11-26</time> · 发帖 · <a href="https://x.com/i/status/670019918004404224">原帖</a></p>
+  </article>
+  <article class="post" id="post-674056174162026497">
+    <p lang="zh-CN">@toranb 对，在那个“反面”示例的文本中间编辑一下，就能看到光标跳了。</p>
+    <p class="translation" lang="en">@toranb yup, if you edit the "bad" example in the middle you'll see the cursor jump</p>
+    <p class="meta">08.04 · <time datetime="2015-12-08">2015-12-08</time> · 回复 · <a href="https://x.com/i/status/674056174162026497">原帖</a></p>
+  </article>
+  <article class="post" id="post-674058264015970304">
+    <p lang="zh-CN">@toranb 有意思，在 Firefox 里光标好像不会跳，但会停止更新，几个输入框就不同步了。</p>
+    <p class="translation" lang="en">@toranb interesting, seems like in FF it doesn't jump but it stops updating, the inputs are out of sync</p>
+    <p class="meta">08.05 · <time datetime="2015-12-08">2015-12-08</time> · 回复 · <a href="https://x.com/i/status/674058264015970304">原帖</a></p>
+  </article>
+  <article class="post" id="post-735533483045572608">
+    <p lang="zh-CN">@koryteg @bcardarella 我想说的是，要让 Phoenix 跑得慢，反倒得多费点劲。我不是说越费劲它就越慢。</p>
+    <p class="translation" lang="en">@koryteg @bcardarella I meant to convey that it takes more effort to make Phoenix slow, not that more effort results in slowness</p>
+    <p class="meta">08.06 · <time datetime="2016-05-25">2016-05-25</time> · 回复 · <a href="https://x.com/i/status/735533483045572608">原帖</a></p>
+  </article>
+  <article class="post" id="post-767165317034323969">
+    <p lang="zh-CN">原子表默认最多只能容纳大约 100 万个原子。如果你在动态创建原子，快住手啊！ #myelixirstatus https://t.co/Zo9cD0Am9U</p>
+    <p class="translation" lang="en">By default you only get a max atom table size of ~1M. If you're dynamically creating atoms, stahp! #myelixirstatus https://t.co/Zo9cD0Am9U</p>
+    <p class="meta">08.07 · <time datetime="2016-08-21">2016-08-21</time> · 回复 · <a href="https://x.com/i/status/767165317034323969">原帖</a></p>
+  </article>
+  <article class="post" id="post-767165933869600768">
+    <p lang="zh-CN">最后，看起来用作键的原子和普通原子共享原子表里的条目 #myelixirstatus https://t.co/uGy4OpdW9A</p>
+    <p class="translation" lang="en">And finally, it seems atoms keys are shared with regular atoms in the atom table #myelixirstatus https://t.co/uGy4OpdW9A</p>
+    <p class="meta">08.08 · <time datetime="2016-08-21">2016-08-21</time> · 回复 · <a href="https://x.com/i/status/767165933869600768">原帖</a></p>
+  </article>
+  <article class="post" id="post-767169756977692672">
+    <p lang="zh-CN">成就解锁：亲手把 Erlang 搞崩了 😂 https://t.co/KiF9tMFe0b</p>
+    <p class="translation" lang="en">Achievement: crashed Erlang by hand 😂 https://t.co/KiF9tMFe0b</p>
+    <p class="meta">08.09 · <time datetime="2016-08-21">2016-08-21</time> · 回复 · <a href="https://x.com/i/status/767169756977692672">原帖</a></p>
+  </article>
+  <article class="post" id="post-843331401151799296">
+    <p lang="zh-CN">@bjeanes 刚开了两个 PR 来移除它们 👍</p>
+    <p class="translation" lang="en">@bjeanes just opened 2 PRs to remove them 👍</p>
+    <p class="meta">08.10 · <time datetime="2017-03-19">2017-03-19</time> · 发帖 · <a href="https://x.com/i/status/843331401151799296">原帖</a></p>
+  </article>
+  <article class="post" id="post-859679009604386816">
+    <p lang="zh-CN">:net_adm.world_list/1 来救场了！ https://t.co/u6qfnJ3zZx</p>
+    <p class="translation" lang="en">:net_adm.world_list/1 to the rescue! https://t.co/u6qfnJ3zZx</p>
+    <p class="meta">08.11 · <time datetime="2017-05-03">2017-05-03</time> · 回复 · <a href="https://x.com/i/status/859679009604386816">原帖</a></p>
+  </article>
+  <article class="post" id="post-1105463305601114114">
+    <p lang="zh-CN">@nucleartide @gatsbyjs @Netlify 哦对，这不是通配符 SSL 证书 🤔 我想，要用通配符证书得用 Netlify 的 DNS。多谢！！</p>
+    <p class="translation" lang="en">@nucleartide @gatsbyjs @Netlify o ya it’s not a wildcard ssl cert 🤔I think I have to use Netlify's DNS for that. Thanks!!</p>
+    <p class="meta">08.12 · <time datetime="2019-03-12">2019-03-12</time> · 回复 · <a href="https://x.com/i/status/1105463305601114114">原帖</a></p>
+  </article>
+  <article class="post" id="post-1151199348832665600">
+    <p lang="zh-CN">今天看到这么一条消息：“失散多年的孩子回家了！（pid 987）”</p>
+    <p class="translation" lang="en">here's one i saw today: long lost child came home! (pid 987)</p>
+    <p class="meta">08.13 · <time datetime="2019-07-16">2019-07-16</time> · 回复 · <a href="https://x.com/i/status/1151199348832665600">原帖</a></p>
+  </article>
+  <article class="post" id="post-1200699239124234240">
+    <p lang="zh-CN">我挖了一下，找到了这个：https://t.co/8SuSrT6mOP
+
+简单说，空数组字面量会在内部创建一种“可演化的数组类型”。执行 `x.push(v)`、`x.unshift(v)` 或 `x[n] = v` 之类的操作时，它会一直记录出现过的类型，直到数组类型最终确定。
+
+https://t.co/67VeF8Ty14</p>
+    <p class="translation" lang="en">did some digging and found: https://t.co/8SuSrT6mOP
+
+tl;dr empty array literals internally create an "evolving array type". when performing an operation like `x.push(v)`, `x.unshift(v)` or `x[n] = v`, it tracks types that have been seen until finalized
+
+https://t.co/67VeF8Ty14</p>
+    <p class="meta">08.14 · <time datetime="2019-11-30">2019-11-30</time> · 回复 · <a href="https://x.com/i/status/1200699239124234240">原帖</a></p>
+  </article>
+  <article class="post" id="post-1262908216150818818">
+    <p lang="zh-CN">过去一周我研究了一下：在非 iOS 设备上，只要 WebKit 页面占用超过 2 GB 内存、CPU 占用达到 20%，就会出现这个警告 https://t.co/8pX0VnSA10。这不一定代表你的应用有内存泄漏。影响内存占用的因素很多：https://t.co/bKuQQGKfaR</p>
+    <p class="translation" lang="en">After doing some research on this the past week, this warning appears whenever a WebKit page uses &gt;2gb of memory (non-iOS devices) and 20% CPU https://t.co/8pX0VnSA10. It doesn't necessarily mean your app has a memory leak. Many things impact memory usage: https://t.co/bKuQQGKfaR</p>
+    <p class="meta">08.15 · <time datetime="2020-05-20">2020-05-20</time> · 引帖 · <a href="https://x.com/i/status/1262908216150818818">原帖</a></p>
+  </article>
+  <article class="post" id="post-1262908218503643138">
+    <p lang="zh-CN">我不知道 Safari 会怎么处理 WebKit 发出的消息，不过我做了些不太严谨的测试。至少在内存占用这方面，不管哪个标签页，只要 RPRVT 超过 2 GB，这个警告就总会出现。</p>
+    <p class="translation" lang="en">I don't know what Safari does with the messages that WebKit emits, but some non-scientific testing suggests that at least for mem usage, the warning consistently shows up for any tab that uses &gt;2gb of RPRVT.</p>
+    <p class="meta">08.16 · <time datetime="2020-05-20">2020-05-20</time> · 回复 · <a href="https://x.com/i/status/1262908218503643138">原帖</a></p>
+  </article>
+  <article class="post" id="post-1341390796134690821">
+    <p lang="zh-CN">我应该说“我们有个非常靠近根节点的 RSC”。这里说的是从客户端看。客户端的根节点一定得是客户端组件（不然就算不上 React 应用了 :D）。从技术上讲，你可以在任意层级获取 RSC。见 https://t.co/lUkMA5TSgA</p>
+    <p class="translation" lang="en">I should have said "we have a RSC very close to the root". That is from the perspective of the client. The client's root always has to be a Client Component (otherwise you don't have a React app :D). Technically you can fetch RSCs at any level. See https://t.co/lUkMA5TSgA</p>
+    <p class="meta">08.17 · <time datetime="2020-12-22">2020-12-22</time> · 回复 · <a href="https://x.com/i/status/1341390796134690821">原帖</a></p>
+  </article>
+  <article class="post" id="post-1342551994448441344">
+    <p lang="zh-CN">@samwightt 谢谢你的反馈，Sam！我没法代表核心团队发言，不过我知道他们非常重视透明度。这支团队很看重研究，而他们做的研究经常会走进死胡同：https://t.co/plnRbQzHVk。</p>
+    <p class="translation" lang="en">@samwightt Thank you for the feedback Sam! I can't speak on the Core team's behalf, but I do know that they're deeply invested in transparency. They're a very research focused team, and often times their research leads to dead ends: https://t.co/plnRbQzHVk.</p>
+    <p class="meta">08.18 · <time datetime="2020-12-25">2020-12-25</time> · 回复 · <a href="https://x.com/i/status/1342551994448441344">原帖</a></p>
+  </article>
+  <article class="post" id="post-1350136252813684739">
+    <p lang="zh-CN">开源浏览器引擎有个特别酷的地方：你可以在本地从源码构建引擎，再用它运行浏览器。如果你好奇浏览器内部是怎么工作的，打几个断点，亲眼看看就知道了！下面这件事我就是这么弄明白的 👇</p>
+    <p class="translation" lang="en">One thing that's really cool about open source browser engines: you can locally build from source, and run your browser with it. If you've ever wanted to know how browsers work, throw a few breakpoints in and see for yourself! That's how I learned about 👇</p>
+    <p class="meta">08.19 · <time datetime="2021-01-15">2021-01-15</time> · 引帖 · <a href="https://x.com/i/status/1350136252813684739">原帖</a></p>
+  </article>
+  <article class="post" id="post-1487561493117902855">
+    <p lang="zh-CN">@devongovett 真不错！Relay 也有个很棒的 Rust crate，专门做字符串驻留，因为 GraphQL 里有些字符串会重复出现很多次。</p>
+    <p class="translation" lang="en">@devongovett Nice! Relay has a cool string interner crate too, since some strings are repeated a lot in graphql.</p>
+    <p class="meta">08.20 · <time datetime="2022-01-29">2022-01-29</time> · 回复 · <a href="https://x.com/i/status/1487561493117902855">原帖</a></p>
+  </article>
+  <article class="post" id="post-1631784803258318851">
+    <p lang="zh-CN">我感觉可能有人以为 Forget 就是个简单的 Babel 插件，其实它远不止如此。再过几周，我们会在 React Labs 的文章里细聊！</p>
+    <p class="translation" lang="en">i have a feeling people might have thought Forget is a simple babel plugin, but it's much more than that. we'll share more in our react labs post in a few weeks!</p>
+    <p class="meta">08.21 · <time datetime="2023-03-03">2023-03-03</time> · 回复 · <a href="https://x.com/i/status/1631784803258318851">原帖</a></p>
+  </article>
+  <article class="post" id="post-1802482145123832292">
+    <p lang="zh-CN">@sptonjohn 现在吃完饭再想想，我觉得自己原来的例子举得不太好。不过说回你提的那点，烹饪学校属于职业学校，而学计算机科学更像是学食品科学。我不确定学食品科学会不会教刀工，也许是我想错了。</p>
+    <p class="translation" lang="en">@sptonjohn now that I’ve eaten i think my original example isn’t very good. but to your point culinary school is a trade school, whereas studying CS would be akin to studying Food Science. not sure you’d learn knife skills there although I could be wrong</p>
+    <p class="meta">08.22 · <time datetime="2024-06-16">2024-06-16</time> · 回复 · <a href="https://x.com/i/status/1802482145123832292">原帖</a></p>
+  </article>
+  <article class="post" id="post-1891272583204442598">
+    <p lang="zh-CN">@biilmann 不过我觉得，对于“多数人”到底涵盖多大范围，有不同看法也很合理。我想下周调整一下文档，看看能不能也说说另外一些场景，比如什么情况下有人会想自己动手搭一个。</p>
+    <p class="translation" lang="en">@biilmann I think it's fair to disagree to what degree "most people" means though. I want to make some tweaks next week to the docs to see if we can speak to some of the other use cases where one might want to build their own</p>
+    <p class="meta">08.23 · <time datetime="2025-02-16">2025-02-16</time> · 回复 · <a href="https://x.com/i/status/1891272583204442598">原帖</a></p>
+  </article>
+  <article class="post" id="post-1891275318079410250">
+    <p lang="zh-CN">@biilmann 我觉得就差在语气上的一点微妙之处，我们还没拿捏好，给人的印象就不太好。</p>
+    <p class="translation" lang="en">@biilmann there's just a nuance in tone that i think we haven't gotten right yet, and it's giving people a poor impression.</p>
+    <p class="meta">08.24 · <time datetime="2025-02-16">2025-02-16</time> · 回复 · <a href="https://x.com/i/status/1891275318079410250">原帖</a></p>
+  </article>
+  <article class="post" id="post-1891931685916193143">
+    <p lang="zh-CN">@Danny_H_W React Router 从一开始就列在里面了：https://t.co/XCe9R1t6Pz
+
+没关系，我还是很感谢你的反馈！我是真心想知道怎么才能把这件事说得更清楚，因为这里真的没有什么恶意或阴谋。</p>
+    <p class="translation" lang="en">@Danny_H_W React Router was listed from the very beginning: https://t.co/XCe9R1t6Pz
+
+that's okay, I appreciate your feedback nonetheless! i'm just genuinely curious how we can make the messaging better, because there's seriously no ill intent or conspiracy here</p>
+    <p class="meta">08.25 · <time datetime="2025-02-18">2025-02-18</time> · 回复 · <a href="https://x.com/i/status/1891931685916193143">原帖</a></p>
+  </article>
+  <article class="post" id="post-1892710535147204729">
+    <p lang="zh-CN">@5imian 如果又碰到这个问题，你能打开 Chrome 开发者工具，在 Sources 标签页里打开那个包含提取出来的 Hook 的文件吗？</p>
+    <p class="translation" lang="en">@5imian if this happens again, can you open chrome dev tools under the Sources tab and open the file containing the extracted hook?</p>
+    <p class="meta">08.26 · <time datetime="2025-02-20">2025-02-20</time> · 回复 · <a href="https://x.com/i/status/1892710535147204729">原帖</a></p>
+  </article>
+  <article class="post" id="post-1892711458019897390">
+    <p lang="zh-CN">@5imian 我想知道是整个文件都不见了（那可能是 Metro、快速刷新和 Babel 插件之间有某种兼容问题），还是文件在，但导入它的地方出了什么岔子。</p>
+    <p class="translation" lang="en">@5imian im curious if the file is missing altogether (in which case it might be some combination of Metro/fast refresh/babel plugin incompatibility) or if it’s there but the import to it is busted or something</p>
+    <p class="meta">08.27 · <time datetime="2025-02-20">2025-02-20</time> · 回复 · <a href="https://x.com/i/status/1892711458019897390">原帖</a></p>
+  </article>
+  <article class="post" id="post-1892755592516710427">
+    <p lang="zh-CN">@dw60010009 @5imian 我明天应该就能确认。就我们目前看到的情况而言，似乎是开启编译器后遇到循环依赖时，Expo 或 Metro（也可能两者）出了问题。我明天再深入查查，@5imian 会开个 issue，我们就在那儿跟进。</p>
+    <p class="translation" lang="en">@dw60010009 @5imian i should be able to confirm tomorrow but based on what we were seeing, it appears to be an issue in Expo and/or Metro when there's a cyclic dependency when the compiler is enabled. i will dig in more tomorrow, @5imian is going to open an issue and we'll track progress there</p>
+    <p class="meta">08.28 · <time datetime="2025-02-21">2025-02-21</time> · 回复 · <a href="https://x.com/i/status/1892755592516710427">原帖</a></p>
+  </article>
+  <article class="post" id="post-1892999446926917772">
+    <p lang="zh-CN">@5imian @dw60010009 https://t.co/NgohqLaEEo</p>
+    <p class="translation" lang="en">@5imian @dw60010009 https://t.co/NgohqLaEEo</p>
+    <p class="meta">08.29 · <time datetime="2025-02-21">2025-02-21</time> · 回复 · <a href="https://x.com/i/status/1892999446926917772">原帖</a></p>
+  </article>
+  <article class="post" id="post-1947339454940590558">
+    <p lang="zh-CN">新版 React Compiler 文档上线了！谢谢大家的反馈。https://t.co/v6cPWcgptU</p>
+    <p class="translation" lang="en">new React Compiler docs have landed! thank you everyone for the feedback. https://t.co/v6cPWcgptU</p>
+    <p class="meta">08.30 · <time datetime="2025-07-21">2025-07-21</time> · 引帖 · <a href="https://x.com/i/status/1947339454940590558">原帖</a></p>
+  </article>
+  <article class="post" id="post-1983678216817799445">
+    <p lang="zh-CN">@mjackson 编译器自己也会做记忆化，所以只有当它推断出的依赖项和你写的一致时，才会移除 useMemo/useCallback。如果不一致，它就把你手动写的记忆化当作线索。其他 Hook 一个都不会移除！https://t.co/0ZPGFndk58</p>
+    <p class="translation" lang="en">@mjackson the compiler only removes useMemo/useCallback if the deps we infer match the ones that you wrote, since the compiler applies its own form of memoization. if it doesn't match, we use your manual memos as hints. no other hooks get removed! https://t.co/0ZPGFndk58</p>
+    <p class="meta">08.31 · <time datetime="2025-10-29">2025-10-29</time> · 回复 · <a href="https://x.com/i/status/1983678216817799445">原帖</a></p>
+  </article>
+  <article class="post" id="post-2106932337963630862">
+    <p lang="zh-CN">@rudrank 哇，我超喜欢韩国！如果机器人弄错了时区，很可能是它没用工具好好查。你在侧边栏里右键点它，把 ID 发我，我可以看看。
+ 
+还有，想让我推荐首尔好玩的地方就跟我说！！</p>
+    <p class="translation" lang="en">@rudrank ooh i love Korea! if the bot got the timezone wrong it’s probably because it didn’t use a tool to look it up properly. right click on it in the sidebar and send me the id and i can check
+
+also if you need any Seoul recommendations let me know!!</p>
+    <p class="meta">08.32 · <time datetime="2026-10-05">2026-10-05</time> · 回复 · <a href="https://x.com/i/status/2106932337963630862">原帖</a></p>
+  </article>
+  <footer>
+    <nav class="appendix-navigation" aria-label="主题翻页">
+      <a href="a-07.html" rel="prev">上一主题</a>
+      <a href="a-09.html" rel="next">下一主题</a>
+    </nav>
+  </footer>
+</main>
+</body>
+</html>

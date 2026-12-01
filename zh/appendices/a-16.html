@@ -1,0 +1,215 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>16. 编译器怎样从研究代码走进别人的生产环境 | 附录 A</title>
+  <link rel="stylesheet" href="appendices.css">
+</head>
+<body>
+<main>
+  <header>
+    <p class="eyebrow">附录 A</p>
+    <h1>16　编译器怎样从研究代码走进别人的生产环境</h1>
+    <h2 lang="en">16. How compilers move from research code into other people’s production systems</h2>
+    <p class="meta">Lauren Tan · @poteto · 24 条 · 日期采用 UTC</p>
+    <nav class="appendix-navigation" aria-label="附录导航">
+      <a href="../index.html#book-appendices">返回书中附录</a>
+      <a href="a.html">附录 A 主题目录</a>
+      <a href="b.html">附录 B</a>
+      <a href="../../en/appendices/a-16.html" lang="en" hreflang="en">English</a>
+    </nav>
+  </header>
+  <article class="post" id="post-1783828122447884325">
+    <p lang="zh-CN">转发 @Vjeux：@poteto 编译器项目的难点之一，就是它不像多数典型的软件应用那样遵循 80/20 法则。对编译器来说，比例是 99/1。你必须从一开始就把那条很长的尾巴处理好，否则这东西在任何真实场景里都跑不起来。</p>
+    <p class="translation" lang="en">RT @Vjeux: @poteto One of the challenge of compiler projects is that they don't follow the 80%/20% as most typical software apps. Instead they are 99%/1%. You need to do the very long tail upfront otherwise the project just doesn't work for any real use cases.</p>
+    <p class="meta">16.01 · <time datetime="2024-04-26">2024-04-26</time> · 转发 · <a href="https://x.com/i/status/1783828122447884325">原帖</a></p>
+  </article>
+  <article class="post" id="post-1799899243395604762">
+    <p lang="zh-CN">@yongsk0066 主要是因为这项还在待办清单上 🤣 要先支持的话，cost hoisting 最容易实现，而且目前其他编译趟都还没用到它。</p>
+    <p class="translation" lang="en">@yongsk0066 it’s more because it’s a todo 🤣 cost hoisting was the most straightforward to support, and at the moment it’s not used in any other passes</p>
+    <p class="meta">16.02 · <time datetime="2024-06-09">2024-06-09</time> · 回复 · <a href="https://x.com/i/status/1799899243395604762">原帖</a></p>
+  </article>
+  <article class="post" id="post-1825624019024097600">
+    <p lang="zh-CN">@AlessioGr @payloadcms 太好了！我在你的 PR 里留了几条评论。简单说，稳定性已经足够上生产了。上线后留意一下，如果出了问题，需要帮忙调试，随时叫我们。如果有什么地方坏了，通常可以先手动让那部分退出编译。</p>
+    <p class="translation" lang="en">@AlessioGr @payloadcms nice! left some comments on your PR, but tl;dr yeah it's stable enough to ship to prod, just watch for prod issues and ping us if you need any help debugging bugs if they arise. manual opt-outs are generally what you should reach for in case anything is busted</p>
+    <p class="meta">16.03 · <time datetime="2024-08-19">2024-08-19</time> · 回复 · <a href="https://x.com/i/status/1825624019024097600">原帖</a></p>
+  </article>
+  <article class="post" id="post-1826381021048438959">
+    <p lang="zh-CN">@pailhead011 @en_JS @trashh_dev https://t.co/6bE508YPXO
+
+这项检查本身并不是一条 ESLint 规则。我们有一条主规则，统一报告编译器发现的所有问题。不过 @en_JS 指的那项校验还没在这条 ESLint 规则里启用，我们很快就会开启。</p>
+    <p class="translation" lang="en">@pailhead011 @en_JS @trashh_dev https://t.co/6bE508YPXO
+
+it's not an eslint rule in itself, we just have one main rule that reports all the issues the compiler finds. the validation @en_JS is pointing out hasn't been enabled in the eslint rule yet though, we'll do that soon</p>
+    <p class="meta">16.04 · <time datetime="2024-08-21">2024-08-21</time> · 发帖 · <a href="https://x.com/i/status/1826381021048438959">原帖</a></p>
+  </article>
+  <article class="post" id="post-1841926639380582676">
+    <p lang="zh-CN">@mihar_22 注意，这只是在用户空间里近似实现了编译器用的运行时 API，专供 React 版本低于 19 的应用使用。其他情况下不会用到它。</p>
+    <p class="translation" lang="en">@mihar_22 note that this is only the userspace approximation of the runtime api the compiler uses for apps on React &lt;19. it's not used otherwise.</p>
+    <p class="meta">16.05 · <time datetime="2024-10-03">2024-10-03</time> · 回复 · <a href="https://x.com/i/status/1841926639380582676">原帖</a></p>
+  </article>
+  <article class="post" id="post-1848434298862637478">
+    <p lang="zh-CN">欢迎试用 React Compiler Beta，有什么反馈请告诉我们！自从五月发布首个实验版本以来，我们已经修复了很多问题，现在也正式支持 React 17 和 18 了。</p>
+    <p class="translation" lang="en">please give the React Compiler Beta a try and let us know if you have feedback! lots of stuff has been fixed since the first experimental release back in May, and it’s now officially supported on React 17 and 18 too.</p>
+    <p class="meta">16.06 · <time datetime="2024-10-21">2024-10-21</time> · 引帖 · <a href="https://x.com/i/status/1848434298862637478">原帖</a></p>
+  </article>
+  <article class="post" id="post-1848446823557693832">
+    <p lang="zh-CN">@sebastienlorber 💀 不过编译器的在线演练场倒是用上了！其实文档站也完全可以用。我记得我们原本想先把 Next 升到 15，结果被什么事卡住了。不过这两件事可以分开做，也许我晚点就去弄。</p>
+    <p class="translation" lang="en">@sebastienlorber 💀 the compiler playground does though! there’s no real reason we can’t use it on the docs, I think we were trying to upgrade Next first to 15 but got blocked on something. but it can be used independently, maybe I’ll do that later</p>
+    <p class="meta">16.07 · <time datetime="2024-10-21">2024-10-21</time> · 回复 · <a href="https://x.com/i/status/1848446823557693832">原帖</a></p>
+  </article>
+  <article class="post" id="post-1851324694210793793">
+    <p lang="zh-CN">@sebastienlorber 我们内部直接用 React 的 HEAD 版本，所以所有改动都是自己先用。有时发现问题，就得先在 main 上回退，再通过后续提交修好。我们还在琢磨这次的问题，希望大家多给我们一点时间！</p>
+    <p class="translation" lang="en">@sebastienlorber internally we use React from HEAD, so we dogfood everything. that sometimes means we have to revert on main, and fix it forward when we find issues. hope y'all can be patient with us as we figure this one out!</p>
+    <p class="meta">16.08 · <time datetime="2024-10-29">2024-10-29</time> · 回复 · <a href="https://x.com/i/status/1851324694210793793">原帖</a></p>
+  </article>
+  <article class="post" id="post-1852018060900671968">
+    <p lang="zh-CN">你可能不知道，🦋 的生产环境里就用上了 React Compiler！据我所知，bsky 是 Meta 以外第一个在生产环境使用这个编译器的应用，五月的 React Conf 2024 刚结束没几天就用上了。谢谢 @mozzius 和 Dan 这么早就愿意尝鲜！</p>
+    <p class="translation" lang="en">you might not know but 🦋 runs React Compiler in prod! as far as i'm aware, bsky was the very first app outside of Meta to run the compiler in prod, a few days after React Conf 2024 (May). thanks to @mozzius and Dan for being early adopters!</p>
+    <p class="meta">16.09 · <time datetime="2024-10-31">2024-10-31</time> · 发帖 · <a href="https://x.com/i/status/1852018060900671968">原帖</a></p>
+  </article>
+  <article class="post" id="post-1852018488203686092">
+    <p lang="zh-CN">@mozzius 哦对了，因为 🦋 是用 Expo 做的，所以所有平台都启用了编译器 👀</p>
+    <p class="translation" lang="en">@mozzius oh, and because 🦋 is an Expo app, the compiler's enabled on all platforms 👀</p>
+    <p class="meta">16.10 · <time datetime="2024-10-31">2024-10-31</time> · 回复 · <a href="https://x.com/i/status/1852018488203686092">原帖</a></p>
+  </article>
+  <article class="post" id="post-1879987754890850433">
+    <p lang="zh-CN">@Meligy @reactjs @rustlang @swc_rs @nextjs @babeljs 我们还在开发一个起包装作用的 SWC 插件，好让 SWC 得到一等支持。不过，目前我们不打算用另一种语言重写编译器：
+
+https://t.co/3B9IQsNWCW</p>
+    <p class="translation" lang="en">@Meligy @reactjs @rustlang @swc_rs @nextjs @babeljs we are still working on adding first class support for swc through a wrapper swc plugin. however, at the moment we will not be porting the compiler to another language:
+
+https://t.co/3B9IQsNWCW</p>
+    <p class="meta">16.11 · <time datetime="2025-01-16">2025-01-16</time> · 回复 · <a href="https://x.com/i/status/1879987754890850433">原帖</a></p>
+  </article>
+  <article class="post" id="post-1914897205179121985">
+    <p lang="zh-CN">@evanyou @jantimon @reactjs @feedthejim 是，这个方案不算理想，但确实能让其余构建步骤继续用 SWC。我们近期会研究其他方案，也会重新考虑用另一种语言重写编译器。</p>
+    <p class="translation" lang="en">@evanyou @jantimon @reactjs @feedthejim yeah it's not ideal but it does help the rest of the build pipeline stay in swc. we will be looking at other solutions in the near future, including reconsidering the idea of porting the compiler to another language</p>
+    <p class="meta">16.12 · <time datetime="2025-04-23">2025-04-23</time> · 回复 · <a href="https://x.com/i/status/1914897205179121985">原帖</a></p>
+  </article>
+  <article class="post" id="post-1947339461752127976">
+    <p lang="zh-CN">现在文档里也有专门写给库作者的一节，介绍怎么用 React Compiler 把预先优化好的代码交付给用户。
+
+https://t.co/PpRKDz6MtG</p>
+    <p class="translation" lang="en">And we now also have a dedicated section for Library authors on how to use React Compiler to ship pre-optimized code to your users.
+
+https://t.co/PpRKDz6MtG</p>
+    <p class="meta">16.13 · <time datetime="2025-07-21">2025-07-21</time> · 回复 · <a href="https://x.com/i/status/1947339461752127976">原帖</a></p>
+  </article>
+  <article class="post" id="post-1947360122402943340">
+    <p lang="zh-CN">@DorShinar 手动做记忆化应该只用来优化性能。如果去掉记忆化，代码就不能正常工作，那这种写法就不安全，最好重写。你可以把代码示例发到 https://t.co/HYKZrdgVYC 上，我可以帮你具体解释。</p>
+    <p class="translation" lang="en">@DorShinar manual memo should be just a performance optimization. if your code doesn't work without memo, then it's unsafe and should ideally be rewritten. if you share a code example on https://t.co/HYKZrdgVYC i can help explain it</p>
+    <p class="meta">16.14 · <time datetime="2025-07-21">2025-07-21</time> · 回复 · <a href="https://x.com/i/status/1947360122402943340">原帖</a></p>
+  </article>
+  <article class="post" id="post-1947681090262688046">
+    <p lang="zh-CN">@ItamarGronich 如果你用 Next.js，它现在有个 SWC 插件可以运行编译器（编译器本身还是 Babel 插件，但不用让整个构建流程都退回到 Babel）。
+
+https://t.co/gAWf58ZBiK</p>
+    <p class="translation" lang="en">@ItamarGronich if you're using Next.js, it now has a swc plugin to run the compiler (still as a babel plugin, but it doesn't deopt your entire build into babel).
+
+https://t.co/gAWf58ZBiK</p>
+    <p class="meta">16.15 · <time datetime="2025-07-22">2025-07-22</time> · 回复 · <a href="https://x.com/i/status/1947681090262688046">原帖</a></p>
+  </article>
+  <article class="post" id="post-1982224712080978398">
+    <p lang="zh-CN">@sudokaii @meijer_s "use {no} forget" 是已经弃用的旧指令。</p>
+    <p class="translation" lang="en">@sudokaii @meijer_s "use {no} forget" is the old directive that is deprecated</p>
+    <p class="meta">16.16 · <time datetime="2025-10-25">2025-10-25</time> · 回复 · <a href="https://x.com/i/status/1982224712080978398">原帖</a></p>
+  </article>
+  <article class="post" id="post-1982279570012127484">
+    <p lang="zh-CN">只是我个人的看法：
+
+React 并不完美。
+
+但它是唯一一门学一次就能到处写、到处跑的语言：网页、手机、AR/VR 设备、电视、终端、桌面、WebGL、MCP 界面，甚至服务器。这就是它的超能力。
+
+我觉得，选一种非常稳定、始终保持向后兼容的技术，是个明智的选择。团队能灵活应变，在这么多平台上都能飞快推进。有了大语言模型，效率又能再上一层。既能跑得快，也能走得远。
+
+要说学 React 能极大提高生产力，让你投入的一份功夫发挥出好几份的作用，我觉得这话没什么争议。对，它有自己的问题。什么东西没有呢？选别的，也只是换一组问题。
+
+从我的角度看，十多年来，React 每年都还在进步。编译器现在有了稳定版，我个人真的很开心。它不光能帮你优化代码，还能通过静态检查工具教你怎么把代码写得更好。我也很期待看到我们继续解决其他问题。
+
+永远押注 React。</p>
+    <p class="translation" lang="en">just my opinion:
+
+react is not perfect. 
+
+but it’s the only language you can learn once and write and run anywhere: on the web, on mobile, on AR/VR devices, TVs, terminals, desktops, WebGL, MCP UIs, and even on the server. that’s a superpower. 
+
+i think it’s a wise bet to use highly stable + consistently backwards compatible tech that helps teams be nimble and move insanely quick across all these platforms. LLMs add another layer of productivity. you can go fast and far. 
+
+I don’t think it’s controversial to say that react is one of the most productive and high leverage tech you can learn. yes, it has its problems. what doesn’t? choosing something else just means trading a different set of problems
+
+but from my viewpoint i see how react continues to improve, year over year, for more than a decade. the compiler being stable now is something im personally really happy about. it doesn’t just optimize your code for you, it helps you learn how to write better code through the linter. im excited to see us continuing to make progress on the other problems too.
+
+always bet on react</p>
+    <p class="meta">16.17 · <time datetime="2025-10-26">2025-10-26</time> · 发帖 · <a href="https://x.com/i/status/1982279570012127484">原帖</a></p>
+  </article>
+  <article class="post" id="post-1982957227905274150">
+    <p lang="zh-CN">我们在这里聊过：https://t.co/kYOLtv7djx
+
+简单说，一是 JS 没有静态类型，而编译器目前不使用类型信息；二是编译器只在组件内部做局部优化，对其他组件或 Hook 一无所知。所以，虽说少见，编译器还是可能把某处优化错了。这时可以试着加上 "use no memo"，暂时跳过这个组件或 Hook 的编译。</p>
+    <p class="translation" lang="en">we talk about it here: https://t.co/kYOLtv7djx
+
+in summary, because 1. JS is untyped and the compiler doesn't currently use type information, and 2. the compiler only makes local optimizations in a component without any knowledge of other components/hooks, it is rare but possible for the compiler to optimize something incorrectly. in that case, you can try adding "use no memo" to temporarily opt-out that component/hook from being compiled.</p>
+    <p class="meta">16.18 · <time datetime="2025-10-27">2025-10-27</time> · 回复 · <a href="https://x.com/i/status/1982957227905274150">原帖</a></p>
+  </article>
+  <article class="post" id="post-1983555448705024268">
+    <p lang="zh-CN">@bradgarropy @mjackson @Cloudflare 我们有一页文档专门讲怎么排查这个问题：https://t.co/qYCo8DknHY
+
+不过，正如 @rickyfm 所说，从编译器 1.0.0 起，我们会*保留*已有的手动记忆化，就是为了避免这种情况。
+
+大家有什么需要我帮忙的，尽管说！</p>
+    <p class="translation" lang="en">@bradgarropy @mjackson @Cloudflare we have a page on troubleshooting this particular issue: https://t.co/qYCo8DknHY
+
+but as @rickyfm mentioned, since compiler 1.0.0 we now *preserve* existing manual memoization to avoid exactly this case. 
+
+happy to help with anything you all need!</p>
+    <p class="meta">16.19 · <time datetime="2025-10-29">2025-10-29</time> · 回复 · <a href="https://x.com/i/status/1983555448705024268">原帖</a></p>
+  </article>
+  <article class="post" id="post-1983557150254535130">
+    <p lang="zh-CN">再说细一点，编译器不会凭空制造死循环，但如果代码违反了 React 规则，而编译器又没法静态检测出来（毕竟是 JS），它就可能让问题变严重。
+
+比如，如果你的 useEffect 得靠一处手动记忆化才能正常工作，别人一不小心删了它，你的代码就很容易陷入死循环。
+
+编译器已经很稳定，可以放心用在生产环境。我们一直在 Facebook、Instagram 等 Meta 的超大规模应用中线上使用它，这类死循环引发的严重事故极为罕见。</p>
+    <p class="translation" lang="en">just to add some nuance, the compiler doesn’t create new infinite loops but can exacerbate rules of react violations it can’t statically detect (because JS). 
+
+for example, if your useEffect depends on some load-bearing manual memo, you can easily infinite loop yourself if someone accidentally removes that memo. 
+
+the compiler is very stable and safe to use in production. we have been running the compiler in production on massive Meta apps like FB, IG, etc and the number of these infinite loop SEVs have been exceedingly rare.</p>
+    <p class="meta">16.20 · <time datetime="2025-10-29">2025-10-29</time> · 回复 · <a href="https://x.com/i/status/1983557150254535130">原帖</a></p>
+  </article>
+  <article class="post" id="post-1983683861981897020">
+    <p lang="zh-CN">@McKamyk 可以的！即使你还没用上编译器，也可以单独使用 eslint-plugin-react-hooks。
+
+https://t.co/QAs5l1UsT6</p>
+    <p class="translation" lang="en">@McKamyk it can be! you can use eslint-plugin-react-hooks standalone even if you haven't adopted the compiler yet.
+
+https://t.co/QAs5l1UsT6</p>
+    <p class="meta">16.21 · <time datetime="2025-10-29">2025-10-29</time> · 回复 · <a href="https://x.com/i/status/1983683861981897020">原帖</a></p>
+  </article>
+  <article class="post" id="post-1983684415613264122">
+    <p lang="zh-CN">@kurets_daredev @react 也可以看看 @sanity_io 在 React Conf 的演讲，他们分享了使用编译器的经验：https://t.co/VH5iDGNJqE</p>
+    <p class="translation" lang="en">@kurets_daredev @react check out @sanity_io's experience with using the compiler too in their ReactConf talk: https://t.co/VH5iDGNJqE</p>
+    <p class="meta">16.22 · <time datetime="2025-10-29">2025-10-29</time> · 回复 · <a href="https://x.com/i/status/1983684415613264122">原帖</a></p>
+  </article>
+  <article class="post" id="post-1983685115575464299">
+    <p lang="zh-CN">@naiguelsl @sebastienlorber 关于这个，我写了些文档：https://t.co/7If5ep5xOU</p>
+    <p class="translation" lang="en">@naiguelsl @sebastienlorber i wrote some docs about this: https://t.co/7If5ep5xOU</p>
+    <p class="meta">16.23 · <time datetime="2025-10-29">2025-10-29</time> · 回复 · <a href="https://x.com/i/status/1983685115575464299">原帖</a></p>
+  </article>
+  <article class="post" id="post-1983700200456908893">
+    <p lang="zh-CN">对，原有的 useMemo 和 useCallback 通常都可以删掉，不过我们确实见过极少数代码指望记忆化来保证“正确性”。比如，有个值必须经过记忆化，useEffect 才不会触发得太频繁。遇到这种情况，我们现在在文档里建议保留这些手动记忆化，让编译器知道这种行为需要保留。</p>
+    <p class="translation" lang="en">yeah pre-existing useMemo/useCallbacks can usually be removed, but we have seen some rare cases where people rely on memoization for "correctness". eg a useEffect might depend on something being memo'd so it doesn't overfire. in those cases we now recommend in our docs to just leave those memos as a hint to the compiler that it needs to preserve that</p>
+    <p class="meta">16.24 · <time datetime="2025-10-30">2025-10-30</time> · 回复 · <a href="https://x.com/i/status/1983700200456908893">原帖</a></p>
+  </article>
+  <footer>
+    <nav class="appendix-navigation" aria-label="主题翻页">
+      <a href="a-15.html" rel="prev">上一主题</a>
+      <a href="a-17.html" rel="next">下一主题</a>
+    </nav>
+  </footer>
+</main>
+</body>
+</html>

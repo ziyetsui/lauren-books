@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="714" viewBox="0 0 640 714" role="img" aria-labelledby="title desc">
+  <title id="title">智能体分工与例行任务用量 ／ Agent roles and routine usage</title>
+  <desc id="desc">上半图为 Cursor 的协调与可选本地执行，下半图为 Grok 定时任务的触发频率。Based on chapter 8, posts 8.01–8.03 and 8.05. Counts assume a continuous 24-hour schedule.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" markerWidth="11" markerHeight="11" refX="9" refY="5" markerUnits="userSpaceOnUse" orient="auto">
+      <path d="M0 0 10 5 0 10z" fill="#171717"/>
+    </marker>
+  </defs>
+  <style>
+    text { fill: #171717; font-family: 'Helvetica Neue', Arial, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', sans-serif; }
+    .zh { font-size: 30px; font-weight: 600; }
+    .en { font-size: 26px; }
+    .title-zh { font-size: 38px; font-weight: 700; }
+    .title-en { font-size: 28px; font-weight: 500; }
+    .mono { font-family: 'SFMono-Regular', Menlo, Consolas, monospace; font-size: 26px; }
+    .large { font-size: 42px; font-weight: 700; font-variant-numeric: tabular-nums; }
+    .reverse { fill: #fff; }
+  </style>
+  <rect width="640" height="714" fill="#fff"/>
+  <text x="24" y="45" class="title-zh" xml:lang="zh-Hans">智能体分工与例行任务用量</text>
+  <text x="24" y="78" class="title-en" xml:lang="en">Agent roles and routine usage</text>
+  <path d="M24 96H616" fill="none" stroke="#171717" stroke-width="1.5"/>
+  <text x="24" y="132" class="zh" xml:lang="zh-Hans">Cursor 项目</text>
+  <text x="24" y="161" class="en" xml:lang="en">Cursor Projects</text>
+  <rect x="24" y="180" width="592" height="78" fill="#f2f2f2" stroke="#171717" stroke-width="2"/>
+  <text x="320.0" y="213" class="zh" text-anchor="middle" xml:lang="zh-Hans">项目主智能体在云端协调</text>
+  <text x="320.0" y="242" class="en" text-anchor="middle" xml:lang="en">Cloud agent coordinates project work</text>
+  <path d="M320 258 L320 283" fill="none" stroke="#171717" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <rect x="24" y="284" width="592" height="78" fill="#fff" stroke="#171717" stroke-width="2"/>
+  <text x="320.0" y="317" class="zh" text-anchor="middle" xml:lang="zh-Hans">可选：在用户电脑上启动工作进程</text>
+  <text x="320.0" y="346" class="en" text-anchor="middle" xml:lang="en">Option: launch workers on the user’s machine</text>
+  <path d="M24 389H616" fill="none" stroke="#171717" stroke-width="1.5"/>
+  <text x="24" y="426" class="zh" xml:lang="zh-Hans">Grok 定时任务</text>
+  <text x="24" y="455" class="en" xml:lang="en">Grok scheduled routines</text>
+  <rect x="24" y="476" width="280" height="139" fill="#f2f2f2" stroke="#171717" stroke-width="2"/>
+  <text x="164" y="513" class="zh" text-anchor="middle" xml:lang="zh-Hans">每 15 分钟</text>
+  <text x="164" y="542" class="en" text-anchor="middle" xml:lang="en">Every 15 min</text>
+  <text x="164" y="593" class="large" text-anchor="middle">96</text>
+  <rect x="336" y="476" width="280" height="139" fill="#f2f2f2" stroke="#171717" stroke-width="2"/>
+  <text x="476" y="513" class="zh" text-anchor="middle" xml:lang="zh-Hans">每小时</text>
+  <text x="476" y="542" class="en" text-anchor="middle" xml:lang="en">Every hour</text>
+  <text x="476" y="593" class="large" text-anchor="middle">24</text>
+  <text x="24" y="652" class="zh" xml:lang="zh-Hans">每日运行次数。每次消耗 token。</text>
+  <text x="24" y="681" class="en" xml:lang="en">Runs per day. Every run consumes tokens.</text>
+</svg>

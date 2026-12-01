@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="788" viewBox="0 0 640 788" role="img" aria-labelledby="title desc">
+  <title id="title">旧缓存怎样挡住修复 ／ How stale HTML blocks a fix</title>
+  <desc id="desc">案例中旧的 service worker 缓存了入口 HTML。Based on chapter 6, posts 6.02–6.05. The hard-refresh path describes this incident.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" markerWidth="11" markerHeight="11" refX="9" refY="5" markerUnits="userSpaceOnUse" orient="auto">
+      <path d="M0 0 10 5 0 10z" fill="#171717"/>
+    </marker>
+  </defs>
+  <style>
+    text { fill: #171717; font-family: 'Helvetica Neue', Arial, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', sans-serif; }
+    .zh { font-size: 30px; font-weight: 600; }
+    .en { font-size: 26px; }
+    .title-zh { font-size: 38px; font-weight: 700; }
+    .title-en { font-size: 28px; font-weight: 500; }
+    .mono { font-family: 'SFMono-Regular', Menlo, Consolas, monospace; font-size: 26px; }
+    .large { font-size: 42px; font-weight: 700; font-variant-numeric: tabular-nums; }
+    .reverse { fill: #fff; }
+  </style>
+  <rect width="640" height="788" fill="#fff"/>
+  <text x="24" y="45" class="title-zh" xml:lang="zh-Hans">旧缓存怎样挡住修复</text>
+  <text x="24" y="78" class="title-en" xml:lang="en">How stale HTML blocks a fix</text>
+  <path d="M24 96H616" fill="none" stroke="#171717" stroke-width="1.5"/>
+  <rect x="24" y="116" width="592" height="78" fill="#fff" stroke="#171717" stroke-width="2"/>
+  <text x="320.0" y="149" class="zh" text-anchor="middle" xml:lang="zh-Hans">按锁文件安装，合并检查通过</text>
+  <text x="320.0" y="178" class="en" text-anchor="middle" xml:lang="en">Install from lockfile and pass merge checks</text>
+  <path d="M320 194 L320 221" fill="none" stroke="#171717" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <rect x="24" y="222" width="592" height="78" fill="#f2f2f2" stroke="#171717" stroke-width="2"/>
+  <text x="320.0" y="255" class="zh" text-anchor="middle" xml:lang="zh-Hans">服务器已部署修复</text>
+  <text x="320.0" y="284" class="en" text-anchor="middle" xml:lang="en">Fix deployed on server</text>
+  <path d="M24 331H616" fill="none" stroke="#171717" stroke-width="1.5"/>
+  <text x="164" y="370" class="zh" text-anchor="middle" xml:lang="zh-Hans">受控客户端</text>
+  <text x="164" y="399" class="en" text-anchor="middle" xml:lang="en">Controlled client</text>
+  <text x="476" y="370" class="zh" text-anchor="middle" xml:lang="zh-Hans">本次恢复方式</text>
+  <text x="476" y="399" class="en" text-anchor="middle" xml:lang="en">Incident recovery</text>
+  <rect x="24" y="419" width="280" height="113" fill="#fff" stroke="#171717" stroke-width="2"/>
+  <text x="164" y="453" class="zh" text-anchor="middle" xml:lang="zh-Hans">旧 SW 返回缓存</text>
+  <text x="164" y="482" class="en" text-anchor="middle" xml:lang="en">Old SW serves cached</text>
+  <text x="164" y="514" class="mono" text-anchor="middle">index.html</text>
+  <rect x="336" y="419" width="280" height="113" fill="#fff" stroke="#171717" stroke-width="2"/>
+  <text x="476" y="453" class="zh" text-anchor="middle" xml:lang="zh-Hans">强刷取回新版</text>
+  <text x="476" y="482" class="en" text-anchor="middle" xml:lang="en">Hard refresh fetches</text>
+  <text x="476" y="514" class="mono" text-anchor="middle">index.html</text>
+  <path d="M164 532 L164 556" fill="none" stroke="#171717" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <path d="M476 532 L476 556" fill="none" stroke="#171717" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <rect x="24" y="557" width="280" height="113" fill="#f2f2f2" stroke="#171717" stroke-width="2"/>
+  <text x="164" y="591" class="zh" text-anchor="middle" xml:lang="zh-Hans">旧 HTML 引用</text>
+  <text x="164" y="620" class="en" text-anchor="middle" xml:lang="en">Old HTML points to</text>
+  <text x="164" y="652" class="mono" text-anchor="middle">app.abc123.js</text>
+  <rect x="336" y="557" width="280" height="113" fill="#f2f2f2" stroke="#171717" stroke-width="2"/>
+  <text x="476" y="591" class="zh" text-anchor="middle" xml:lang="zh-Hans">新代码移除旧 SW</text>
+  <text x="476" y="620" class="en" text-anchor="middle" xml:lang="en">New code removes</text>
+  <text x="476" y="649" class="en" text-anchor="middle" xml:lang="en">the service worker</text>
+  <path d="M164 670 L164 689" fill="none" stroke="#171717" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <path d="M476 670 L476 689" fill="none" stroke="#171717" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <rect x="24" y="690" width="280" height="78" fill="#fff" stroke="#171717" stroke-width="2"/>
+  <text x="164.0" y="723" class="zh" text-anchor="middle" xml:lang="zh-Hans">修复加载不了</text>
+  <text x="164.0" y="752" class="en" text-anchor="middle" xml:lang="en">Fix stays blocked</text>
+  <rect x="336" y="690" width="280" height="78" fill="#171717" stroke="#171717" stroke-width="2"/>
+  <text x="476.0" y="723" class="zh reverse" text-anchor="middle" xml:lang="zh-Hans">修复得以加载</text>
+  <text x="476.0" y="752" class="en reverse" text-anchor="middle" xml:lang="en">Fix can load</text>
+</svg>

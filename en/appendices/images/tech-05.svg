@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="763" viewBox="0 0 640 763" role="img" aria-labelledby="title desc">
+  <title id="title">HTML 首屏与后续 RSC 更新 ／ Initial HTML and later RSC updates</title>
+  <desc id="desc">首次加载可以使用 SSR 和客户端组件水合，后续请求可以取得新的服务端组件数据。Based on chapter 5, posts 5.01 and 5.04. Flow shown for an app using both SSR and RSC.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" markerWidth="11" markerHeight="11" refX="9" refY="5" markerUnits="userSpaceOnUse" orient="auto">
+      <path d="M0 0 10 5 0 10z" fill="#171717"/>
+    </marker>
+  </defs>
+  <style>
+    text { fill: #171717; font-family: 'Helvetica Neue', Arial, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', sans-serif; }
+    .zh { font-size: 30px; font-weight: 600; }
+    .en { font-size: 26px; }
+    .title-zh { font-size: 38px; font-weight: 700; }
+    .title-en { font-size: 28px; font-weight: 500; }
+    .mono { font-family: 'SFMono-Regular', Menlo, Consolas, monospace; font-size: 26px; }
+    .large { font-size: 42px; font-weight: 700; font-variant-numeric: tabular-nums; }
+    .reverse { fill: #fff; }
+  </style>
+  <rect width="640" height="763" fill="#fff"/>
+  <text x="24" y="45" class="title-zh" xml:lang="zh-Hans">HTML 首屏与后续 RSC 更新</text>
+  <text x="24" y="78" class="title-en" xml:lang="en">Initial HTML and later RSC updates</text>
+  <path d="M24 96H616" fill="none" stroke="#171717" stroke-width="1.5"/>
+  <text x="24" y="133" class="zh" xml:lang="zh-Hans">首次加载</text>
+  <text x="24" y="162" class="en" xml:lang="en">Initial load</text>
+  <rect x="24" y="181" width="266" height="78" fill="#fff" stroke="#171717" stroke-width="2"/>
+  <text x="157.0" y="214" class="zh" text-anchor="middle" xml:lang="zh-Hans">SSR 生成 HTML</text>
+  <text x="157.0" y="243" class="en" text-anchor="middle" xml:lang="en">SSR renders HTML</text>
+  <path d="M290 220 L349 220" fill="none" stroke="#171717" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <rect x="350" y="181" width="266" height="78" fill="#f2f2f2" stroke="#171717" stroke-width="2"/>
+  <text x="483.0" y="214" class="zh" text-anchor="middle" xml:lang="zh-Hans">浏览器显示首屏</text>
+  <text x="483.0" y="243" class="en" text-anchor="middle" xml:lang="en">Browser paints page</text>
+  <path d="M483 259 L483 280" fill="none" stroke="#171717" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <rect x="350" y="281" width="266" height="78" fill="#fff" stroke="#171717" stroke-width="2"/>
+  <text x="483.0" y="314" class="zh" text-anchor="middle" xml:lang="zh-Hans">水合客户端组件</text>
+  <text x="483.0" y="343" class="en" text-anchor="middle" xml:lang="en">Hydrate client UI</text>
+  <path d="M24 383H616" fill="none" stroke="#171717" stroke-width="1.5"/>
+  <text x="24" y="420" class="zh" xml:lang="zh-Hans">后续更新</text>
+  <text x="24" y="449" class="en" xml:lang="en">Later update</text>
+  <rect x="24" y="470" width="592" height="78" fill="#fff" stroke="#171717" stroke-width="2"/>
+  <text x="320.0" y="503" class="zh" text-anchor="middle" xml:lang="zh-Hans">浏览器请求新的 RSC 数据</text>
+  <text x="320.0" y="532" class="en" text-anchor="middle" xml:lang="en">Browser requests fresh RSC data</text>
+  <path d="M320 548 L320 569" fill="none" stroke="#171717" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <rect x="24" y="570" width="592" height="78" fill="#f2f2f2" stroke="#171717" stroke-width="2"/>
+  <text x="320.0" y="603" class="zh" text-anchor="middle" xml:lang="zh-Hans">服务器运行 RSC，返回结构化数据</text>
+  <text x="320.0" y="632" class="en" text-anchor="middle" xml:lang="en">Server runs RSCs and sends structured data</text>
+  <path d="M320 648 L320 667" fill="none" stroke="#171717" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <rect x="24" y="668" width="592" height="76" fill="#171717" stroke="#171717" stroke-width="2"/>
+  <text x="320" y="701" class="zh reverse" text-anchor="middle" xml:lang="zh-Hans">浏览器将结果合并进组件树</text>
+  <text x="320" y="730" class="en reverse" text-anchor="middle" xml:lang="en">Browser merges the result into the tree</text>
+</svg>

@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>How can a notification system verify concurrent behavior? · Appendix B</title>
+    <link rel="stylesheet" href="appendices.css">
+  </head>
+  <body>
+    <main>
+      <header>
+        <nav aria-label="Appendix navigation">
+          <a href="../index.html#book-appendices">Back to further reading</a>
+          <a href="a.html">Appendix A · Selected Posts</a>
+          <a href="b.html">Appendix B contents</a>
+          <a href="../../zh/appendices/b-07.html" lang="zh-CN" hreflang="zh-CN">中文</a>
+        </nav>
+        <p class="eyebrow">Appendix B · Illustrated Technical Notes</p>
+        <h1>How can a notification system verify concurrent behavior?</h1>
+        <p lang="zh-CN" class="translation">7. 通知系统怎样验证并发行为？</p>
+        <p lang="en">Should a phone buzz while its owner is active on desktop? That example gives the state machine a subject and the specification a property to express. Lauren also identifies the limit of verification. Its guarantees depend on the specification and assumptions, so an omitted requirement remains unchecked.</p>
+        <p lang="zh-CN" class="translation">用户正在桌面端操作，手机还该不该响？这个例子让状态机有了具体对象，也解释了为什么要写清必须成立的性质。Lauren 同时提醒，验证结论依赖规约和假设；漏写一条用户需求，也就少验证了一件事。</p>
+      </header>
+      <figure>
+        <img src="images/tech-07.svg" alt="In the notification model, a delayed desktop activity signal lets the dispatcher queue a phone push using stale state. The running-app test recreates the delay and observes phone delivery.">
+        <figcaption><span lang="en">Editorial illustration</span> · <span lang="zh-CN">编者图解</span></figcaption>
+      </figure>
+      <article class="post" id="post-2119607908338168214">
+        <h2>7.01</h2>
+        <p lang="en">i use this for end to end flows that i want to verify work correctly. for example in grok bot, i used this pattern to fix bugs with our notifications system as it was spamming people on their phones even though they were on the desktop client. i find this especially helpful when the state machine spans the network or ipc/rpc layers (hence &quot;implicit&quot;)</p>
+        <p lang="zh-CN" class="translation">我会用这个方法验证我关心的端到端流程能不能正常工作。比如在 Grok Bot 里，用户明明正在用桌面客户端，手机却还在被通知轰炸，我就用这套方法修好了通知系统的问题。尤其当状态机跨越网络或 IPC/RPC 层时，我觉得它特别管用（所以才叫“隐式”状态机）。</p>
+        <p class="meta"><time datetime="2026-11-09">2026-11-09</time> UTC · Reply · <a href="https://x.com/i/status/2119607908338168214">Source post</a> · <a href="a-32.html#post-2119607908338168214">Read in Appendix A</a></p>
+      </article>
+      <article class="post" id="post-2115880102601101414">
+        <h2>7.02</h2>
+        <p lang="en">the /statechart skill in pstack v0.15.36 is now stable and ready for use! it&#x27;s best combined with /create-formal-verification-skill to abstractly model state machines and distributed systems to find bugs.<br><br>the skill contains a mini tlc compiler that parses, lowers to a small IR, and has a backend that outputs mmd syntax. if you want you can also ask your agent to create charts in whatever style you like, the skills tells it to use <a href="https://t.co/bbZicR5ePc">https://t.co/bbZicR5ePc</a> which is very themeable so you can make blueprints, hand drawn encyclopedia illustrations or whatever you like<br><br>here&#x27;s a chart of the /statechart skill and 2 real bugs i just found. try it out and let me know what you think!</p>
+        <p lang="zh-CN" class="translation">pstack v0.15.36 里的 /statechart 技能现在已经稳定，可以用了！最好搭配 /create-formal-verification-skill 一起用，给状态机和分布式系统建立抽象模型，从中找出 bug。<br><br>这个技能里有个迷你 TLC 编译器，会先解析输入，再转换成一个小型中间表示，最后由后端输出 mmd 语法。你也可以让智能体按你喜欢的风格画图。这项技能会让它使用 <a href="https://t.co/bbZicR5ePc">https://t.co/bbZicR5ePc</a>，主题很好定制，所以不管你想要蓝图、百科全书里的手绘插图，还是别的风格，都可以做。<br><br>下面这张图画的是 /statechart 技能本身，还有我刚发现的两个真实 bug。试试看，也跟我说说你的想法！</p>
+        <p class="meta"><time datetime="2026-10-29">2026-10-29</time> UTC · Post · <a href="https://x.com/i/status/2115880102601101414">Source post</a> · <a href="a-32.html#post-2115880102601101414">Read in Appendix A</a></p>
+      </article>
+      <article class="post" id="post-2119606119559782488">
+        <h2>7.03</h2>
+        <p lang="en">that will create a new skill for you, eg /verify-notifications. that skill will contain a formal spec of your notifications system, stating what properties must hold true, then it will do model checking against various possible states to confirm that it&#x27;s always true<br><br>/statechart helps you visualize this state machine from your user&#x27;s pov, so you can confirm that it&#x27;s actually the right flow</p>
+        <p lang="zh-CN" class="translation">这样就会为你创建一个新技能，比如 /verify-notifications。它里面会有一份通知系统的形式化规约，写明哪些性质必须成立，然后针对各种可能的状态做模型检验，确认这些性质始终成立。<br><br>/statechart 能从用户的视角把这个状态机画出来，让你确认流程确实是你想要的。</p>
+        <p class="meta"><time datetime="2026-11-09">2026-11-09</time> UTC · Reply · <a href="https://x.com/i/status/2119606119559782488">Source post</a> · <a href="a-32.html#post-2119606119559782488">Read in Appendix A</a></p>
+      </article>
+      <article class="post" id="post-2118416074601545968">
+        <h2>7.04</h2>
+        <p lang="en">while i&#x27;m quite bullish on formal methods, i think it&#x27;s worth tempering expectations and doing your own research on it (disclaimer: i am not an expert in it). it cannot guarantee your code is bug free, only that it matches the spec under certain assumptions, and the specs come from what people want, not math. as long as we build software for humans, nothing can prove that your spec is right, only you can judge.<br><br>i created the /statechart skill in pstack primarily because it helps make the state machines implicit in your code more obvious and legible to you, so you can shrink the review surface and review the work at a higher level: does it actually match your intent and goal? i used this skill a ton while building my game <a href="https://t.co/sa18sM28uD">https://t.co/sa18sM28uD</a>, below you can see the statechart for story mode where i was able to find many bugs with it. <br><br>in that sense, i think model checking (eg TLA+ with TLC) is quite useful for understanding and checking properties of your system e2e, and you don&#x27;t have to write tons of new verification code for it. the spec isn&#x27;t your actual code so there&#x27;s always a risk of drift, but so far i&#x27;ve had good experiences finding actual bugs with it. i tend to pair it with empirical verification (running the code) also to confirm it&#x27;s real <br><br>other types of formal verification like proving theorems (eg Lean, Dafny), bounded model checking (eg CBMC, Kani) etc have their own tradeoffs. proofs cover every possible input, but only for the properties specified, and it takes a lot more code/work. bounded model checking can run on your actual code, which avoids drift, but it only checks up to a certain number of steps, so it&#x27;s better at finding bugs than proving there aren&#x27;t any<br><br>so i think in the near-medium term you&#x27;ll still need to layer your codebase: constraints and guardrails (types, lint rules, api design, refactoring), empirical verification (tests, evals, real usage), and formal verification for the parts that really need it. none of these catch everything on their own, but layered  together, they catch a lot more and shrink what&#x27;s left for you to review<br><br>but also maybe in the limit, the bitter lesson will prevail and flawless code will just be printed out perfectly every time with no bugs. even in that scenario, /statechart still seems very helpful in confirming that the agent understood your intent correctly. give it a try if you haven&#x27;t already! <br><br><a href="https://t.co/9erGZLOzxO">https://t.co/9erGZLOzxO</a></p>
+        <p lang="zh-CN" class="translation">我虽然很看好形式化方法，但还是觉得值得把预期放平一些，自己做做功课（先说明，我不是这方面的专家）。它能保证的是，在特定假设下代码符合规约，却不能保证代码没有 bug。规约来自人的需求，而不是数学。只要软件是给人用的，就没有什么能证明你的规约本身是对的，这只能靠你判断。<br><br>我在 pstack 里做 /statechart，主要是因为它能把藏在代码里的状态机清楚地呈现出来，让你更容易读懂。这样，你要审的东西少了，也能站高一层来看：做出来的东西真的符合你的意图和目标吗？我开发自己的游戏 <a href="https://t.co/sa18sM28uD">https://t.co/sa18sM28uD</a> 时经常用它。下面就是故事模式的状态图，我靠它发现了好多 bug。<br><br>从这个角度说，我觉得模型检验（比如用 TLC 检验 TLA+ 规约）很适合理解和检查系统端到端的性质，还不用为此另写一大堆验证代码。规约毕竟和实际代码是两样东西，两者始终有偏离的可能，但到目前为止，我用它找真实 bug 的体验一直不错。我通常还会配合实证验证（把代码跑起来），确认问题确实存在。<br><br>其他形式化验证方法也各有取舍，比如定理证明（如 Lean、Dafny）、有界模型检验（如 CBMC、Kani）等等。证明能覆盖每一种可能的输入，但只对你明确指定的性质有效，而且要多写很多代码、多花很多工夫。有界模型检验可以直接针对实际代码运行，避免了规约和代码脱节，但它只检查有限步数，所以更擅长找出 bug，而非证明没有 bug。<br><br>所以我觉得在中短期内，你的代码库还是需要好几层保障：约束和防护措施（类型、lint 规则、API 设计、重构），实证验证（测试、评测、真实使用），再加上对那些真正有需要的部分做形式化验证。单靠哪一层都没法查出所有问题，但几层叠起来就能多发现很多，剩下需要你亲自审的也就少了。<br><br>不过也许到最后，“苦涩的教训”还是会应验：每次都能直接生成完美无缺、一个 bug 都没有的代码。即便真走到了那一步，/statechart 似乎仍然很适合用来确认智能体有没有正确理解你的意图。还没试过的话就试试看吧！<br><br><a href="https://t.co/9erGZLOzxO">https://t.co/9erGZLOzxO</a></p>
+        <p class="meta"><time datetime="2026-11-05">2026-11-05</time> UTC · Post · <a href="https://x.com/i/status/2118416074601545968">Source post</a> · <a href="a-32.html#post-2118416074601545968">Read in Appendix A</a></p>
+      </article>
+      <footer>
+        <nav aria-label="Chapter navigation">
+          <a href="b-06.html" rel="prev">Previous chapter · How does a fix reach users after a build passes?</a>
+          <a href="b-08.html" rel="next">Next chapter · How is work divided and metered across coding agents?</a>
+        </nav>
+      </footer>
+    </main>
+  </body>
+</html>

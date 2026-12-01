@@ -1,0 +1,228 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>26. How to interpret performance and output metrics without drawing the wrong conclusions | Appendix A</title>
+  <link rel="stylesheet" href="appendices.css">
+</head>
+<body>
+<main>
+  <header>
+    <p class="eyebrow">Appendix A</p>
+    <h1>26. How to interpret performance and output metrics without drawing the wrong conclusions</h1>
+    <h2 lang="zh-CN">26　怎样读性能和产出数字才不误判</h2>
+    <p class="meta">Lauren Tan · @poteto · 13 posts · Dates in UTC</p>
+    <nav class="appendix-navigation" aria-label="Appendix navigation">
+      <a href="../index.html#book-appendices">Book appendices</a>
+      <a href="a.html">Appendix A themes</a>
+      <a href="b.html">Appendix B</a>
+      <a href="../../zh/appendices/a-26.html" lang="zh-CN" hreflang="zh-CN">中文</a>
+    </nav>
+  </header>
+  <article class="post" id="post-944307169486282752">
+    <p lang="en">@dhh @_jasonmit @netflix We use Rails (and Ember) to make the process of creating original series/films 10x more efficient. Thanks for all the work you do on Rails! 🚂</p>
+    <p class="translation" lang="zh-CN">@dhh @_jasonmit @netflix 我们用 Rails（还有 Ember）把制作原创剧集和电影的流程效率提升到了原来的十倍。谢谢你为 Rails 做的一切！ 🚂</p>
+    <p class="meta">26.01 · <time datetime="2017-12-22">2017-12-22</time> · Reply · <a href="https://x.com/i/status/944307169486282752">Original on X</a></p>
+  </article>
+  <article class="post" id="post-1341131915009638404">
+    <p lang="en">As an example, consider the case of deeply wrapped components that ultimately render to a single &lt;div&gt;. Server Components could help remove that abstraction tax.</p>
+    <p class="translation" lang="zh-CN">举个例子，想想那些套了很多层、最终却只渲染出一个 &lt;div&gt; 的组件。服务端组件可以帮我们省掉这层层抽象带来的开销。</p>
+    <p class="meta">26.02 · <time datetime="2020-12-21">2020-12-21</time> · Reply · <a href="https://x.com/i/status/1341131915009638404">Original on X</a></p>
+  </article>
+  <article class="post" id="post-1364679166487109638">
+    <p lang="en">@thoughtbot Nice writeup! Minor note: "React core team expects bundle size reduction of up to 30% [...]" 
+
+The actual reduction % is dependent on the ratio of Server to Client components you have in your app, so there's no standard %. This is actually now closer to ~40% in our app.</p>
+    <p class="translation" lang="zh-CN">@thoughtbot 写得真好！提个小细节：“React 核心团队预计，打包体积最多可缩小 30% […]”
+
+实际缩小的比例取决于应用里服务端组件和客户端组件的占比，没有统一的百分比。我们自己的应用现在其实更接近 40%。</p>
+    <p class="meta">26.03 · <time datetime="2021-02-24">2021-02-24</time> · Reply · <a href="https://x.com/i/status/1364679166487109638">Original on X</a></p>
+  </article>
+  <article class="post" id="post-1978799851254030815">
+    <p lang="en">@_developit have you actually watched the talk? it was meant to be an experiment with a particular data model but with different update algorithms: https://t.co/AAgElbJ1Jb</p>
+    <p class="translation" lang="zh-CN">@_developit 你真的看过那场演讲吗？本意是在一个特定的数据模型上试验不同的更新算法：https://t.co/AAgElbJ1Jb</p>
+    <p class="meta">26.04 · <time datetime="2025-10-16">2025-10-16</time> · Reply · <a href="https://x.com/i/status/1978799851254030815">Original on X</a></p>
+  </article>
+  <article class="post" id="post-1983680752266178679">
+    <p lang="en">yes, bundle sizes do increase (what we've shared publicly before was about ~10% increase in JS APK size on a RN app using React Compiler). however, we often see initial loads improve because startup often takes multiple renders to fully settle. those additional renders benefit from memoization. so the net result tends to be a performance improvement even for startup.</p>
+    <p class="translation" lang="zh-CN">对，打包体积确实会变大（我们之前公开过的数据是，一个使用 React Compiler 的 RN 应用，APK 中的 JS 体积增加了约 10%）。不过我们经常看到，首次加载反而变快了，因为启动时通常要经过多轮渲染才能完全稳定下来，而后面这几轮渲染能受益于记忆化。所以综合来看，就连启动性能也往往会提升。</p>
+    <p class="meta">26.05 · <time datetime="2025-10-29">2025-10-29</time> · Reply · <a href="https://x.com/i/status/1983680752266178679">Original on X</a></p>
+  </article>
+  <article class="post" id="post-2096786161981366338">
+    <p lang="en">the Grok @Bot desktop app just got a whole lot faster! there's still more to improve, but we shipped many perf improvements over the past week:
+
+• cold start to usable shell: -247ms (18% faster).
+• cold start LCP: -425ms (23% faster).
+• cold start FCP: -234ms (16% faster). 
+• total blocking time to the shell: -101 ms (34% faster).
+• warm restart to shell: -194 ms (18% faster).
+• marketplace bots tab first open: -18ms (41% faster).
+
+other stats that are unchanged:
+• INP p98: 48 ms to 56 ms. 
+• composer keystroke to next frame: 8.4 to 8.5 ms.
+• chat switching: 64 to 77 ms short chat first visit, 66 to 68 ms long chat, revisits equal.
+• long chat scroll: zero long tasks.
+
+enjoy the long weekend building with Grok @Bot!</p>
+    <p class="translation" lang="zh-CN">Grok @Bot 桌面应用一下子快了不少！还有提升空间，不过过去一周我们已经上线了好多项性能改进：
+
+• 冷启动到应用主界面可用：缩短 247 毫秒（快了 18%）。
+• 冷启动 LCP：缩短 425 毫秒（快了 23%）。
+• 冷启动 FCP：缩短 234 毫秒（快了 16%）。
+• 冷启动到主界面出现的总阻塞时间：缩短 101 毫秒（快了 34%）。
+• 热重启到主界面出现：缩短 194 毫秒（快了 18%）。
+• 首次打开市场里的机器人标签页：缩短 18 毫秒（快了 41%）。
+
+其他基本没变的指标：
+• INP 的第 98 百分位：48 到 56 毫秒。
+• 输入框按键到下一帧：8.4 到 8.5 毫秒。
+• 切换聊天：首次打开短对话为 64 到 77 毫秒，长对话为 66 到 68 毫秒，再次打开时耗时相同。
+• 滚动长对话：零长任务。
+
+长周末愉快，祝大家用 Grok @Bot 做东西玩得开心！</p>
+    <p class="meta">26.06 · <time datetime="2026-09-07">2026-09-07</time> · Post · <a href="https://x.com/i/status/2096786161981366338">Original on X</a></p>
+  </article>
+  <article class="post" id="post-2102050467505430555">
+    <p lang="en">here's how i shipped 2,500 PRs last month to production
+
+this was originally supposed to be for Cursor Compile in London. i couldn't make it since i was livestreaming for Grok @Bot Galaxy so i'm making it available for free here on X! watch it on 2x speed, i talk slowly https://t.co/NgrGz7tmPM</p>
+    <p class="translation" lang="zh-CN">上个月我把 2,500 个 PR 上线到了生产环境，这是我的做法。
+
+这本来是给伦敦的 Cursor Compile 准备的演讲。我当时在给 Grok @Bot Galaxy 做直播，没能到场，所以现在干脆在 X 上免费分享！建议开两倍速，我说话慢。 https://t.co/NgrGz7tmPM</p>
+    <p class="meta">26.07 · <time datetime="2026-09-21">2026-09-21</time> · Post · <a href="https://x.com/i/status/2102050467505430555">Original on X</a></p>
+  </article>
+  <article class="post" id="post-2102504221648339170">
+    <p lang="en">the Grok @Bot desktop app just got even faster! we shipped 53 perf fixes over the past few days:  
+
+• reconnecting after a flaky connection: 60s → 0.7s 
+• waking your laptop: 23s → 1s 
+• switching back to a bot's Computer view: 868ms → 27ms
+• opening a chat with a long code block: 954ms → 228ms
+• the Media tab no longer re-downloads every time: 137MB → 0.7MB
+
+plus smoother sidebar animations, no more jumpy screenshot-heavy chats, and much lower memory usage while idle.
+
+still more to improve!</p>
+    <p class="translation" lang="zh-CN">Grok @Bot 桌面应用又变快了！过去几天我们上线了 53 项性能修复：
+
+• 网络不稳定后重新连接：60 秒 → 0.7 秒
+• 唤醒笔记本电脑：23 秒 → 1 秒
+• 切回机器人的 Computer 视图：868 毫秒 → 27 毫秒
+• 打开含有长代码块的对话：954 毫秒 → 228 毫秒
+• Media 标签页不再每次都重新下载：137 MB → 0.7 MB
+
+此外，侧边栏动画更流畅了，截图多的对话也不再乱跳，空闲时的内存占用低了很多。
+
+还能继续改进！</p>
+    <p class="meta">26.08 · <time datetime="2026-09-22">2026-09-22</time> · Post · <a href="https://x.com/i/status/2102504221648339170">Original on X</a></p>
+  </article>
+  <article class="post" id="post-2107923381001781362">
+    <p lang="en">@Phyo_KoKo oh yeah good point, could maybe be measured with 
+
+- % of agent written code that gets merged
+- revert / rework rate
+- # of human messages per accepted PR (less is better)</p>
+    <p class="translation" lang="zh-CN">@Phyo_KoKo 噢对，说得好，也许可以用这些指标衡量：
+
+- 智能体写的代码最终被合并的比例
+- 回退率／返工率
+- 每个获准合并的 PR 需要人发多少条消息（越少越好）</p>
+    <p class="meta">26.09 · <time datetime="2026-10-07">2026-10-07</time> · Reply · <a href="https://x.com/i/status/2107923381001781362">Original on X</a></p>
+  </article>
+  <article class="post" id="post-2108290818746528017">
+    <p lang="en">volume does matter
+look, i get it. if you were an engineer before agents came along, you're rightfully skeptical about lines of code and number of PRs being used as a metric for any kind of productivity. and i agree! or at least, i used to. for ease of explanation i will talk about this from the perspective as being an engineer on a large team of at least 50. 
+
+volume didn't matter before because we focused on impact. you could have high impact even with a few PRs: for example you could make a one line config change and save the company millions of dollars.  
+
+but before agents, the times where i saw volume come into the conversation were for the outliers. on the negative end you might have someone who is struggling to perform, on the other end you might have someone who was a "coding machine" archetype. a coding machine was someone who could just lock themselves in a room and emerge with a stack of PRs that solve a huge number of problems. so volume did matter, but only at the tail ends of the distribution, and combined with impact.
+
+if you've ever worked at a large tech company before, you'll get what i mean. the thing about agents is that big tech co problems are now small-medium co problems as well. 
+
+how do agents change this calculus? well, everyone now has the ability to become a coding machine. you have incredibly capable frontier models that can write code better than any of us, at a rate much faster than we can. in this world, if you're still producing the same number of PRs as before, why wouldn't you pause to wonder why you're not being more productive? alien intelligence is here, and yet you can't outship a human coding machine?
+
+this brings me back to why i keep talking about trust (https://t.co/7fzYZV8LGH). if you haven't put in the work to trust your agent's output, it is very difficult to scale up your productivity. 
+
+and yes, this approach does require more tokens, but i think about this in terms of cost per intelligence. before agents, this cost was very high - you needed to hire many software engineers with high 6 figure salaries to do the work. tokens are still expensive today, but are likely to get cheaper over time (https://t.co/gTBZx7pl14) factoring in the cost of intelligence. what looks exorbitant today will likely be affordable in 6 moths to a year. a single engineer with agents can do the work of tens if not hundreds of engineers, at a fraction of the cost.
+
+the reality that i don't think has hit yet is that job of the software engineer has truly changed. our job is not merely to produce software any longer (well tbh it was never only about the code, but bear with me for the sake of the explanation), but the machine that writes the software. this idea of a software factory, or a Michelin kitchen as i like to call it, is still a topic of research. and it's the type of stuff i like to share, not to flex, but to show you what's possible when you put a lot of rigor into using agents at scale</p>
+    <p class="translation" lang="zh-CN">产出量确实重要
+听我说，我懂。如果你在智能体出现以前就已经是工程师，那你对拿代码行数和 PR 数量来衡量生产力心存怀疑，完全有道理。我也同意！或者说，至少以前同意。为了方便解释，下面我会从一个至少有 50 人的大团队里的工程师视角来谈。
+
+以前我们不看数量，因为我们关注的是实际影响。哪怕只有几个 PR，也可能产生很大影响：比如只改一行配置，就能给公司省下几百万美元。
+
+不过在智能体出现以前，我也见过大家讨论产出量，只是通常谈的是两个极端。一头可能是个工作表现一直上不去的人，另一头则是大家眼中那种“写码机器”。这种人把自己关在屋里，再出来时就能拿出一摞 PR，解决一大堆问题。所以量也确实重要，只是那时只有到了分布的两端才会被看见，而且还要结合实际影响来看。
+
+在大型科技公司工作过的人应该懂我的意思。有了智能体，以前大科技公司才会遇到的问题，如今中小公司也遇得到了。
+
+智能体怎么改变了这笔账？现在人人都有可能成为写码机器。我们有了能力惊人的前沿模型，写代码比我们任何一个人都好，速度也快得多。在这样的世界里，如果你提交的 PR 还是跟以前一样多，难道不值得停下来问问自己，为什么生产力没提高吗？异类智能都已经来了，你交付的东西居然还没一台人肉写码机器多？
+
+这也正是我为什么一直在讲信任（https://t.co/7fzYZV8LGH）。如果你没下功夫让自己能信任智能体的产出，就很难把生产力大幅提上去。
+
+对，这种做法确实会消耗更多 token，但我看的是获取单位智能的成本。以前没有智能体的时候，这个成本非常高：你得雇一大批年薪高达数十万美元的软件工程师来做这些事。今天 token 依然贵，但把能换来多少智能算进去，成本很可能会随时间下降（https://t.co/gTBZx7pl14）。今天看起来贵得离谱的东西，半年到一年后很可能就负担得起了。一个工程师配上智能体，能做几十个、甚至几百个工程师的工作，成本却只是零头。
+
+我觉得大家还没真正意识到，软件工程师的工作已经变了。我们的工作不再只是生产软件（好吧，说实话，以前也不只是写代码，为了方便说明，先容我这么说），还要造出那台写软件的机器。“软件工厂”，或者像我喜欢叫的那样，“米其林厨房”，这个想法仍是一个研究课题。我就喜欢分享这些东西。不是为了炫耀，而是想给你看看，当你足够严谨地大规模使用智能体时，究竟能做到什么。</p>
+    <p class="meta">26.10 · <time datetime="2026-10-08">2026-10-08</time> · Quote post · <a href="https://x.com/i/status/2108290818746528017">Original on X</a></p>
+  </article>
+  <article class="post" id="post-2115133011352240581">
+    <p lang="en">the Grok Bot team ships quality at an incredible pace! we've invested in making our code friendly for agents, by making the easy thing the right thing. 
+
+engineers, designers, and PMs all contribute multiple hundreds of PRs a day: fixing bugs, polishing the user experience, and making our apps faster and more reliable. it isn't perfect of course and we do make mistakes, but we aim to learn from each occurrence and improve our workflows so our bots don't make the same mistake twice.
+
+i personally think that Grok Bot is the best example today in the industry of where all those tokens are going: quality and velocity, without compromise. something i think people forget in the discussion around token usage is that software development is an iceberg - new features are only a small fraction of the work in maintaining high quality software. 
+
+and we will keep accelerating and improving!</p>
+    <p class="translation" lang="zh-CN">Grok Bot 团队交付高质量成果的速度快得惊人！为了让智能体更容易上手我们的代码，我们下了不少功夫，尽量让最省事的做法恰好就是正确的做法。
+
+工程师、设计师和产品经理都参与贡献，大家每天提交好几百个 PR：修 bug、打磨用户体验，让应用更快、更可靠。当然，事情没那么完美，我们也会犯错，但每次都力求吸取教训，改进工作流程，让我们的机器人别再犯同样的错。
+
+我个人觉得，要看那么多 token 到底花在了哪里，Grok Bot 是当今业内最好的例子：质量和速度，两样都没牺牲。我觉得大家讨论 token 用量的时候，经常忘了软件开发就像冰山。要长期维持软件的高质量，做新功能只占其中很小一部分。
+
+我们还会继续提速，继续改进！</p>
+    <p class="meta">26.11 · <time datetime="2026-10-27">2026-10-27</time> · Quote post · <a href="https://x.com/i/status/2115133011352240581">Original on X</a></p>
+  </article>
+  <article class="post" id="post-2118017093677494706">
+    <p lang="en">some fun slides from my upcoming talk @aiDotEngineer 
+
+very excited to share how we ship crazy amounts of code (30x'd) without reading it, yet perf is as good if not better then when we launched
+
+there's a lot more to improve of course, and the ceiling is far from being reached, but given the relentless shipping speed and our high bar for polish, i think that our agent friendly architecture bets are paying off at taming the slop
+
+fun fact: ~230 people landed at least 1 PR to grok bot in october!</p>
+    <p class="translation" lang="zh-CN">分享几张有意思的幻灯片，出自我即将在 @aiDotEngineer 做的演讲。
+
+很期待跟大家聊聊，我们怎么在不读代码的情况下把代码交付量提到原来的 30 倍，而性能跟刚上线时相比只好不差。
+
+当然，还有很多地方能改，离天花板也远着呢。但考虑到我们持续不断的交付速度，还有我们对细节打磨的高要求，我觉得，押注对智能体友好的架构已经见效了，至少能管住那些粗制滥造的产出。
+
+一个有意思的数字：10 月有大约 230 人在 Grok Bot 上至少合入了一个 PR！</p>
+    <p class="meta">26.12 · <time datetime="2026-11-04">2026-11-04</time> · Quote post · <a href="https://x.com/i/status/2118017093677494706">Original on X</a></p>
+  </article>
+  <article class="post" id="post-2118904450106654888">
+    <p lang="en">that’s moving the goalposts 🤣
+
+the grok bot team (not just me) merged 11k PRs last month, and we release a new stable version of the client at least once a day. performance is better than it was when we launched, and our code quality is excellent. while we do make use of some automations (eg grok bots in slack that do scheduled or triggered tasks), it’s not a dark factory with no humans involved, or a centralized one where the process is very structured. 
+
+the term software factory is vaguely defined imo and is generally pitched as some kind of new thing you have to buy. not saying you do this, but that’s the impression i get of the factory space. i want to demystify what a factory is, and also help teams save money on tokens. 
+
+in my inverse pyramid i show that you can improve your agent setup dramatically by pushing stuff up into determinism - much more affordable and reproducible than spinning up agent swarms for everything. investing in fuzzing, property based testing, formal and runtime verification, refactoring, using stricter languages, etc saves you tokens in the long run. software engineers have always automated their work, agents help automate a little bit more, but fundamentally these are tools we’ve had but never had the time to explore and deploy, until now!</p>
+    <p class="translation" lang="zh-CN">你这都把评判标准给改了啊 🤣
+
+Grok Bot 团队（不只是我）上个月合并了 1.1 万个 PR，客户端每天至少发一个新的稳定版。性能比刚上线时更好，代码质量也很高。我们确实做了一些自动化（比如让 Slack 里的 Grok 机器人按计划或在特定条件触发时执行任务），但这里既不是没人参与的“黑灯工厂”，也不是流程高度规范、由中央统一调度的工厂。
+
+在我看来，“软件工厂”这个词定义挺模糊的，而且大家推介它的时候，总说得像是什么你非买不可的新东西。我不是说你也这么做，只是这个领域给我的印象如此。我想讲清楚工厂究竟是什么，也想帮团队省点 token 钱。
+
+在我的倒金字塔图里，我展示了怎样把一些工作往上移，交给结果可确定的程序来做，从而大幅改进智能体的配置。比起事事都拉起一群智能体，这样便宜得多，结果也更容易复现。投入精力做模糊测试、基于性质的测试、形式化验证和运行时验证，重构代码，选用约束更严格的语言，等等，长远来看都能帮你省 token。软件工程师一直都在把自己的工作自动化，智能体只是在这个基础上又帮我们多自动化了一点。说到底，这些工具我们早就有了，只是直到现在，才终于有时间去探索和部署它们！</p>
+    <p class="meta">26.13 · <time datetime="2026-11-07">2026-11-07</time> · Reply · <a href="https://x.com/i/status/2118904450106654888">Original on X</a></p>
+  </article>
+  <footer>
+    <nav class="appendix-navigation" aria-label="Theme navigation">
+      <a href="a-25.html" rel="prev">Previous theme</a>
+      <a href="a-27.html" rel="next">Next theme</a>
+    </nav>
+  </footer>
+</main>
+</body>
+</html>

@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Where React Server Components run · Appendix B</title>
+    <link rel="stylesheet" href="appendices.css">
+  </head>
+  <body>
+    <main>
+      <header>
+        <nav aria-label="Appendix navigation">
+          <a href="../index.html#book-appendices">Back to further reading</a>
+          <a href="a.html">Appendix A · Selected Posts</a>
+          <a href="b.html">Appendix B contents</a>
+          <a href="../../zh/appendices/b-05.html" lang="zh-CN" hreflang="zh-CN">中文</a>
+        </nav>
+        <p class="eyebrow">Appendix B · Illustrated Technical Notes</p>
+        <h1>Where React Server Components run</h1>
+        <p lang="zh-CN" class="translation">5. React 服务端组件的执行边界</p>
+        <p lang="en">What can an app request from the server after its initial load? Lauren uses post-hydration behavior to distinguish SSR from Server Components, then suggests migrating an existing tree from its leaves. The final posts examine the data sent over the wire and where GraphQL fits.</p>
+        <p lang="zh-CN" class="translation">首次加载后，还能向服务端请求什么？Lauren 从水合后的行为解释 SSR 和服务端组件的区别，又给已有应用提出从叶子组件逐步迁移的做法。最后两条把讨论落到线上传输的数据和 GraphQL 的位置。</p>
+      </header>
+      <figure>
+        <img src="images/tech-05.svg" alt="SSR renders the initial HTML and the browser hydrates the client components. A later RSC request returns structured data the browser merges into the tree.">
+        <figcaption><span lang="en">Editorial illustration</span> · <span lang="zh-CN">编者图解</span></figcaption>
+      </figure>
+      <article class="post" id="post-1341141200808624128">
+        <h2>5.01</h2>
+        <p lang="en">After hydration, SSR can&#x27;t be used again - it&#x27;s typically only used for initial loads. We can refetch React Server Components as many times as we like.<br><br>React Server Components are diff but complementary to SSR. Because we render into an intermediate format, we can merge that ...</p>
+        <p lang="zh-CN" class="translation">水合完成后，就不能再用 SSR 了。它通常只用于首次加载。React 服务端组件则可以按需要反复请求。<br><br>React 服务端组件和 SSR 是两回事，两者又能互补。因为渲染的结果是一种中间格式，我们可以把它合并到……</p>
+        <p class="meta"><time datetime="2020-12-21">2020-12-21</time> UTC · Reply · <a href="https://x.com/i/status/1341141200808624128">Source post</a> · <a href="a-29.html#post-1341141200808624128">Read in Appendix A</a></p>
+      </article>
+      <article class="post" id="post-1341368791758991363">
+        <h2>5.02</h2>
+        <p lang="en">In existing React apps that predate RSCs it might be easier to start with the leaves. You can gradually work your way up and convert more and more to use RSC where it makes sense. In fact, that’s how we went about our production test.</p>
+        <p lang="zh-CN" class="translation">对于那些早于 RSC 的现有 React 应用，从组件树的叶子节点入手可能更容易。可以慢慢往上走，把适合用 RSC 的组件逐个转换过去。其实我们当时在线上环境做测试，就是这么做的。</p>
+        <p class="meta"><time datetime="2020-12-22">2020-12-22</time> UTC · Reply · <a href="https://x.com/i/status/1341368791758991363">Source post</a> · <a href="a-29.html#post-1341368791758991363">Read in Appendix A</a></p>
+      </article>
+      <article class="post" id="post-1341722106644602887">
+        <h2>5.03</h2>
+        <p lang="en">Seems like overkill, but it matters when your dep graph consists of many thousands of JS files. Helped us write a first version of an automated tool to convert components to server/shared. Hopefully I can share more about it + open source in the future.</p>
+        <p lang="zh-CN" class="translation">这听着有点小题大做，但依赖图里有成千上万个 JS 文件时，差别就很大了。靠这一招，我们做出了第一版自动化工具，把组件转换成服务端组件或共享组件。希望以后有机会多讲讲，也能把工具开源。</p>
+        <p class="meta"><time datetime="2020-12-23">2020-12-23</time> UTC · Reply · <a href="https://x.com/i/status/1341722106644602887">Source post</a> · <a href="a-29.html#post-1341722106644602887">Read in Appendix A</a></p>
+      </article>
+      <article class="post" id="post-1342562270304460800">
+        <h2>5.04</h2>
+        <p lang="en">@DNeighly I think it&#x27;s going to be very app/team specific and depend on your constraints. There&#x27;s nothing inherently special about the RSC output over the network, it&#x27;s just structured data. So you should be able to use pre-existing server tech to do caching where it makes sense.</p>
+        <p lang="zh-CN" class="translation">@DNeighly 我觉得这得看具体的应用和团队，还要看你面临哪些约束。RSC 在网络上传输的输出没什么特殊的，就是结构化数据。所以需要缓存的地方，应该可以沿用现有的服务端技术。</p>
+        <p class="meta"><time datetime="2020-12-25">2020-12-25</time> UTC · Post · <a href="https://x.com/i/status/1342562270304460800">Source post</a> · <a href="a-29.html#post-1342562270304460800">Read in Appendix A</a></p>
+      </article>
+      <article class="post" id="post-1343006656200904704">
+        <h2>5.05</h2>
+        <p lang="en">@seya_obey @reactjs You can still use GraphQL or other protocol together with React Server Components. GQL is a great way to expose multiple backend services with one unified API. Internally we use Relay with RSCs, which allows us to continue accessing data in a secure and privacy safe way.</p>
+        <p lang="zh-CN" class="translation">@seya_obey @reactjs React 服务端组件仍然可以和 GraphQL 或其他协议搭配使用。要通过一套统一的 API 对外提供多个后端服务，GraphQL 就很合适。我们内部把 Relay 和 RSC 搭配使用，这样仍然可以安全地访问数据，同时保护隐私。</p>
+        <p class="meta"><time datetime="2020-12-27">2020-12-27</time> UTC · Reply · <a href="https://x.com/i/status/1343006656200904704">Source post</a> · <a href="a-29.html#post-1343006656200904704">Read in Appendix A</a></p>
+      </article>
+      <footer>
+        <nav aria-label="Chapter navigation">
+          <a href="b-04.html" rel="prev">Previous chapter · How does React Compiler fit into an existing app?</a>
+          <a href="b-06.html" rel="next">Next chapter · How does a fix reach users after a build passes?</a>
+        </nav>
+      </footer>
+    </main>
+  </body>
+</html>

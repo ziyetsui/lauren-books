@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Which intuitions change when learning Rust? · Appendix B</title>
+    <link rel="stylesheet" href="appendices.css">
+  </head>
+  <body>
+    <main>
+      <header>
+        <nav aria-label="Appendix navigation">
+          <a href="../index.html#book-appendices">Back to further reading</a>
+          <a href="a.html">Appendix A · Selected Posts</a>
+          <a href="b.html">Appendix B contents</a>
+          <a href="../../zh/appendices/b-02.html" lang="zh-CN" hreflang="zh-CN">中文</a>
+        </nav>
+        <p class="eyebrow">Appendix B · Illustrated Technical Notes</p>
+        <h1>Which intuitions change when learning Rust?</h1>
+        <p lang="zh-CN" class="translation">2. 学 Rust 时，哪些直觉要重建？</p>
+        <p lang="en">A trailing semicolon tripped Lauren up on day one. Porting an existing TypeScript project brought ownership and memory into focus. Read that experience alongside the account of seeing RefCell built from scratch to see when a language rule becomes a design constraint.</p>
+        <p lang="zh-CN" class="translation">函数末尾的分号让 Lauren 第一天就碰了壁。从 TypeScript 移植旧项目，又把所有权和内存问题摆到了眼前。把这段经历和从零实现 RefCell 的例子并读，可以看到语言规则何时变成了实际的设计约束。</p>
+      </header>
+      <figure>
+        <img src="images/tech-02.svg" alt="Runtime borrow checks in RefCell. A mutable borrow attempt returns Err while a shared borrow is held and Ok after it is released.">
+        <figcaption><span lang="en">Editorial illustration</span> · <span lang="zh-CN">编者图解</span></figcaption>
+      </figure>
+      <article class="post" id="post-1070374394097152000">
+        <h2>2.01</h2>
+        <p lang="en">also, Cargo is a joy to work with. I was able to get going with a workspace monorepo in my first few hours writing rust. Very little friction or surprises so far 👍</p>
+        <p lang="zh-CN" class="translation">还有，Cargo 用起来真让人开心。我刚写 Rust 没几个小时，就用 workspace 把一个 monorepo 搭起来了。到目前为止都挺顺手，几乎没碰到什么意外 👍</p>
+        <p class="meta"><time datetime="2018-12-05">2018-12-05</time> UTC · Reply · <a href="https://x.com/i/status/1070374394097152000">Source post</a> · <a href="a-01.html#post-1070374394097152000">Read in Appendix A</a></p>
+      </article>
+      <article class="post" id="post-1070375575192199168">
+        <h2>2.02</h2>
+        <p lang="en">random thoughts so far:<br><br>- type system is great, I have to do a lot of reading about ownership, borrowing and lifetimes<br>- implicit return doesn&#x27;t work if the last line in a fn has a semicolon (!?) That threw me off on my first day<br>- I like traits, similar to Elixir protocols</p>
+        <p lang="zh-CN" class="translation">学到现在的几点随想：<br><br>- 类型系统很棒。关于所有权、借用和生命周期，我还有一大堆东西要读。<br>- 函数最后一行要是加了分号，就不会隐式返回那个值了（！？）。第一天我就被这点搞懵了。<br>- 我喜欢 trait，跟 Elixir 的协议挺像。</p>
+        <p class="meta"><time datetime="2018-12-05">2018-12-05</time> UTC · Reply · <a href="https://x.com/i/status/1070375575192199168">Source post</a> · <a href="a-01.html#post-1070375575192199168">Read in Appendix A</a></p>
+      </article>
+      <article class="post" id="post-1256254416388145152">
+        <h2>2.03</h2>
+        <p lang="en">Even though I only got to write Elixir at work a few times (mostly @DockYard), it made me reason about code in a whole new way. Today, learning Rust and a smidgen of C++ is giving me new perspectives on lifetimes, borrowing, and strings 😂</p>
+        <p lang="zh-CN" class="translation">虽然我在工作中只有过几次写 Elixir 的机会（主要是在 @DockYard），它却让我学会用一种全新的方式推敲代码。现在学 Rust，再加上一丁点儿 C++，又让我对生命周期、借用和字符串有了新的认识 😂</p>
+        <p class="meta"><time datetime="2020-05-01">2020-05-01</time> UTC · Reply · <a href="https://x.com/i/status/1256254416388145152">Source post</a> · <a href="a-01.html#post-1256254416388145152">Read in Appendix A</a></p>
+      </article>
+      <article class="post" id="post-1480976015719604224">
+        <h2>2.04</h2>
+        <p lang="en">@kyleshevlin Exciting! I started with reading the official book (<a href="https://t.co/CfMhV5oXiX">https://t.co/CfMhV5oXiX</a>) cover-to-cover to get a broad overview of the types of things I might run into. Then I started rewriting an old project from TypeScript to Rust so I could focus mostly on the language itself.</p>
+        <p lang="zh-CN" class="translation">@kyleshevlin 太好了！我先把官方教程（<a href="https://t.co/CfMhV5oXiX">https://t.co/CfMhV5oXiX</a>）从头到尾读了一遍，对可能遇到哪些东西有个大致印象。然后我开始把一个旧项目从 TypeScript 改写成 Rust，这样就能把大部分精力放在语言本身上。</p>
+        <p class="meta"><time datetime="2022-01-11">2022-01-11</time> UTC · Reply · <a href="https://x.com/i/status/1480976015719604224">Source post</a> · <a href="a-01.html#post-1480976015719604224">Read in Appendix A</a></p>
+      </article>
+      <article class="post" id="post-1480976493715111936">
+        <h2>2.05</h2>
+        <p lang="en">@kyleshevlin I quickly ran into issues around ownership and thinking about memory so a lot of times I would just clone everything and worry about perf later. When I was more familiar with the concepts <a href="https://t.co/exyQmUNjQG">https://t.co/exyQmUNjQG</a> became my go-to resource for understanding things more deeply</p>
+        <p lang="zh-CN" class="translation">@kyleshevlin 我很快就在所有权和怎么理解内存上卡住了，所以很多时候索性什么都 clone 一份，性能以后再说。等我对这些概念熟悉一些，想弄得更透彻时，就会先看 <a href="https://t.co/exyQmUNjQG">https://t.co/exyQmUNjQG</a></p>
+        <p class="meta"><time datetime="2022-01-11">2022-01-11</time> UTC · Reply · <a href="https://x.com/i/status/1480976493715111936">Source post</a> · <a href="a-01.html#post-1480976493715111936">Read in Appendix A</a></p>
+      </article>
+      <article class="post" id="post-1428061210960879625">
+        <h2>2.06</h2>
+        <p lang="en">I found that the videos where Jon implemented and explained core abstractions like RefCell from scratch were the resources that made Rust start &quot;clicking&quot; for me. I&#x27;m also really looking forward to the book he&#x27;s writing: <a href="https://t.co/83l7li8CmA">https://t.co/83l7li8CmA</a></p>
+        <p lang="zh-CN" class="translation">真正让我开始对 Rust 有种“通了！”的感觉的，是 Jon 从零实现并讲解 RefCell 等核心抽象的那些视频。我也很期待他正在写的书：<a href="https://t.co/83l7li8CmA">https://t.co/83l7li8CmA</a></p>
+        <p class="meta"><time datetime="2021-08-18">2021-08-18</time> UTC · Reply · <a href="https://x.com/i/status/1428061210960879625">Source post</a> · <a href="a-12.html#post-1428061210960879625">Read in Appendix A</a></p>
+      </article>
+      <footer>
+        <nav aria-label="Chapter navigation">
+          <a href="b-01.html" rel="prev">Previous chapter · Who owns state in an Ember app?</a>
+          <a href="b-03.html" rel="next">Next chapter · Learning compilers by building small programs</a>
+        </nav>
+      </footer>
+    </main>
+  </body>
+</html>

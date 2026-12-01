@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>1. Ember 应用里的状态归谁管？ · 附录 B</title>
+    <link rel="stylesheet" href="appendices.css">
+  </head>
+  <body>
+    <main>
+      <header>
+        <nav aria-label="附录导航">
+          <a href="../index.html#book-appendices">返回本书延伸阅读</a>
+          <a href="a.html">附录 A · 推文选集</a>
+          <a href="b.html">附录 B 目录</a>
+          <a href="../../en/appendices/b-01.html" lang="en" hreflang="en">English</a>
+        </nav>
+        <p class="eyebrow">附录 B · 技术专题图解</p>
+        <h1>1. Ember 应用里的状态归谁管？</h1>
+        <p lang="en" class="translation">Who owns state in an Ember app?</p>
+        <p lang="zh-CN">查询参数、组件自己的状态、跨组件共享的数据，各自有不同的寿命。Lauren 解释了团队为何把控制器留给查询参数，也记录了给 changeset 加撤销和重做时的工作。读这些回复时，可以追问一次编辑到底改动了哪个对象。</p>
+        <p lang="en" class="translation">Query parameters, component state and shared data have different lifetimes. Lauren explains why the team kept controllers for query parameters and describes work on undo and redo for changesets. As you read, follow which object an edit actually changes.</p>
+      </header>
+      <figure>
+        <img src="images/tech-01.svg" alt="控制器管理 Ember 的查询参数，组件管理局部状态，服务按需共享状态。编辑暂存在可撤销和重做的 changeset，提交时更新模型。">
+        <figcaption><span lang="zh-CN">编者图解</span> · <span lang="en">Editorial illustration</span></figcaption>
+      </figure>
+      <article class="post" id="post-529810356948840448">
+        <h2>1.01</h2>
+        <p lang="zh-CN">@robdel12 `isDirty` 是继承自 `DS.Model` 的对象自带的属性，所以你可以在任何模型上设置观察器来监听它。</p>
+        <p lang="en" class="translation">@robdel12 `isDirty` is a built-in property for objects inheriting from `DS.Model`, so you can set up observers around it on any model</p>
+        <p class="meta"><time datetime="2014-11-05">2014-11-05</time> UTC · 回复 · <a href="https://x.com/i/status/529810356948840448">原帖</a> · <a href="a-02.html#post-529810356948840448">在附录 A 中阅读</a></p>
+      </article>
+      <article class="post" id="post-695308738253688833">
+        <h2>1.02</h2>
+        <p lang="zh-CN">@robdel12 @stefanpenner 我们现在只用控制器来处理查询参数，其他情况都用组件或服务。</p>
+        <p lang="en" class="translation">@robdel12 @stefanpenner these days we only use controllers for query params, and use components/services instead</p>
+        <p class="meta"><time datetime="2016-02-04">2016-02-04</time> UTC · 回复 · <a href="https://x.com/i/status/695308738253688833">原帖</a> · <a href="a-02.html#post-695308738253688833">在附录 A 中阅读</a></p>
+      </article>
+      <article class="post" id="post-695309983924277248">
+        <h2>1.03</h2>
+        <p lang="zh-CN">@robdel12 @stefanpenner 再补充一句，我们只在_确实_需要的时候才用服务，因为它很容易被滥用。</p>
+        <p lang="en" class="translation">@robdel12 @stefanpenner and to add to that we only use a service when it&#x27;s _really_ needed, as it can be easily abused</p>
+        <p class="meta"><time datetime="2016-02-04">2016-02-04</time> UTC · 回复 · <a href="https://x.com/i/status/695309983924277248">原帖</a> · <a href="a-02.html#post-695309983924277248">在附录 A 中阅读</a></p>
+      </article>
+      <article class="post" id="post-739642213223829504">
+        <h2>1.04</h2>
+        <p lang="zh-CN">@bcardarella @abuiles Ember Data 的 JSON API 适配器要求 type 用复数形式，我之前就得改一个客户端应用来适配它。</p>
+        <p lang="en" class="translation">@bcardarella @abuiles the ED JSON API adapter expects type to be pluralized, I had to make a change on a client app to accommodate</p>
+        <p class="meta"><time datetime="2016-06-06">2016-06-06</time> UTC · 回复 · <a href="https://x.com/i/status/739642213223829504">原帖</a> · <a href="a-02.html#post-739642213223829504">在附录 A 中阅读</a></p>
+      </article>
+      <article class="post" id="post-744418436999159808">
+        <h2>1.05</h2>
+        <p lang="zh-CN">@jsonmitchell @ErikCH 理解起来更简单，你可以像用 DS.Model 实例一样用 changeset。ember-state-services 解决的是另一个场景的问题。</p>
+        <p lang="en" class="translation">@jsonmitchell @ErikCH simpler mental model, you can use a changeset like a DS.Model instance. ember-state-services is a different use case</p>
+        <p class="meta"><time datetime="2016-06-19">2016-06-19</time> UTC · 回复 · <a href="https://x.com/i/status/744418436999159808">原帖</a> · <a href="a-02.html#post-744418436999159808">在附录 A 中阅读</a></p>
+      </article>
+      <article class="post" id="post-764591546037510144">
+        <h2>1.06</h2>
+        <p lang="zh-CN">@bcardarella @ryanflorence @samselikoff 我最近一直在给 ember changeset 做撤销和重做功能 😁</p>
+        <p lang="en" class="translation">@bcardarella @ryanflorence @samselikoff ive been working on an undo / redo feature for ember changeset 😁</p>
+        <p class="meta"><time datetime="2016-08-13">2016-08-13</time> UTC · 发帖 · <a href="https://x.com/i/status/764591546037510144">原帖</a> · <a href="a-02.html#post-764591546037510144">在附录 A 中阅读</a></p>
+      </article>
+      <footer>
+        <nav aria-label="章节导航">
+          <a href="b.html" rel="prev">附录 B 目录</a>
+          <a href="b-02.html" rel="next">下一章 · 2. 学 Rust 时，哪些直觉要重建？</a>
+        </nav>
+      </footer>
+    </main>
+  </body>
+</html>

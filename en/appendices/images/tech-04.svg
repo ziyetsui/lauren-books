@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="672" viewBox="0 0 640 672" role="img" aria-labelledby="title desc">
+  <title id="title">React Compiler 的构建接入 ／ React Compiler in the build</title>
+  <desc id="desc">Next.js 的 SWC 集成调用编译器。独立的 lint 诊断用于代码审查。Based on chapter 4, especially posts 4.03–4.06. The build integration reflects the Next.js example in the manuscript.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" markerWidth="11" markerHeight="11" refX="9" refY="5" markerUnits="userSpaceOnUse" orient="auto">
+      <path d="M0 0 10 5 0 10z" fill="#171717"/>
+    </marker>
+  </defs>
+  <style>
+    text { fill: #171717; font-family: 'Helvetica Neue', Arial, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', sans-serif; }
+    .zh { font-size: 30px; font-weight: 600; }
+    .en { font-size: 26px; }
+    .title-zh { font-size: 38px; font-weight: 700; }
+    .title-en { font-size: 28px; font-weight: 500; }
+    .mono { font-family: 'SFMono-Regular', Menlo, Consolas, monospace; font-size: 26px; }
+    .large { font-size: 42px; font-weight: 700; font-variant-numeric: tabular-nums; }
+    .reverse { fill: #fff; }
+  </style>
+  <rect width="640" height="672" fill="#fff"/>
+  <text x="24" y="45" class="title-zh" xml:lang="zh-Hans">React Compiler 的构建接入</text>
+  <text x="24" y="78" class="title-en" xml:lang="en">React Compiler in the build</text>
+  <path d="M24 96H616" fill="none" stroke="#171717" stroke-width="1.5"/>
+  <text x="24" y="133" class="zh" xml:lang="zh-Hans">构建时转换</text>
+  <text x="24" y="162" class="en" xml:lang="en">Build-time transform</text>
+  <rect x="24" y="183" width="592" height="78" fill="#fff" stroke="#171717" stroke-width="2"/>
+  <text x="320.0" y="216" class="zh" text-anchor="middle" xml:lang="zh-Hans">Next.js 项目源码</text>
+  <text x="320.0" y="245" class="en" text-anchor="middle" xml:lang="en">Next.js project source</text>
+  <path d="M320 261 L320 283" fill="none" stroke="#171717" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <rect x="24" y="284" width="592" height="148" fill="#f2f2f2" stroke="#171717" stroke-width="2"/>
+  <text x="320.0" y="317" class="zh" text-anchor="middle" xml:lang="zh-Hans">SWC 集成调用 React Compiler</text>
+  <text x="320.0" y="346" class="en" text-anchor="middle" xml:lang="en">SWC invokes React Compiler</text>
+  <text x="320" y="390" class="zh" text-anchor="middle" xml:lang="zh-Hans">编译器以 Babel 插件运行</text>
+  <text x="320" y="419" class="en" text-anchor="middle" xml:lang="en">Compiler runs as a Babel plugin</text>
+  <path d="M320 432 L320 454" fill="none" stroke="#171717" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <rect x="24" y="455" width="592" height="78" fill="#171717" stroke="#171717" stroke-width="2"/>
+  <text x="320.0" y="488" class="zh reverse" text-anchor="middle" xml:lang="zh-Hans">适合的组件生成优化代码</text>
+  <text x="320.0" y="517" class="en reverse" text-anchor="middle" xml:lang="en">Optimized code for eligible components</text>
+  <path d="M24 556H616" fill="none" stroke="#171717" stroke-width="1.5"/>
+  <rect x="24" y="579" width="592" height="72" fill="#fff" stroke="#171717" stroke-width="2" stroke-dasharray="7 5"/>
+  <text x="43" y="610" class="zh" xml:lang="zh-Hans">独立的 lint 检查报告诊断</text>
+  <text x="43" y="639" class="en" xml:lang="en">Separate lint pass reports diagnostics</text>
+</svg>

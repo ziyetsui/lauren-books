@@ -1,0 +1,304 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>02. 怎样给程序的状态和接口划出边界 | 附录 A</title>
+  <link rel="stylesheet" href="appendices.css">
+</head>
+<body>
+<main>
+  <header>
+    <p class="eyebrow">附录 A</p>
+    <h1>02　怎样给程序的状态和接口划出边界</h1>
+    <h2 lang="en">02. How to draw boundaries around program state and interfaces</h2>
+    <p class="meta">Lauren Tan · @poteto · 43 条 · 日期采用 UTC</p>
+    <nav class="appendix-navigation" aria-label="附录导航">
+      <a href="../index.html#book-appendices">返回书中附录</a>
+      <a href="a.html">附录 A 主题目录</a>
+      <a href="b.html">附录 B</a>
+      <a href="../../en/appendices/a-02.html" lang="en" hreflang="en">English</a>
+    </nav>
+  </header>
+  <article class="post" id="post-529810356948840448">
+    <p lang="zh-CN">@robdel12 `isDirty` 是继承自 `DS.Model` 的对象自带的属性，所以你可以在任何模型上设置观察器来监听它。</p>
+    <p class="translation" lang="en">@robdel12 `isDirty` is a built-in property for objects inheriting from `DS.Model`, so you can set up observers around it on any model</p>
+    <p class="meta">02.01 · <time datetime="2014-11-05">2014-11-05</time> · 回复 · <a href="https://x.com/i/status/529810356948840448">原帖</a></p>
+  </article>
+  <article class="post" id="post-529821056974864385">
+    <p lang="zh-CN">@robdel12 我更新了那个 gist，不过这个解法还不太理想。</p>
+    <p class="translation" lang="en">@robdel12 i updated the gist, it's not an ideal solution though.</p>
+    <p class="meta">02.02 · <time datetime="2014-11-05">2014-11-05</time> · 回复 · <a href="https://x.com/i/status/529821056974864385">原帖</a></p>
+  </article>
+  <article class="post" id="post-532907441411739648">
+    <p lang="zh-CN">我刚发表了《在 Ember 应用中使用 Highcharts.js》 https://t.co/vwxWVQ33kz</p>
+    <p class="translation" lang="en">I just published “Using Highcharts.js in an Ember app” https://t.co/vwxWVQ33kz</p>
+    <p class="meta">02.03 · <time datetime="2014-11-13">2014-11-13</time> · 发帖 · <a href="https://x.com/i/status/532907441411739648">原帖</a></p>
+  </article>
+  <article class="post" id="post-535205977973620738">
+    <p lang="zh-CN">我刚发表了《Ember：用于简单文本搜索的计算属性宏》 http://t.co/Tloyw7HRAW #emberjs</p>
+    <p class="translation" lang="en">I just published “Ember – Simple text search computed property macro” http://t.co/Tloyw7HRAW #emberjs</p>
+    <p class="meta">02.04 · <time datetime="2014-11-19">2014-11-19</time> · 发帖 · <a href="https://x.com/i/status/535205977973620738">原帖</a></p>
+  </article>
+  <article class="post" id="post-576573785664524288">
+    <p lang="zh-CN">@ahm3d_ab @EmberObserver 用 Ember.Service 实现起来更简单，功能齐全，还支持自定义主题。可以看看 README :)</p>
+    <p class="translation" lang="en">@ahm3d_ab @EmberObserver simpler implementation using Ember.Service, fully featured + themeable. Have a look at the readme :)</p>
+    <p class="meta">02.05 · <time datetime="2015-03-14">2015-03-14</time> · 回复 · <a href="https://x.com/i/status/576573785664524288">原帖</a></p>
+  </article>
+  <article class="post" id="post-582557514002251777">
+    <p lang="zh-CN">用 ember-cli-flash 就能做出可灵活配置的提示消息，1.0.0 稳定版现已发布！感谢每一位贡献者。 http://t.co/2pQCiQ9IA0</p>
+    <p class="translation" lang="en">Super configurable flash messages with ember-cli-flash is now stable at 1.0.0! Thanks to everyone who contributed. http://t.co/2pQCiQ9IA0</p>
+    <p class="meta">02.06 · <time datetime="2015-03-30">2015-03-30</time> · 发帖 · <a href="https://x.com/i/status/582557514002251777">原帖</a></p>
+  </article>
+  <article class="post" id="post-589158312517701632">
+    <p lang="zh-CN">今天才知道，在 @babeljs 里可以把解构、默认值和对象匹配结合起来用。抄送 @pbesh http://t.co/wol9b3WWYm</p>
+    <p class="translation" lang="en">TIL you can combine destructuring, default values and object matching in @babeljs cc @pbesh http://t.co/wol9b3WWYm</p>
+    <p class="meta">02.07 · <time datetime="2015-04-17">2015-04-17</time> · 发帖 · <a href="https://x.com/i/status/589158312517701632">原帖</a></p>
+  </article>
+  <article class="post" id="post-590297448444252161">
+    <p lang="zh-CN">@jamesarosen 还有解构配合对象匹配，不过不能把这些全都一起用。</p>
+    <p class="translation" lang="en">@jamesarosen and destructuring with object matching, but not at the same time.</p>
+    <p class="meta">02.08 · <time datetime="2015-04-20">2015-04-20</time> · 回复 · <a href="https://x.com/i/status/590297448444252161">原帖</a></p>
+  </article>
+  <article class="post" id="post-605848930954321923">
+    <p lang="zh-CN">我刚发表了《Ember.js 中的声明式面包屑导航》 http://t.co/GYrufkJ6dJ</p>
+    <p class="translation" lang="en">I just published “Declarative Breadcrumb Navigation in Ember.js” http://t.co/GYrufkJ6dJ</p>
+    <p class="meta">02.09 · <time datetime="2015-06-02">2015-06-02</time> · 发帖 · <a href="https://x.com/i/status/605848930954321923">原帖</a></p>
+  </article>
+  <article class="post" id="post-630838551064743937">
+    <p lang="zh-CN">我和 @michaeldupuisjr 刚发表了《在 Ember.js 应用中用适配器模式做数据分析》 http://t.co/xvERU0SuOw #emberjs</p>
+    <p class="translation" lang="en">I just published “Applying the Adapter Pattern for Analytics in Ember.js Apps” http://t.co/xvERU0SuOw with @michaeldupuisjr #emberjs</p>
+    <p class="meta">02.10 · <time datetime="2015-08-10">2015-08-10</time> · 发帖 · <a href="https://x.com/i/status/630838551064743937">原帖</a></p>
+  </article>
+  <article class="post" id="post-669639871309479936">
+    <p lang="zh-CN">@wycats 有意思，我觉得用在 Ember 的内部实现上很合理。是时候学 TS 了！</p>
+    <p class="translation" lang="en">@wycats Interesting, I think it makes a lot of sense for Ember internals. Time to learn TS!</p>
+    <p class="meta">02.11 · <time datetime="2015-11-25">2015-11-25</time> · 回复 · <a href="https://x.com/i/status/669639871309479936">原帖</a></p>
+  </article>
+  <article class="post" id="post-672897543936675840">
+    <p lang="zh-CN">@listochkin @rwjblue 对，不过如果你要用返回值，这里有个坑：https://t.co/1JaF9VJ8OH 。用不到的话，照常就行！</p>
+    <p class="translation" lang="en">@listochkin @rwjblue Yup, but there's a gotcha if you're using the return value https://t.co/1JaF9VJ8OH. If not, carry on!</p>
+    <p class="meta">02.12 · <time datetime="2015-12-04">2015-12-04</time> · 回复 · <a href="https://x.com/i/status/672897543936675840">原帖</a></p>
+  </article>
+  <article class="post" id="post-673216843784425472">
+    <p lang="zh-CN">我的演讲幻灯片在这儿！ https://t.co/gGFAYeYz3K</p>
+    <p class="translation" lang="en">Link to my slides! https://t.co/gGFAYeYz3K</p>
+    <p class="meta">02.13 · <time datetime="2015-12-05">2015-12-05</time> · 引帖 · <a href="https://x.com/i/status/673216843784425472">原帖</a></p>
+  </article>
+  <article class="post" id="post-673927042350620672">
+    <p lang="zh-CN">我刚发表了《Ember.js：再见，MVC（上篇）》 https://t.co/VZjSUOhRPl</p>
+    <p class="translation" lang="en">I just published “Ember.js — Goodbye MVC (Part 1)” https://t.co/VZjSUOhRPl</p>
+    <p class="meta">02.14 · <time datetime="2015-12-07">2015-12-07</time> · 发帖 · <a href="https://x.com/i/status/673927042350620672">原帖</a></p>
+  </article>
+  <article class="post" id="post-695308738253688833">
+    <p lang="zh-CN">@robdel12 @stefanpenner 我们现在只用控制器来处理查询参数，其他情况都用组件或服务。</p>
+    <p class="translation" lang="en">@robdel12 @stefanpenner these days we only use controllers for query params, and use components/services instead</p>
+    <p class="meta">02.15 · <time datetime="2016-02-04">2016-02-04</time> · 回复 · <a href="https://x.com/i/status/695308738253688833">原帖</a></p>
+  </article>
+  <article class="post" id="post-695309983924277248">
+    <p lang="zh-CN">@robdel12 @stefanpenner 再补充一句，我们只在_确实_需要的时候才用服务，因为它很容易被滥用。</p>
+    <p class="translation" lang="en">@robdel12 @stefanpenner and to add to that we only use a service when it's _really_ needed, as it can be easily abused</p>
+    <p class="meta">02.16 · <time datetime="2016-02-04">2016-02-04</time> · 回复 · <a href="https://x.com/i/status/695309983924277248">原帖</a></p>
+  </article>
+  <article class="post" id="post-702182981771902981">
+    <p lang="zh-CN">转推 @DockYard：博客文章《Ember 最佳实践：路由动作》
+
+作者：@sugarpirate_
+
+https://t.co/0O3x8HN3pP
+
+#emberjs</p>
+    <p class="translation" lang="en">RT @DockYard: Blog: Ember Best Practices - Route Actions
+
+by @sugarpirate_ 
+
+https://t.co/0O3x8HN3pP
+
+#emberjs</p>
+    <p class="meta">02.17 · <time datetime="2016-02-23">2016-02-23</time> · 转发 · <a href="https://x.com/i/status/702182981771902981">原帖</a></p>
+  </article>
+  <article class="post" id="post-723195000427712512">
+    <p lang="zh-CN">转推 @DockYard：博客文章《Ember：用可组合的辅助函数编写声明式模板》
+作者：@sugarpirate_
+
+https://t.co/EiPm9yxeBM
+
+#emberjs</p>
+    <p class="translation" lang="en">RT @DockYard: Blog: Ember: Declarative Templating with Composable Helpers
+by @sugarpirate_ 
+
+https://t.co/EiPm9yxeBM
+
+#emberjs</p>
+    <p class="meta">02.18 · <time datetime="2016-04-21">2016-04-21</time> · 转发 · <a href="https://x.com/i/status/723195000427712512">原帖</a></p>
+  </article>
+  <article class="post" id="post-739642213223829504">
+    <p lang="zh-CN">@bcardarella @abuiles Ember Data 的 JSON API 适配器要求 type 用复数形式，我之前就得改一个客户端应用来适配它。</p>
+    <p class="translation" lang="en">@bcardarella @abuiles the ED JSON API adapter expects type to be pluralized, I had to make a change on a client app to accommodate</p>
+    <p class="meta">02.19 · <time datetime="2016-06-06">2016-06-06</time> · 回复 · <a href="https://x.com/i/status/739642213223829504">原帖</a></p>
+  </article>
+  <article class="post" id="post-744418436999159808">
+    <p lang="zh-CN">@jsonmitchell @ErikCH 理解起来更简单，你可以像用 DS.Model 实例一样用 changeset。ember-state-services 解决的是另一个场景的问题。</p>
+    <p class="translation" lang="en">@jsonmitchell @ErikCH simpler mental model, you can use a changeset like a DS.Model instance. ember-state-services is a different use case</p>
+    <p class="meta">02.20 · <time datetime="2016-06-19">2016-06-19</time> · 回复 · <a href="https://x.com/i/status/744418436999159808">原帖</a></p>
+  </article>
+  <article class="post" id="post-752586954290626560">
+    <p lang="zh-CN">@brnnbrn 我们在 ECH 插件里也这么做，缺点是，想导入个东西，还得先知道 Ember 内部的代码是怎么组织的。</p>
+    <p class="translation" lang="en">@brnnbrn we do that with ECH addon too, the downside is having to know about how ember internals are structured to import something</p>
+    <p class="meta">02.21 · <time datetime="2016-07-11">2016-07-11</time> · 回复 · <a href="https://x.com/i/status/752586954290626560">原帖</a></p>
+  </article>
+  <article class="post" id="post-757825015555305472">
+    <p lang="zh-CN">@brianmgonzalez 我的待办清单里有两件事：把所有适配器拆出去，做成一个或多个独立插件，再加一个调试模式。 https://t.co/CSrAwX6Yx7</p>
+    <p class="translation" lang="en">@brianmgonzalez On my backlog was to move all the adapters into their own addon(s), as well as a debug mode https://t.co/CSrAwX6Yx7</p>
+    <p class="meta">02.22 · <time datetime="2016-07-26">2016-07-26</time> · 回复 · <a href="https://x.com/i/status/757825015555305472">原帖</a></p>
+  </article>
+  <article class="post" id="post-760888905369464832">
+    <p lang="zh-CN">@EmberSherpa @marcoow @samselikoff @Martndemus 我觉得“模板里不写逻辑”这句话的问题在于，它假设你有一个视图 /1</p>
+    <p class="translation" lang="en">@EmberSherpa @marcoow @samselikoff @Martndemus i think the problem with "no logic in templates" is that it assumes you have a view /1</p>
+    <p class="meta">02.23 · <time datetime="2016-08-03">2016-08-03</time> · 回复 · <a href="https://x.com/i/status/760888905369464832">原帖</a></p>
+  </article>
+  <article class="post" id="post-764591546037510144">
+    <p lang="zh-CN">@bcardarella @ryanflorence @samselikoff 我最近一直在给 ember changeset 做撤销和重做功能 😁</p>
+    <p class="translation" lang="en">@bcardarella @ryanflorence @samselikoff ive been working on an undo / redo feature for ember changeset 😁</p>
+    <p class="meta">02.24 · <time datetime="2016-08-13">2016-08-13</time> · 发帖 · <a href="https://x.com/i/status/764591546037510144">原帖</a></p>
+  </article>
+  <article class="post" id="post-779062179395801088">
+    <p lang="zh-CN">我在 @embercamp 的演讲视频来了！ https://t.co/h1ow4F8s7v</p>
+    <p class="translation" lang="en">Video from my @embercamp talk! https://t.co/h1ow4F8s7v</p>
+    <p class="meta">02.25 · <time datetime="2016-09-22">2016-09-22</time> · 发帖 · <a href="https://x.com/i/status/779062179395801088">原帖</a></p>
+  </article>
+  <article class="post" id="post-839611595722387456">
+    <p lang="zh-CN">给嵌套的 Ember.Object 或普通 JavaScript 对象（POJO）的深层属性赋值，中间层的对象还不存在也没关系。 https://t.co/1KjqBhi4qk
+
+有人能帮我把它做得更快、更好吗？</p>
+    <p class="translation" lang="en">Deeply set a value on nested Ember.Objects/POJOs, even if the nested objs dont exist https://t.co/1KjqBhi4qk
+
+Help me make it faster/better?</p>
+    <p class="meta">02.26 · <time datetime="2017-03-08">2017-03-08</time> · 发帖 · <a href="https://x.com/i/status/839611595722387456">原帖</a></p>
+  </article>
+  <article class="post" id="post-839633570758971392">
+    <p lang="zh-CN">更新：现在已经做成一个简单的插件了。 https://t.co/ZsIBFtiCP9</p>
+    <p class="translation" lang="en">Edit: Now a simple addon - https://t.co/ZsIBFtiCP9</p>
+    <p class="meta">02.27 · <time datetime="2017-03-09">2017-03-09</time> · 回复 · <a href="https://x.com/i/status/839633570758971392">原帖</a></p>
+  </article>
+  <article class="post" id="post-846368008570228737">
+    <p lang="zh-CN">@marcoow 有谁提议像那样把辅助函数嵌套那么多层吗？感觉有点像在打稻草人。</p>
+    <p class="translation" lang="en">@marcoow who is suggesting to deeply nest helpers like that? Feels like a bit of a strawman</p>
+    <p class="meta">02.28 · <time datetime="2017-03-27">2017-03-27</time> · 回复 · <a href="https://x.com/i/status/846368008570228737">原帖</a></p>
+  </article>
+  <article class="post" id="post-852961403497590784">
+    <p lang="zh-CN">刚发布了一个有趣的小实验插件，可以在 Ember.js 里玩铁路导向编程！ https://t.co/K2xPf4aPRs</p>
+    <p class="translation" lang="en">Just published a fun little experimental addon for railway oriented programming in Ember.js! https://t.co/K2xPf4aPRs</p>
+    <p class="meta">02.29 · <time datetime="2017-04-14">2017-04-14</time> · 发帖 · <a href="https://x.com/i/status/852961403497590784">原帖</a></p>
+  </article>
+  <article class="post" id="post-861694984990404612">
+    <p lang="zh-CN">@Offir_Golan 和我刚发布了 ember-parachute v0.2.0，支持查询参数的序列化和反序列化！ https://t.co/Ib47YF1KIg</p>
+    <p class="translation" lang="en">@Offir_Golan and I just released ember-parachute v0.2.0 with support for serializing and deserializing query params! https://t.co/Ib47YF1KIg</p>
+    <p class="meta">02.30 · <time datetime="2017-05-08">2017-05-08</time> · 回复 · <a href="https://x.com/i/status/861694984990404612">原帖</a></p>
+  </article>
+  <article class="post" id="post-1011330296782843904">
+    <p lang="zh-CN">@johanbrook 我们在公司自己写了个脚本（我也在自己的业余项目里用它），不过这里有个更好的：https://t.co/1TsMcqishp</p>
+    <p class="translation" lang="en">@johanbrook We wrote our own script at work (I'm using the same one in my side project) - but here's a better one: https://t.co/1TsMcqishp</p>
+    <p class="meta">02.31 · <time datetime="2018-06-25">2018-06-25</time> · 回复 · <a href="https://x.com/i/status/1011330296782843904">原帖</a></p>
+  </article>
+  <article class="post" id="post-1032044577270640640">
+    <p lang="zh-CN">@kentcdodds @codehitchhiker @threepointone @kentcdodds 聊到我们欣赏的组件设计模式时，几乎每天都有人提起 downshift :)</p>
+    <p class="translation" lang="en">@kentcdodds @codehitchhiker @threepointone @kentcdodds downshift gets mentioned like once a day re: component patterns we look up to :)</p>
+    <p class="meta">02.32 · <time datetime="2018-08-21">2018-08-21</time> · 回复 · <a href="https://x.com/i/status/1032044577270640640">原帖</a></p>
+  </article>
+  <article class="post" id="post-1054185695693008897">
+    <p lang="zh-CN">我认识的人里，有谁在探索“端到端类型覆盖”这个想法吗？比如在大量使用微服务的组织里，把 gRPC、GraphQL 和 TypeScript 搭配起来用。你们在实践中发现了哪些优缺点？</p>
+    <p class="translation" lang="en">Anyone I know exploring the idea of "end to end type coverage"? For example, combining gRPC + GraphQL + TypeScript in microservice heavy organizations. What are the pros/cons you've discovered in practice?</p>
+    <p class="meta">02.33 · <time datetime="2018-10-22">2018-10-22</time> · 发帖 · <a href="https://x.com/i/status/1054185695693008897">原帖</a></p>
+  </article>
+  <article class="post" id="post-1056937023418716160">
+    <p lang="zh-CN">我刚发表了《探索强类型的图》 https://t.co/Jf1rN4d5nP</p>
+    <p class="translation" lang="en">I just published "Exploring the Strongly Typed Graph" - https://t.co/Jf1rN4d5nP</p>
+    <p class="meta">02.34 · <time datetime="2018-10-29">2018-10-29</time> · 回复 · <a href="https://x.com/i/status/1056937023418716160">原帖</a></p>
+  </article>
+  <article class="post" id="post-1171164522624585728">
+    <p lang="zh-CN">在我们内部 Slack 的 #typescript 频道看到了这个问题：
+
+“我想用 V8 的内建函数，比如 %DebugPrint 和 %OptimizeFunctionOnNextCall。要怎么在 TypeScript 里调用它们？[tsc]”
+
+tsc 会报 TS1109 错误。有人知道这种情况推荐怎么做吗？</p>
+    <p class="translation" lang="en">saw this on our internal #typescript slack:
+
+"I’d like to use the v8 intrinsic functions like %DebugPrint and %OptimizeFunctionOnNextCall. How do I call these from typescript? [tsc]"
+
+tsc is erroring with error TS1109. anyone know what the recommended way to do this is?</p>
+    <p class="meta">02.35 · <time datetime="2019-09-09">2019-09-09</time> · 发帖 · <a href="https://x.com/i/status/1171164522624585728">原帖</a></p>
+  </article>
+  <article class="post" id="post-1200620903307939840">
+    <p lang="zh-CN">🤔 我猜这事要么特别简单，要么特别难搞。
+
+请教一下：怎么给一个泛型类或构造函数写类型，让它在实例化时是 unknown/any，对实例执行某个操作后类型才收窄？也就是说，下面这个怎么实现？👇
+
+https://t.co/yVzERqCWQX
+
+#TypeScript https://t.co/36By9tuH1B</p>
+    <p class="translation" lang="en">🤔 i'm guessing this is either really simple or really difficult to do 
+
+Q: how would I type a generic class/constructor that is unknown/any on instantiation, but narrowed after an operation on that instance? ie how does this work?👇
+
+https://t.co/yVzERqCWQX
+
+#TypeScript https://t.co/36By9tuH1B</p>
+    <p class="meta">02.36 · <time datetime="2019-11-30">2019-11-30</time> · 发帖 · <a href="https://x.com/i/status/1200620903307939840">原帖</a></p>
+  </article>
+  <article class="post" id="post-1448385527531646980">
+    <p lang="zh-CN">@yungsters Rust 的枚举和模式匹配大概是我最喜欢的语言特性了！连 Option 和 Result 也用枚举来表示，就更棒了。</p>
+    <p class="translation" lang="en">@yungsters Rust enums and pattern matching are probably my favorite language feature! It's even better with Option and Result modeled as enums too</p>
+    <p class="meta">02.37 · <time datetime="2021-10-13">2021-10-13</time> · 回复 · <a href="https://x.com/i/status/1448385527531646980">原帖</a></p>
+  </article>
+  <article class="post" id="post-1858685208234516588">
+    <p lang="zh-CN">@aidenybai 你在想办法改善 React 的调试体验，这点真棒！不过，依赖 React 的内部实现和 RDT 的钩子从来都不是个好主意。它们以后*一定*会变，到时候 React Scan 就会出问题。依赖这些内部实现也会拖慢 React 自身的开发。</p>
+    <p class="translation" lang="en">@aidenybai it's really great that you're trying to improve the ux of debugging React! it's never a good idea though to rely on React internals and the RDT hooks. those *will* change over time and break React Scan. using internals slows down the development of React too</p>
+    <p class="meta">02.38 · <time datetime="2024-11-19">2024-11-19</time> · 回复 · <a href="https://x.com/i/status/1858685208234516588">原帖</a></p>
+  </article>
+  <article class="post" id="post-1982847133066895533">
+    <p lang="zh-CN">大家都在聊指令，让我想起了这个经典：https://t.co/d6SwfL31iq</p>
+    <p class="translation" lang="en">all this talk about directives reminds me of this gem: https://t.co/d6SwfL31iq</p>
+    <p class="meta">02.39 · <time datetime="2025-10-27">2025-10-27</time> · 发帖 · <a href="https://x.com/i/status/1982847133066895533">原帖</a></p>
+  </article>
+  <article class="post" id="post-1982847134757179408">
+    <p lang="zh-CN">一直以来，开发者自己摸索出来的用法，对 JS 的新特性（以及 TS 的设计）影响都很大。社区的意愿决定了新特性怎么设计，因为 JS 一直以保持向后兼容为傲（这在工程上是个了不起的成就）。 https://t.co/Z9XF0jhpcr</p>
+    <p class="translation" lang="en">historically, new JS features (and the design of TS) have been strongly influenced by desire paths. the will of the community defines how new features are designed, because JS takes great pride in being eternally backwards compatible (a great feat of engineering) https://t.co/Z9XF0jhpcr</p>
+    <p class="meta">02.40 · <time datetime="2025-10-27">2025-10-27</time> · 回复 · <a href="https://x.com/i/status/1982847134757179408">原帖</a></p>
+  </article>
+  <article class="post" id="post-1982847137466470865">
+    <p lang="zh-CN">很多人对字符串指令有顾虑，完全可以理解：它们没有类型，看起来像是靠魔法生效的。不过我觉得，作为一种过渡方案，它们挺合适，最后说不定能演变成语言内置的功能（比如函数或模块装饰器）。
+
+TS 以后也可能让它们具备类型安全性，就像它现在处理字符串常量那样。</p>
+    <p class="translation" lang="en">string directives are rightfully scary to many because they're untyped and seem magical. but i think they're a fine stepping stone to something that could eventually be built into the language (eg function/module decorators).
+
+TS could also eventually make them typesafe, the same way it does for const strings.</p>
+    <p class="meta">02.41 · <time datetime="2025-10-27">2025-10-27</time> · 回复 · <a href="https://x.com/i/status/1982847137466470865">原帖</a></p>
+  </article>
+  <article class="post" id="post-1982863989072609698">
+    <p lang="zh-CN">创新 &gt; 语法
+
+在 Meta 那个庞大的 monorepo 里工作时，我对此深有体会。我见过的项目往往把精力花在弄清核心想法、验证它行不行上，很少纠结具体要用什么语法。语法以后随时可以改，再用 codemod 批量改完整个代码库就行。
+
+在这一点上，语法和法律很像，往往都落后于创新。</p>
+    <p class="translation" lang="en">innovation &gt; syntax
+
+i experienced a lot of this personally working in Meta's massive monorepo. i've seen that projects often center around what the big idea is and proving that out rather than nitpicking on what the specific syntax is. you can always change the syntax later and codemod the entire codebase.
+
+syntax is a lot like laws in that regard. they tend to trail innovation</p>
+    <p class="meta">02.42 · <time datetime="2025-10-27">2025-10-27</time> · 回复 · <a href="https://x.com/i/status/1982863989072609698">原帖</a></p>
+  </article>
+  <article class="post" id="post-1983293978008322410">
+    <p lang="zh-CN">@sebastienlorber 在我看来，这说明随着 TS（三斜线指令）、编译器和打包工具越来越普及，越来越成为开发常态，JS 也该跟着演进了。语言本身需要为特性标注（attributes）、函数装饰器等提供一等支持。</p>
+    <p class="translation" lang="en">@sebastienlorber to me this is just a sign that JS needs to evolve as TS (triple slash directives), compilers, and bundlers become more normal and widespread. first class language support for attributes, function decorators, etc need to be added to the language</p>
+    <p class="meta">02.43 · <time datetime="2025-10-28">2025-10-28</time> · 回复 · <a href="https://x.com/i/status/1983293978008322410">原帖</a></p>
+  </article>
+  <footer>
+    <nav class="appendix-navigation" aria-label="主题翻页">
+      <a href="a-01.html" rel="prev">上一主题</a>
+      <a href="a-03.html" rel="next">下一主题</a>
+    </nav>
+  </footer>
+</main>
+</body>
+</html>
