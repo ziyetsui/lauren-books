@@ -78,7 +78,7 @@
       controls.in.disabled = level === levels.length - 1;
       const focusedBlock = document.getElementById(location.hash.slice(1));
       const locationBlock = focusedBlock?.matches('[data-i][id]:not(.subtitle)') ? focusedBlock : pages[current].querySelector('[data-i][id]:not(.subtitle)');
-      shell.querySelector('[data-language]').href = '../zh/index.html' + (locationBlock ? '#' + locationBlock.id : '');
+      shell.querySelector('[data-language]').href = '../zh/index.html' + (pages[current].dataset.languageAnchor ? '#' + (focusedBlock?.hasAttribute('data-i') && focusedBlock.closest('.bound') === pages[current] ? focusedBlock.id.replace(/(-post-\d+)-.*$/, '$1') : pages[current].dataset.languageAnchor) : (locationBlock ? '#' + locationBlock.id : ''));
       select.value = chapters.filter(index => index <= current).pop()?.toString() || '';
     }
 
